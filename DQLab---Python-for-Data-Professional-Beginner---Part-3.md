@@ -201,4 +201,4 @@ Selanjutnya, aku dapat menghitung total pendapatanku dan Senja
 
 Layaknya proses pendefinisian fungsi pada Python, fungsi-fungsi dalam sebuah class juga dapat memiliki parameter (seperti fungsi tambahan_proyek dalam contoh) ataupun mengembalikan sebuah nilai (seperti fungsi total_pendapatan dalam contoh).
 
-[Behavior pada Class](https://codeshare.io/BAD1Pd)
+[Code Editor - Behavior pada Class](https://codeshare.io/BAD1Pd)
