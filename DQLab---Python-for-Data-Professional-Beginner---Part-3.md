@@ -49,3 +49,16 @@ JAWABAN - inheritance
 * polymorphism
 * encapsulation
 * behaviours
+
+# Class dan Objek dalam Python - Part 1
+Setiap objek yang aku representasikan dalam program berbasis OOP merupakan instansi/ bentuk nyata dari sebuah konsep yang disebut dengan class. Oleh karena itu, class dapat juga aku sebutkan sebagai kerangka utama (blueprint) dari objek. Untuk mempermudah pemahaman konsep OO, aku menggunakan contoh berikut:
+
+Asumsikan aku ingin merepresentasikan Diriku dan Senja sebagai karyawan di suatu perusahaan X. Untuk merepresentasikan Diriku dan Senja, aku dapat membuat sebuah class yang nantinya akan mencakup properti-properti yang umumnya dimiliki oleh sebuah karyawan.
+
+Pada bahasa Python aku dapat membuat sebuah class dengan menggunakan syntax berikut.
+1 class Karyawan:
+2   pass
+
+Kemudian, dari class yang telah aku definisikan, aku dapat menciptakan objek (Diriku dan Senja) dari sebuah  _class_ dengan menggunakan _syntax_ berikut.
+1 aksara = Karyawan()
+2 senja = Karyawan()
