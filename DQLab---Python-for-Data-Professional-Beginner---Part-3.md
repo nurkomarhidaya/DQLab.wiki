@@ -229,6 +229,7 @@ Untuk menghitung pendapatan tambahan dari jumlah kerja lembur  dan jumlah proyek
 `aksara = Karyawan('Aksara', 25, 8500000)`
 
 `senja = Karyawan('Senja', 28, 12500000)`
+
 -----------
 
 untuk menambahkan pendapatan lembur diriku, aku dapat menggunakan fungsi lembur() pada objek aksara.
