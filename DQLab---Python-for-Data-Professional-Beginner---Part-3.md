@@ -283,3 +283,20 @@ Alamat: Jl. Jendral Sudirman, Blok 11
 No. Telp: (021) 95205XX
 
 Code Editor - [Tugas Peraktek livecode/161/301/1360](https://codeshare.io/VZO84R)
+
+# Encapsulation pada Python – Part 2
+Pada contoh di atas, terlihat bahwa atribut nama pada setiap objek dapat diakses secara bebas di luar scope dari sebuah class. Agar suatu properti ataupun fungsi dari sebuah class tidak dapat diakses secara bebas di luar scope milik suatu class, aku dapat mendefinisikan access modifier (level akses) saat sebuah atribut/fungsi didefinisikan.
+
+Terdapat 2 macam access modifier dalam Python, yakni.
+
+1. **Public access**: dapat aku definisikan dengan secara langsung menuliskan nama dari atribut/ fungsi. Dalam sebuah objek, atribut/fungsi yang bersifat public access dapat diakses di luar scope sebuah class
+1. **Private access**: dapat aku definisikan dengan menambahkan **double underscore** (__) sebelum menuliskan nama dari atribut/fungsi. Dalam sebuah objek, atribut/fungsi yang bersifat private access hanya dapat diakses di dalam scope sebuah class.
+
+Tugas:
+Untuk memperkuat pemahamanku terkait konsep enkapsulasi dalam paradigma OO, aku menggunakan contoh syntax dan mengetiknya pada live code editor:
+Pada potongan kode di atas, atribut **nama_perusahaan** bersifat **public** yang mengartikan bahwa aku dapat mengakses atribut ini di luar scope class Karyawan.
+tidak akan menyebabkan error dan menghasilkan output: **ABC**
+Kemudian, atribut **__nama**, **__usia**, **__pendapatan_tambahan**, **__insentif_lembur** dan pendapatan bersifat **private** sehingga atribut ini hanya dapat diakses di dalam scope class Karyawan.
+
+Saat aku mencoba mengakses atribut-atribut ini di luar scope **class Karyawan**, Python akan mengembalikan error yang menyatakan bahwa class Karyawan tidak memiliki atribut tersebut. Sebagai contoh,
+akan menyebabkan error yang menyatakan bahwa objek Karyawan tidak memiliki atribut  __nama
