@@ -73,12 +73,22 @@ Agar dapat membuat class Karyawan dengan baik, pertama, aku akan mempelajari car
 # Class dan Objek dalam Python - Part 3
 Berkaitan dengan kedua jenis atribut yang telah aku pelajari, aku menggunakan contoh berikut untuk memperkuat pemahamanku terkait dengan konsep **class attribute**.
 
-_Class_ Karyawan pada umumnya memiliki beberapa atribut seperti nama, usia, pendapatan serta nama perusahaan di mana karyawan tersebut bekerja. Untuk merepresentasikan diriku dan Senja sebagai karyawan yang bekerja di sebuah perusahaan yang sama (anggap saja perusahan ABC), aku dapat merepresentasikan dengan menggunakan konsep class attribute
-[Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
->## Definisikan class Karyawan
-> `class Karyawan:`
->     `nama_perusahaan = ABC`
+_Class_ Karyawan pada umumnya memiliki beberapa atribut seperti nama, usia, pendapatan serta nama perusahaan di mana karyawan tersebut bekerja. Untuk merepresentasikan diriku dan Senja sebagai karyawan yang bekerja di sebuah perusahaan yang sama (anggap saja perusahan ABC), aku dapat merepresentasikan dengan menggunakan konsep class attribute.
 
-# Inisiasi object yang dinyatakan dalam variabel aksara dan senja
-`aksara = Karyawan()`
-`senja = Karyawan()`
+[Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
+
+Menggunakan potongan kode di atas, nama_perusahaan sebagai class attribute dapat kita akses dengan menggunakan syntax: akan menghasilkan output: ABC
+
+Kemudian, sesuai dengan konsep yang telah aku pelajari sebelumnya, saat aku mengubah nilai atribut yang merupakan sebuah class attribute, nilai dari atribut akan berubah untuk seluruh objek.
+
+Saat perusahaan berubah nama, misalkan nama perusahaan berubah dari 'ABC' ke 'DEF', dikarenakan atribut nama_perusahaan merupakan sebuah class attribute, aku hanya cukup mengganti nama_perusahaan pada salah satu objek saja (tidak perlu mengganti nama_perusahaan milik seluruh objek). Contohnya:
+akan menghasilkan output: DEF
+
+Dengan merubah nama perusahaan, maka nama perusahaan milik objek Senja juga secara otomatis berubah menjadi DEF.
+
+## Tugas:
+Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep OOP:
+1. Definisikan Class Karyawan
+2. Inisiasi object yang dinyatakan dalam variabel Aksara dan Senja
+3. Cetak Nama Perusahaan melalui penggunaan keyword __class__
+4. Ubah Nama Perusahaan menjadi 'DEF' 
