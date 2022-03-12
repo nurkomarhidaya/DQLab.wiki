@@ -238,6 +238,20 @@ untuk menambahkan pendapatan tambahan proyek pada senja, aku dapat mengakses fun
 
 Selanjutnya, aku dapat menghitung total pendapatanku dan Senja
 
+`# Aksara melaksanakan lembur`
+
+`aksara.lembur()`
+
+`# Senja memiliki proyek tambahan`
+
+`senja.tambahan_proyek(2500000)`
+
+`# Cetak pendapatan total Aksara dan Senja`
+
+`print('Pendapatan Total Aksara: ' + str(aksara.total_pendapatan()))`
+
+`print('Pendapatan Total Senja: ' +str(senja.total_pendapatan()))`
+
 Layaknya proses pendefinisian fungsi pada Python, fungsi-fungsi dalam sebuah class juga dapat memiliki parameter (seperti fungsi tambahan_proyek dalam contoh) ataupun mengembalikan sebuah nilai (seperti fungsi total_pendapatan dalam contoh).
 
 [Code Editor - Behavior pada Class](https://codeshare.io/BAD1Pd)
