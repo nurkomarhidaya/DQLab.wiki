@@ -57,8 +57,8 @@ Asumsikan aku ingin merepresentasikan Diriku dan Senja sebagai karyawan di suatu
 
 Pada bahasa Python aku dapat membuat sebuah class dengan menggunakan syntax berikut.
 1. _class Karyawan:_
-2. _  pass__
+2. _pass__
 
 Kemudian, dari class yang telah aku definisikan, aku dapat menciptakan objek (Diriku dan Senja) dari sebuah  _class_ dengan menggunakan _syntax_ berikut.
-* 1 aksara = Karyawan()_
-* 2 senja = Karyawan()_
+1. _aksara = Karyawan()_
+2. _senja = Karyawan()_
