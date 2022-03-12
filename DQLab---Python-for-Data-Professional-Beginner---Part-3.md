@@ -190,9 +190,28 @@ Selain dapat mendefinisikan atribut, dalam sebuah class, aku diperbolehkan untuk
 
 Dari potongan kode yang telah aku gunakan, aku dapat menambahkan fungsi-fungsi berkaitan dengan class Karyawan. Sebagai contoh, seorang karyawan tentunya mungkin saja memiliki pendapatan tambahan berdasarkan banyaknya kerja lembur dan jumlah proyek yang telah diselesaikan.
 
-## Tugas:
+# Tugas:
 Untuk menghitung pendapatan tambahan dari jumlah kerja lembur  dan jumlah proyek yang diselesaikan oleh seorang karyawan dan mengakses pendapatan total dari seorang karyawan, aku dapat menuliskan potongan kode berikut
-
+---------
+`# Definisikan class Karyawan berikut dengan attribut dan fungsinya`
+`class Karyawan:`
+    `nama_perusahaan = 'ABC'`
+    `insentif_lembur = 250000`
+    `def __init__(self, nama, usia, pendapatan):`
+        `self.nama = nama`
+        `self.usia = usia`
+        `self.pendapatan = pendapatan`
+        `self.pendapatan_tambahan = 0`
+    `def lembur(self):`
+        `self.pendapatan_tambahan += self.insentif_lembur`
+    `def tambahan_proyek(self, insentif_proyek):`
+    	`self.pendapatan_tambahan += insentif_proyek`
+    `def total_pendapatan(self):`
+    	`return self.pendapatan + self.pendapatan_tambahan`
+`# Buat object dari karwayan bernama Aksara dan Senja`
+`aksara = Karyawan('Aksara', 25, 8500000)`
+`senja = Karyawan('Senja', 28, 12500000)`
+-----------
 untuk menambahkan pendapatan lembur diriku, aku dapat menggunakan fungsi lembur() pada objek aksara.
 
 untuk menambahkan pendapatan tambahan proyek pada senja, aku dapat mengakses fungsi tambahan_proyek() pada objek senja
