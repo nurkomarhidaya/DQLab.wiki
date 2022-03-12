@@ -109,3 +109,39 @@ Pada bahasa pemrograman Python, setiap fungsi (termasuk constructor) akan meneri
 Terakhir, aku belajar bahwa objek aksara dan senja diizinkan untuk memiliki nama, usia dan pendapatan yang berbeda. Untuk mengakses instance attribute dalam sebuah class, aku perlu menuliskan sintaks self diikuti dengan tanda titik (.) sebelum nama atribut.
 
 Code Editor : [Class dan Objek dalam Python - Part 4](https://codeshare.io/78Dkpo)
+
+Quiz
+Berdasarkan potongan kode berikut.
+
+ `class Karyawan: `
+
+     `nama_perusahaan = 'ABC'`
+
+     `def __init__(self, nama, usia, pendapatan):`
+
+         `self.nama = nama`
+
+         `self.usia = usia`
+
+         `self.pendapatan = pendapatan`
+
+         `if usia > 30:`
+
+             `self.pendapatan += 1500000`
+
+
+ `karyawan_1 = Karyawan('Budi', 35, 7500000)`
+
+ `karyawan_2 = Karyawan('Didi', 30, 8000000)`
+
+_total_pengeluaran = karyawan_1.pendapatan + karyawan_2.pendapatan _
+_print(total_pengeluaran)_
+
+Potongan kode di atas akan menghasilkan output.
+JAWABAN : 17000000
+
+* 15500000
+* 17000000
+* 18500000
+* 20000000
+* 25000000
