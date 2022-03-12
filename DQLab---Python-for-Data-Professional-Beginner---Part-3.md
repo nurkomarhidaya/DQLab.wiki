@@ -92,3 +92,6 @@ Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep
 4. Ubah Nama Perusahaan menjadi 'DEF' 
 
 `Code Editor` : [Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
+
+# Class dan Objek dalam Python - Part 4
+Code Editor : [Class dan Objek dalam Python - Part 4](https://codeshare.io/78Dkpo)
