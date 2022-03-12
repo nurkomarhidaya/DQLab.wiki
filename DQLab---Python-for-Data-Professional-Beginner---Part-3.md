@@ -57,8 +57,15 @@ Asumsikan aku ingin merepresentasikan Diriku dan Senja sebagai karyawan di suatu
 
 Pada bahasa Python aku dapat membuat sebuah class dengan menggunakan syntax berikut.
 1. _class Karyawan:_
-2. _pass__
+2. _pass_
 
 Kemudian, dari class yang telah aku definisikan, aku dapat menciptakan objek (Diriku dan Senja) dari sebuah  _class_ dengan menggunakan _syntax_ berikut.
 1. _aksara = Karyawan()_
 2. _senja = Karyawan()_
+
+# Class dan Objek dalam Python - Part 2
+Pada bagian pertama, aku telah berhasil membuat sebuah class dan objek-objek sebagai bentuk realisasi dari sebuah class. Akan tetapi, class yang telah aku definisikan belum memiliki atribut ataupun fungsi-fungsi yang dapat merepresentasikan objek Karyawan dengan baik.
+
+Agar dapat membuat class Karyawan dengan baik, pertama, aku akan mempelajari cara merepresentasikan atribut/properti dalam sebuah class.  Dalam sebuah class, aku dapat mendefinisikan dua jenis atribut yaitu.
+1. **Class Attribute** adalah properti/atribut yang bernilai sama untuk oleh seluruh objek 
+2. Instance Attribute adalah properti/atribut yang nilainya berbeda-beda untuk setiap objek dari sebuah class.
