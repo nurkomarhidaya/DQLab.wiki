@@ -202,3 +202,36 @@ Selanjutnya, aku dapat menghitung total pendapatanku dan Senja
 Layaknya proses pendefinisian fungsi pada Python, fungsi-fungsi dalam sebuah class juga dapat memiliki parameter (seperti fungsi tambahan_proyek dalam contoh) ataupun mengembalikan sebuah nilai (seperti fungsi total_pendapatan dalam contoh).
 
 [Code Editor - Behavior pada Class](https://codeshare.io/BAD1Pd)
+
+## TUGAS PERAKTEK
+# Definisikan class Karyawan
+class Karyawan:
+    def ___(self, nama, usia, pendapatan, insentif_lembur): 
+        self.nama = ___
+        self.usia = ___
+        self.pendapatan = ___ 
+        self.pendapatan_tambahan = 0
+        self.insentif_lembur = ___ 
+    def lembur(self):
+        self.pendapatan_tambahan += ___ 
+    def tambahan_proyek(self, jumlah_tambahan):
+        self.pendapatan_tambahan += ___ 
+    def total_pendapatan(self):
+        return ___ 
+# Definisikan class Perusahaan
+1. class Perusahaan:
+1.     def ___(self, nama, alamat, nomor_telepon): 
+1.         self.nama = ___
+1.         self.alamat = ___ 
+1.         self.nomor_telepon = ___
+1.         self.list_karyawan = ___
+1.     def aktifkan_karyawan(self, karyawan): 
+1.         self.list_karyawan.___(___)
+1.     def nonaktifkan_karyawan(self, nama_karyawan): 
+1.         karyawan_nonaktif = None
+1.         for karyawan in ___:
+1.             if karyawan.nama == ___: 
+1.                 karyawan_nonaktif = ___ 
+1.                 break
+1.         if karyawan_nonaktif is not None: 
+1.             self.list_karyawan.___(___)
