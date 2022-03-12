@@ -75,8 +75,6 @@ Berkaitan dengan kedua jenis atribut yang telah aku pelajari, aku menggunakan co
 
 _Class_ Karyawan pada umumnya memiliki beberapa atribut seperti nama, usia, pendapatan serta nama perusahaan di mana karyawan tersebut bekerja. Untuk merepresentasikan diriku dan Senja sebagai karyawan yang bekerja di sebuah perusahaan yang sama (anggap saja perusahan ABC), aku dapat merepresentasikan dengan menggunakan konsep class attribute.
 
-[Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
-
 Menggunakan potongan kode di atas, nama_perusahaan sebagai class attribute dapat kita akses dengan menggunakan syntax: akan menghasilkan output: ABC
 
 Kemudian, sesuai dengan konsep yang telah aku pelajari sebelumnya, saat aku mengubah nilai atribut yang merupakan sebuah class attribute, nilai dari atribut akan berubah untuk seluruh objek.
@@ -92,3 +90,4 @@ Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep
 2. Inisiasi object yang dinyatakan dalam variabel Aksara dan Senja
 3. Cetak Nama Perusahaan melalui penggunaan keyword __class__
 4. Ubah Nama Perusahaan menjadi 'DEF' 
+Code Editor : [Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
