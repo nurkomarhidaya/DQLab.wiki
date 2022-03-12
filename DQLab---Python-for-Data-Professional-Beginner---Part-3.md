@@ -94,4 +94,18 @@ Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep
 `Code Editor` : [Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
 
 # Class dan Objek dalam Python - Part 4
+Pada bagian sebelumnya aku telah mempelajari contoh deklarasi class Karyawan; nama, usia dan pendapatan karyawan adalah contoh dari konsep instance attribute. Hal ini dikarenakan setiap karyawan tentunya dapat memiliki nama, usia dan pendapatan yang berbeda.
+
+## Tugas: 
+Untuk merepresentasikan instance attribute milik Aksara, aku mengetik potongan kode berikut pada live code editor:
+
+## Penjelasan:
+Dari potongan kode di atas, atribut nama, usia dan pendapatan merupakan contoh dari instance variabel. Sebagai tambahan, fungsi **__init__()** di dalam class Karyawan secara khusus disebut sebagai constructor. Melalui sebuah constructor, aku dapat meng-assign (menginisialisasi) atribut-atribut milik sebuah objek.
+
+Pada bahasa pemrograman Python, setiap fungsi (termasuk constructor) akan menerima dirinya sendiri (self) sebagai parameter pertama dari fungsi. Kemudian, aku dapat menambahkan parameter-parameter lain setelah parameter self sesuai dengan kebutuhan. Seperti pada contoh di atas, saat objek dibuat (diinisialisasi), aku dapat melemparkan nama, usia dan pendapatan melalui syntax,
+
+`aksara = Karyawan('Aksara', 25, 8500000)`
+
+Terakhir, aku belajar bahwa objek aksara dan senja diizinkan untuk memiliki nama, usia dan pendapatan yang berbeda. Untuk mengakses instance attribute dalam sebuah class, aku perlu menuliskan sintaks self diikuti dengan tanda titik (.) sebelum nama atribut.
+
 Code Editor : [Class dan Objek dalam Python - Part 4](https://codeshare.io/78Dkpo)
