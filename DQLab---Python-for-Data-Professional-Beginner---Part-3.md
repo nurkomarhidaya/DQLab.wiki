@@ -56,9 +56,9 @@ Setiap objek yang aku representasikan dalam program berbasis OOP merupakan insta
 Asumsikan aku ingin merepresentasikan Diriku dan Senja sebagai karyawan di suatu perusahaan X. Untuk merepresentasikan Diriku dan Senja, aku dapat membuat sebuah class yang nantinya akan mencakup properti-properti yang umumnya dimiliki oleh sebuah karyawan.
 
 Pada bahasa Python aku dapat membuat sebuah class dengan menggunakan syntax berikut.
-1 class Karyawan:
-2   pass
+* 1 class Karyawan:
+* 2   pass
 
 Kemudian, dari class yang telah aku definisikan, aku dapat menciptakan objek (Diriku dan Senja) dari sebuah  _class_ dengan menggunakan _syntax_ berikut.
-1 aksara = Karyawan()
-2 senja = Karyawan()
+* 1 aksara = Karyawan()
+* 2 senja = Karyawan()
