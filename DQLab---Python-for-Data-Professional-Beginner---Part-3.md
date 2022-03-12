@@ -68,4 +68,4 @@ Pada bagian pertama, aku telah berhasil membuat sebuah class dan objek-objek seb
 
 Agar dapat membuat class Karyawan dengan baik, pertama, aku akan mempelajari cara merepresentasikan atribut/properti dalam sebuah class.  Dalam sebuah class, aku dapat mendefinisikan dua jenis atribut yaitu.
 1. **Class Attribute** adalah properti/atribut yang bernilai sama untuk oleh seluruh objek 
-2. Instance Attribute adalah properti/atribut yang nilainya berbeda-beda untuk setiap objek dari sebuah class.
+2. **Instance Attribute** adalah properti/atribut yang nilainya berbeda-beda untuk setiap objek dari sebuah class.
