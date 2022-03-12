@@ -427,8 +427,8 @@ Potongan kode di atas akan menghasilkan output.
 
 JAWABAN : Kata 'Bersuara' diikuti dengan kata 'Guk'
 
-* 1. Kata 'Bersuara' diikuti dengan kata 'Guk'
-* 1. Kata 'Bersuara' sebanyak dua kali
-* 1. Kata 'Bersuara' sebanyak satu kali
-* 1. Kata 'Guk' sebanyak dua kali
-* 1. Tidak menghasilkan output apa-apa
+* Kata 'Bersuara' diikuti dengan kata 'Guk'
+* Kata 'Bersuara' sebanyak dua kali
+* Kata 'Bersuara' sebanyak satu kali
+* Kata 'Guk' sebanyak dua kali
+* Tidak menghasilkan output apa-apa
