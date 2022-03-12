@@ -302,3 +302,92 @@ Saat aku mencoba mengakses atribut-atribut ini di luar scope **class Karyawan**,
 akan menyebabkan error yang menyatakan bahwa objek Karyawan tidak memiliki atribut  __nama
 
 Code Editor : [Encapsulation pada Python -](https://codeshare.io/JbyEJZ)
+---------------
+# Inheritance pada Python – Part 2
+
+Pada bagian pertama aku telah mempelajari bagaimana child class mewarisi fungsi/atribut dari parent class dengan menggunakan fungsi super(). Melalui konsep inheritance, child class dapat memodifikasi atribut/ fungsi yang diwarisi oleh sebuah parent class dengan mendefinisikan ulang atribut/ fungsi menggunakan nama yang sama. 
+
+Aku mencoba contoh berikut dengan Live Code Editor
+
+ `# Definisikan class Karyawan (sebagai base class)`
+
+ `class Karyawan: `
+
+      `nama_perusahaan = 'ABC' `
+
+      `insentif_lembur = 250000`
+
+      `def __init__(self, nama, usia, pendapatan): `
+
+          `self.nama = nama`
+
+          `self.usia = usia `
+
+          `self.pendapatan = pendapatan `
+
+          `self.pendapatan_tambahan = 0`
+
+      `def lembur(self):`
+
+          `self.pendapatan_tambahan += self.insentif_lembur `
+
+      `def tambahan_proyek(self, insentif_proyek):`
+
+          `self.pendapatan_tambahan += insentif_proyek `
+
+      `def total_pendapatan(self):`
+
+          `return self.pendapatan + self.pendapatan_tambahan`
+
+`# Buat class turunan (sebagai inherit class) dari class karyawan, `
+
+`# yaitu class AnalisData`
+
+`class AnalisData(Karyawan):`
+
+    `def __init__(self, nama, usia, pendapatan):`
+
+    `# melakukan pemanggilan konstruktur class Karyawan `
+
+        `super().__init__(nama, usia, pendapatan)`
+
+`# Buat kembali class turunan (sebagai inherit class) dari class karyawan,  `
+
+`# yaitu class IlmuwanData`
+
+`class IlmuwanData(Karyawan):`
+
+    `# mengubah atribut insentif_lembur yang digunakan pada fungsi lembur()`
+
+    `insentif_lembur = 500000`
+
+    `def __init__(self, nama, usia, pendapatan): `
+
+        `super().__init__(nama, usia, pendapatan)`
+
+Fungsi lembur pada objek aksara sebagai bagian dari class AnalisData akan menambahkan total_pendapatan milik objek sebesar 250000 mengikuti insentif_lembur milik class Karyawan
+
+`# Buat objek karyawan yang bekerja sebagai AnalisData`
+
+`aksara = AnalisData('Aksara', 25, 8500000)`
+
+`aksara.lembur()`
+
+`print(aksara.total_pendapatan())`
+
+**akan menghasilkan output: 8750000**
+
+Selanjutnya,
+fungsi lembur pada objek senja sebagai bagian dari class IlmuwanData akan menambahkan total_pendapatan milik objek sebesar 500000 dikarenakan class IlmuwanData telah mendefinisikan kembali nilai insentif lembur menjadi 500000
+
+`# Buat objek karyawan yang bekerja sebagai IlmuwanData`
+
+`senja = IlmuwanData('Senja', 28, 13000000)`
+
+`senja.lembur()`
+
+`print(senja.total_pendapatan())`
+
+**akan menghasilkan output: 13500000**
+
+Code Editor : [Inheritance pada Python – Part 2 - ](https://codeshare.io/Rby9OV)
