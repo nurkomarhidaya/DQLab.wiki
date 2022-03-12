@@ -391,3 +391,44 @@ fungsi lembur pada objek senja sebagai bagian dari class IlmuwanData akan menamb
 **akan menghasilkan output: 13500000**
 
 Code Editor : [Inheritance pada Python – Part 2 - ](https://codeshare.io/Rby9OV)
+
+## Quiz1
+Berdasarkan potongan kode berikut.
+
+`class Mamalia:`
+
+    `def __init__(self, nama):`
+
+        `self.__nama = nama`
+
+    `def interaksi(self):`
+
+        `print('Bersuara')`
+
+`class Anjing(Mamalia):`
+
+    `def interaksi(self):`
+
+        `print('Guk')`
+
+`class Manusia(Mamalia):`
+
+    `pass`
+
+`blacky = Anjing('Blacky')`
+
+`toni = Manusia('Toni')`
+
+`toni.interaksi()`
+
+`blacky.interaksi()`
+
+Potongan kode di atas akan menghasilkan output.
+
+JAWABAN : Kata 'Bersuara' diikuti dengan kata 'Guk'
+
+1. Kata 'Bersuara' diikuti dengan kata 'Guk'
+1. Kata 'Bersuara' sebanyak dua kali
+1. Kata 'Bersuara' sebanyak satu kali
+1. Kata 'Guk' sebanyak dua kali
+1. Tidak menghasilkan output apa-apa
