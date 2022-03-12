@@ -271,7 +271,7 @@ Aku mengangguk dan siap bertempur. Terakhir aku menyelipkan fungsi untuk menghit
 
 Tugas:
 Lengkapi class Karyawan dan class Perusahaan menggunakan potongan kode pada Live Code Editor.
-Code Editor : [Tugas Peraktek](https://codeshare.io/8pVmZd)
+Code Editor : [Tugas Peraktek- livecode/161/301/1359](https://codeshare.io/8pVmZd)
 
 ## Tugas Praktek
 Sekitar satu jam lebih berkutat depan laptop, kode aku kelar juga! Tapi, sebelum kutunjukkan pada Senja, lebih baik aku coba simulasikan dulu. Kuambil post-it kuning di ujung meja dan kugambar tabel berisi daftar perusahaan dan karyawan sebagai contoh, lengkap dengan pendapatan tetap dan tambahan yang diterima.
