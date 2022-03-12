@@ -90,4 +90,5 @@ Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep
 2. Inisiasi object yang dinyatakan dalam variabel Aksara dan Senja
 3. Cetak Nama Perusahaan melalui penggunaan keyword __class__
 4. Ubah Nama Perusahaan menjadi 'DEF' 
-Code Editor : [Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
+
+`Code Editor` : [Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
