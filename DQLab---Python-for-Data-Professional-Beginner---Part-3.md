@@ -300,4 +300,5 @@ Kemudian, atribut **__nama**, **__usia**, **__pendapatan_tambahan**, **__insenti
 
 Saat aku mencoba mengakses atribut-atribut ini di luar scope **class Karyawan**, Python akan mengembalikan error yang menyatakan bahwa class Karyawan tidak memiliki atribut tersebut. Sebagai contoh,
 akan menyebabkan error yang menyatakan bahwa objek Karyawan tidak memiliki atribut  __nama
+
 Code Editor : [Encapsulation pada Python -](https://codeshare.io/JbyEJZ)
