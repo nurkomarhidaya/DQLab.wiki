@@ -192,9 +192,13 @@ Dari potongan kode yang telah aku gunakan, aku dapat menambahkan fungsi-fungsi b
 
 ## Tugas:
 Untuk menghitung pendapatan tambahan dari jumlah kerja lembur  dan jumlah proyek yang diselesaikan oleh seorang karyawan dan mengakses pendapatan total dari seorang karyawan, aku dapat menuliskan potongan kode berikut
+
 untuk menambahkan pendapatan lembur diriku, aku dapat menggunakan fungsi lembur() pada objek aksara.
+
 untuk menambahkan pendapatan tambahan proyek pada senja, aku dapat mengakses fungsi tambahan_proyek() pada objek senja
+
 Selanjutnya, aku dapat menghitung total pendapatanku dan Senja
+
 Layaknya proses pendefinisian fungsi pada Python, fungsi-fungsi dalam sebuah class juga dapat memiliki parameter (seperti fungsi tambahan_proyek dalam contoh) ataupun mengembalikan sebuah nilai (seperti fungsi total_pendapatan dalam contoh).
 
 [Behavior pada Class](https://codeshare.io/BAD1Pd)
