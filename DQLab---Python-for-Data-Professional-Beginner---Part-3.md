@@ -580,4 +580,5 @@ Aku menggunakan potongan kode berikut dan mengetiknya pada Live Code Editor:
 `print(aksara.total_pendapatan())`
 
 akan menghasilkan output: 9175000
+
 Code Editor : [Polymorphism pada Python - Part 2](https://codeshare.io/JbyeJd)
