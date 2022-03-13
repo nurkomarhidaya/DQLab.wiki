@@ -91,7 +91,8 @@ Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep
 3. Cetak Nama Perusahaan melalui penggunaan keyword __class__
 4. Ubah Nama Perusahaan menjadi 'DEF' 
 
-Code Editor.
+**Code Editor.**
+
 `# Definisikan class Karyawan`
 
 `class Karyawan:`
@@ -120,7 +121,7 @@ Code Editor.
 
 `print(senja.__class__.nama_perusahaan)`
 
-Code Editor` : [Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
+**Code Editor **: [Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
 
 # Class dan Objek dalam Python - Part 4
 Pada bagian sebelumnya aku telah mempelajari contoh deklarasi class Karyawan; nama, usia dan pendapatan karyawan adalah contoh dari konsep instance attribute. Hal ini dikarenakan setiap karyawan tentunya dapat memiliki nama, usia dan pendapatan yang berbeda.
