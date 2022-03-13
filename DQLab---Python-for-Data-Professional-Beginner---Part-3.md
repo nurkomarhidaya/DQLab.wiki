@@ -670,7 +670,7 @@ Sembari menyeruput kopi hangat, aku mulai memasukkan informasi yang cukup untuk 
 
         `self.pendapatan_tambahan += nilai_proyek * 0.01`
 
-### Tugas Praktek
+### Tugas Praktek (livecode/161/304/1376?pr=0)
 Di luar sudah menggelap. Gerobak nasi goreng yang biasanya menunggu di depan kantor tiap pukul tujuh sudah tampak. Aku masih saja larut dalam pekerjaan.
 
 “Masih di sini, Aksara? Belum pulang?” tegur Senja yang baru saja keluar dari ruangan.
@@ -764,4 +764,5 @@ Code Editor.
 
         `return`
 
+Code Editor, [livecode/161/304/1376](https://codeshare.io/4e3NMK)
 
