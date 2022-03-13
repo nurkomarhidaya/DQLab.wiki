@@ -432,3 +432,80 @@ JAWABAN : Kata 'Bersuara' diikuti dengan kata 'Guk'
 * Kata 'Bersuara' sebanyak satu kali
 * Kata 'Guk' sebanyak dua kali
 * Tidak menghasilkan output apa-apa
+
+# Polymorphism pada Python - Part 1
+Selain dapat mendefinisikan ulang nilai dari atribut yang diwarisi oleh parent class seperti pada contoh di atas, aku juga dapat juga dapat mendefinisikan ulang fungsi yang telah diwarisi oleh parent class.
+
+Saat aku mendefinisikan kembali fungsi yang telah diwarisi oleh parent class, secara tidak langsung aku telah menerapkan salah satu mekanisme yang secara khusus pada paradigma OO disebut dengan istilah polymorphism
+
+Tugas:
+Aku menerapkan Polymorphism dengan mengetik potongan kode berikut pada Live Code Editor
+
+`# Definisikan class Karyawan (sebagai base class)`
+
+`class Karyawan: `
+
+    `nama_perusahaan = 'ABC' `
+
+    `insentif_lembur = 250000`
+
+    `def __init__(self, nama, usia, pendapatan): `
+
+        `self.nama = nama`
+
+        `self.usia = usia `
+
+        `self.pendapatan = pendapatan `
+
+        `self.pendapatan_tambahan = 0`
+
+    `def lembur(self):`
+
+        `self.pendapatan_tambahan += self.insentif_lembur `
+
+    `def tambahan_proyek(self, insentif_proyek):`
+
+        `self.pendapatan_tambahan += insentif_proyek `
+
+    `def total_pendapatan(self):`
+
+        `return self.pendapatan + self.pendapatan_tambahan`
+
+Aku melakukan pemanggilan konstruktur class Karyawan, menerapkan polymorphism dengan mendefinisikan kembali fungsi lembur() pada AnalisData, dan menambahkan 10% tambahan pendapatan pada class AnalisData
+
+`# Buat class turunan (sebagai inherit class) dari class karyawan, `
+
+`# yaitu class AnalisData`
+
+`class AnalisData(Karyawan):`
+
+    `def __init__(self, nama, usia, pendapatan):`
+
+    `# melakukan pemanggilan konstruktur class Karyawan `
+
+        `super().__init__(nama, usia, pendapatan)`
+
+    `# menerapkan polymorphism dengan mendefinisikan kembali fungsi `
+
+    `# lembur() pada class AnalisData `
+
+    `def lembur(self):`
+
+        `# pendapatan tambahan pada class AnalisData sebesar`
+
+        `# 10 % dari pendapatannya.`
+
+        `self.pendapatan_tambahan += int(self.pendapatan * 0.1)`
+
+
+fungsi **lembur()** pada objek **aksara**sebagai bagian dari **class AnalisData** akan menambahkan **total_pendapatan** milik objek sebesar 850000 (10% dari pendapatannya) mengikuti definisi dari fungsi **lembur()** pada class AnalisData
+
+`# Buat objek karyawan yang bekerja sebagai AnalisData`
+
+`aksara = AnalisData('Aksara', 25, 8500000)`
+
+`aksara.lembur()`
+
+`print(aksara.total_pendapatan())`
+
+akan menghasilkan output: 9350000.
