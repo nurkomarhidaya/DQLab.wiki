@@ -596,7 +596,7 @@ Sembari menyeruput kopi hangat, aku mulai memasukkan informasi yang cukup untuk 
 
 “Oke,” aku mencatat itu sebagai penghitungan akhir dan mulai menulis kodenya.
 
-## Code Editor :
+## Code Editor [Tugas Praktek](https://codeshare.io/X8vj0o):
 
 `# Definisikan class Karyawan`
 
