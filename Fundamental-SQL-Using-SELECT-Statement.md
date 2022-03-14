@@ -138,6 +138,15 @@ Selain itu, juga ada MariaDB yang juga gratis atau open source, IBM DB2, Microso
 Umumnya RDBMS menggunakan SQL untuk mengakses database dan produk RDBMS tidak hanya satu macam saja tetapi ada berbagai macam produk, maka SQL syntax pun bisa jadi sedikit berbeda untuk setiap produk tersebut. Berikut contoh perbandingan MySQL, Oracle, dan SQLSERVER untuk menampilkan beberapa baris data dari suatu tabel :
 
 ## Quiz:Mana Saja yang merupakan nama produk RDBMS ?
+Dari daftar berikut, mana saja yang merupakan nama dari RDBMS:
+
+JAWABAN - PostgreSQL, MariaDB, SQLite, OracleDB
+
+* MySQL, PostgreSQL, OracleDB, Microsoft
+* PostgreSQL, MariaDB, SQLite, OracleDB
+* MySQL, MongoDB, PostgreSQL, SQL Server
+* PostgreSQL, Microsoft, MongoDB, MySQL
+
 ## Struktur Penyimpanan RDBMS
 ## Quiz: Mana Urutan Hirarki Yang Benar ?
 ## Tabel dan Kolom
