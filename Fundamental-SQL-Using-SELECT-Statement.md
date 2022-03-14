@@ -157,7 +157,26 @@ Sebagai penyimpan data, sistem database relasional memiliki struktur hirarki obj
 Dari sini aku belajar informasi menarik yaitu setiap database bisa berisi beberapa tabel, dan setiap tabel bisa terdiri dari beberapa kolom. Di setiap database, tabel dan kolom memiliki nama sendiri sebagai identitas mereka. Tabel dan kolom inilah yang akan diisi data yang kemudian membentuk row (baris data). 
 
 ## Quiz: Mana Urutan Hirarki Yang Benar ?
+Manakah urutan dari atas ke bawah yang benar untuk objek penyimpanan data di RDBMS?
+
+JAWABAN - Database --> Tabel --> Kolom
+
+* Database --> Tabel --> Baris --> Kolom
+* Tabel --> Database --> Baris
+* Database --> Tabel --> Kolom
+* Tabel --> Kolom --> Database
+
 ## Tabel dan Kolom
+Gambar berikut adalah contoh suatu Tabel dalam database. Karena setiap tabel dalam database memiliki nama, maka, nama tabel ini adalah ms_produk.
+
+Jika aku perhatikan, struktur tabel ms_produk terdiri dari empat kolom (column), masing-masing dengan nama berikut:
+* no_urut
+* kode_produk
+* nama_produk
+* harga
+
+Dan dalam tabel tersebut terdapat 10 baris data (row) dengan isi data yang bervariasi, contoh isi data untuk kolom "nama_produk" pada baris kelima adalah "Gift Voucher DQLab 250rb".
+
 ## Quiz: Apa Nama Komponen Tabel Ini ?
 ## Quiz: Mana yang sisebut Sebagai row ?
 ## Kesimpulan
