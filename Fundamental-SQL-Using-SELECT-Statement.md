@@ -195,8 +195,67 @@ Aku mulai membuka catataanku, mengambil pena, dan menuliskan apa yang aku pelaja
  
 # Penggunaan Perintah SELECT… FROM…
 ## Pendahuluan
+“Nja, aku sudah selesai dengan SQL dan RDMS. Sekarang mau lanjut ke materi SELECT. Ada catatan penting darimu soal materi lanjutan ini?” tanyaku karena biasanya Senja punya catatan khusus untuk tiap materi.
+
+“Oh, sudah? Kalau mau pakai perintah SELECT untuk akses data, lebih baik belajarnya langsung praktik. Sini perhatikan, sambil bawa modulnya,”
+
 ## Mengambil Seluruh Kolom dalam suatu Tabel
+“Jadi, bagaimana cara mengakses data dari database, Nja? Soalnya sejauh aku mencoba, aku sudah dapat hak akses tapi tidak paham cara membuka maupun mengakses tabel dan data dari database.”
+
+Aku akhirnya menyampaikan kendalaku pada Senja.
+
+“Untuk mengakses data di database, kita dapat menggunakan **SELECT** statement. Pada SELECT statement kita menyatakan kolom - kolom mana saja yang ingin kita tampilkan dari suatu tabel di database. SELECT statement tidak berdiri sendiri. Setelah menyatakan kolom - kolom yang ingin ditampilkan, kita melanjutkan dengan FROM. Di FROM inilah kita menyatakan dari tabel mana data yang ingin kita tampilkan berada. **SELECT… FROM…** adalah statement paling sederhana di SQL, dan merupakan bagian utama dari query. Kita tidak bisa meng-query data tanpa menggunakan statement ini,” jelas Senja.
+
+Senja juga menunjukkan padaku Query dasar dan sederhana perintah SELECT yang berfungsi untuk menampilkan seluruh kolom, sebagai berikut:
+
+* Kata awal, yaitu SELECT digunakan untuk menginformasikan kepada sistem bahwa kita ingin mengambil data. 
+* Tanda * (bintang) artinya seluruh kolom perlu diambil dari tabel yang dirujuk. Tanda ini sering juga disebut sebagai wildcard.
+* **FROM [NAMA_TABLE]**, artinya table yang akan diambil datanya.
+* Tanda ; (titik koma) adalah tanda yang menyatakan akhir dari perintah SELECT atau SQL lain.
+ 
+Senja mengajak aku untuk langsung mempraktekkan perintah SQL SELECT untuk menampilkan data pada tabel yang bernama **ms_produk**.
+
+`SELECT * FROM ms_produk;`
+
+> +---------+-------------+------------------------------------+--------+
+
+> | no_urut | kode_produk | nama_produk                        | harga  |
+
+> +---------+-------------+------------------------------------+--------+
+
+> |       1 | prod-01     | Kotak Pensil DQLab                 |  62500 |
+
+> |       2 | prod-02     | Flashdisk DQLab 64 GB              |  55000 |
+
+> |       3 | prod-03     | Gift Voucher DQLab 100rb           | 100000 |
+
+> |       4 | prod-04     | Flashdisk DQLab 32 GB              |  40000 |
+
+> |       5 | prod-05     | Gift Voucher DQLab 250rb           | 250000 |
+
+> |       6 | prod-06     | Pulpen Multifunction + Laser DQLab |  92500 |
+
+> |       7 | prod-07     | Tas Travel Organizer DQLab         |  48000 |
+
+> |       8 | prod-08     | Gantungan Kunci DQLab              |  15800 |
+
+> |       9 | prod-09     | Buku Planner Agenda DQLab          |  92000 |
+
+> |      10 | prod-10     | Sticky Notes DQLab 500 sheets      |  55000 |
+
+> +---------+-------------+------------------------------------+--------+
+
 ## Mengambil satu kolom dari tabel
+Aku sudah cukup paham dengan penjelasan Senja tadi. Tapi, masih ada satu yang mengganjal. “Bagaimana kalau aku hanya ingin menampilkan satu kolom saja dari suatu tabel/data, Nja?”
+
+“Secara umum penggunaan perintah SELECT untuk mengambil satu kolom dinyatakan oleh sintaks berikut ini,” ujar Senja sambil menggeser layar laptopnya agar bisa kuperhatikan:
+
+“Kita coba ya dengan menampilkan data pelanggan yang ada di database. Kita sudah menggunakan perintah SELECT sebelumnya untuk mengambil seluruh kolom. Nah, berikut adalah contoh query untuk mengambil satu kolom saja yaitu nama_produk,” tambah Senja.
+
+Aku mencatat beberapa tampilan penting yang menjadi contoh dari Senja buatku.
+
+Ketikkan perintah berikut pada code editor dan kemudian klik tombol Run,
+
 ## Quiz: Mana Perintah SQL yang benar ?
 ## Mengambil lebih dari satu kolom dari tabel
 ## Quiz: Mana perintah SQL yang benar ?
