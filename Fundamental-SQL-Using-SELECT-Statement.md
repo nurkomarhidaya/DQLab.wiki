@@ -634,6 +634,21 @@ HASIL-
 +------------+
 
 ## Menggunakan Alias Pada Tabel
+Selain kolom, nama alias juga bisa digunakan untuk tabel dengan menggunakan keyword AS setelah nama tabel. Dan, keyword ini juga bisa digunakan atau tidak. Umumnya penggunaan alias pada tabel jika nama tabel tersebut cukup panjang dan muncul atau dirujuk beberapa kali dalam query. Sehingga dengan menggunakan alias pada tabel, dapat menghemat waktu dalam menuliskan query, khususnya untuk query yang cukup rumit, panjang dan melibatkan banyak tabel.
+
+Penulisannya adalah sebagai berikut.
+
+`Select nama_kolom FROM nama_tabel AS nama_tabel_baru;`
+
+Berikut adalah contoh untuk menggunakan alias pada tabel **ms_produk** menjadi **t1**.
+
+`select * from ms_produk as t1`
+
+### Tugas:
+Ganti nama tabel **ms_produk** menjadi **t2** dan tampilkan seluruh isinya tanpa menggunakan keyword **AS**.
+
+`select * from ms_produk t2`
+
 ## Prefik dengan Alias Tebel
 ## Quiz: Mana Kombinasi Prefik dan Alias yang Benar ?
 ## Kesimpulan
