@@ -566,7 +566,73 @@ Prefix dan alias juga dapat digunakan secara bersamaan.
 
 Aku menerapkannya dengan tabel ms_produk, menggunakan prefix nama tabel dan alias untuk merubah nama_produk menjadi nama. 
 
-SELECT ms_produk.nama_produk AS nama FROM ms_produk
+`SELECT ms_produk.nama_produk AS nama FROM ms_produk`
+
++------------------------------------+
+
+| nama                               |
+
++------------------------------------+
+
+| Kotak Pensil DQLab                 |
+
+| Flashdisk DQLab 64 GB              |
+
+| Gift Voucher DQLab 100rb           |
+
+| Flashdisk DQLab 32 GB              |
+
+| Gift Voucher DQLab 250rb           |
+
+| Pulpen Multifunction + Laser DQLab |
+
+| Tas Travel Organizer DQLab         |
+
+| Gantungan Kunci DQLab              |
+
+| Buku Planner Agenda DQLab          |
+
+| Sticky Notes DQLab 500 sheets      |
+
++------------------------------------+
+ 
+### Tugas:
+Tampilkan kolom **harga** dari tabel **ms_produk** dengan nama alias **harga_jual** lengkap dengan prefix.
+
+Jika berjalan dengan lancar, Live Code Editor akan mengeluarkan hasil sebagai berikut.
+
+`select ms_produk.harga as harga_jual from ms_produk`
+
+HASIL-
+
++------------+
+
+| harga_jual |
+
++------------+
+
+|      62500 |
+
+|      55000 |
+
+|     100000 |
+
+|      40000 |
+
+|     250000 |
+
+|      92500 |
+
+|      48000 |
+
+|      15800 |
+
+|      92000 |
+
+|      55000 |
+
++------------+
+
 ## Menggunakan Alias Pada Tabel
 ## Prefik dengan Alias Tebel
 ## Quiz: Mana Kombinasi Prefik dan Alias yang Benar ?
