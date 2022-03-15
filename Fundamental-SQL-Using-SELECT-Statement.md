@@ -650,6 +650,63 @@ Ganti nama tabel **ms_produk** menjadi **t2** dan tampilkan seluruh isinya tanpa
 `select * from ms_produk t2`
 
 ## Prefik dengan Alias Tebel
+Aku menyela sebentar penjelasan Senja karena masih penasaran mengenai Prefix ini.
+
+“Nja, kalau kita menggunakan alias tabel, maka nama prefix yang digunakan untuk kolom adalah alias tabel dan bukan nama original tabel, seperti yang ditunjukkan berikut ini. Gimana hasilnya?”
+
+`Select tbl.nama_kolom from name_tabel AS tbl;`
+
+“Penggunaan nama original tabel sebagai prefix akan menimbulkan error saat query dijalankan karena dengan penggunaan alias, nama tabel secara temporary sudah di-gantikan oleh alias, Aksara,” jawab Senja lugas.
+
+Aku mengangguk. Senja pun kembali melanjutkan penjelasannya.
+
+Mari lihat contoh berikut ini dari tabel ms_produk yang telah digunakan sebelumnya
+
+`SELECT t1.kode_produk, t1.nama_produk FROM ms_produk AS t1`
+
+Jika kolom dan tabel memiliki alias, dapat dilakukan dengan mengetikkan perintah berikut di code editor
+
+`SELECT t1.kode_produk AS product_code, t1.nama_produk AS product_name FROM ms_produk AS t1`
+
+“Oke, Nja. Sekarang aku sudah paham syntax query,” ujarku bersemangat.
+
+Dari apa yang ditunjukkan Senja, aku bisa mengetahui kalau Senja menggunakan alias tabel yaitu t1, prefix untuk kolom adalah t1, dan alias untuk nama kolom. Maka itu, hasil yang diperoleh dengan menjalankan query adalah seperti ini:
+
+### Tugas:
+Gantilah perintah pada code editor dengan nama alias **t2 - tanpa menggunakan keyword AS** - untuk tabel ms_produk dan menampilkan kolom nama_produk dan harga, lengkap dengan prefix alias.
+
+Jika berjalan dengan lancar maka akan memunculkan hasil berikut.
+
+`SELECT t2.kode_produk   product_code, t2.nama_produk  product_name FROM ms_produk t2`
+
++--------------+------------------------------------+
+
+| product_code | product_name                       |
+
++--------------+------------------------------------+
+
+| prod-01      | Kotak Pensil DQLab                 |
+
+| prod-02      | Flashdisk DQLab 64 GB              |
+
+| prod-03      | Gift Voucher DQLab 100rb           |
+
+| prod-04      | Flashdisk DQLab 32 GB              |
+
+| prod-05      | Gift Voucher DQLab 250rb           |
+
+| prod-06      | Pulpen Multifunction + Laser DQLab |
+
+| prod-07      | Tas Travel Organizer DQLab         |
+
+| prod-08      | Gantungan Kunci DQLab              |
+
+| prod-09      | Buku Planner Agenda DQLab          |
+
+| prod-10      | Sticky Notes DQLab 500 sheets      |
+
++--------------+------------------------------------+
+
 ## Quiz: Mana Kombinasi Prefik dan Alias yang Benar ?
 ## Kesimpulan
 
