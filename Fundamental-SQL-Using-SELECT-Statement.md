@@ -559,6 +559,14 @@ JAWABAN - SELECT kode_produk as kode, nama_produk as nama FROM ms_produk;
 * SELECT * as * FROM ms_produk;
 
 ## Menggabungkan Prefik dan Alias
+
+Prefix dan alias juga dapat digunakan secara bersamaan.
+
+`Select nama_tabel.nama_kolom as nama_kolom_baru From nama_tabel;`
+
+Aku menerapkannya dengan tabel ms_produk, menggunakan prefix nama tabel dan alias untuk merubah nama_produk menjadi nama. 
+
+SELECT ms_produk.nama_produk AS nama FROM ms_produk
 ## Menggunakan Alias Pada Tabel
 ## Prefik dengan Alias Tebel
 ## Quiz: Mana Kombinasi Prefik dan Alias yang Benar ?
