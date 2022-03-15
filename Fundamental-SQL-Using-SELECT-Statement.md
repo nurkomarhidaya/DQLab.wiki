@@ -483,7 +483,9 @@ Coba ubah perintah SELECT di atas untuk mengubah nama kolom dengan details berik
 * **no_urut** menjadi **nomor**.
 * **nama_produk** menjadi **nama**.
 Jika berjalan lancar, maka akan muncul hasil berikut.
+
 CODE EDITOR -
+
 `select no_urut as nomor, nama_produk as nama from ms_produk`
 
 +-------+------------------------------------+
