@@ -849,10 +849,52 @@ Berikut adalah contoh dimana kedua kondisi digunakan dengan penghubung AND.
 
 SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' AND harga > 50000
 
+Jika dijalankan dengan baik, maka akan menampilkan, Tidak ada hasil yang keluar! Loh? Bingung?
+Iya, karena tidak ada nama_produk yang mengandung “Gantungan Kunci DQLab” dan dengan harga di atas 50,000, sehingga tidak ada hasil yang keluar karena kedua kondisi tersebut tidak terpenuhi.
+
+### Tugas:
+Cobalah ganti kondisi contoh di atas dimana harga menjadi lebih kecil dari 50000, dengan nama_produk yang sama.
+
+Kali ini jika dijalankan maka akan memunculkan satu data sebagai berikut.
+
+`SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' AND harga < 50000`
+
++---------+-------------+-----------------------+-------+
+
+| no_urut | kode_produk | nama_produk           | harga |
+
++---------+-------------+-----------------------+-------+
+
+|       8 | prod-08     | Gantungan Kunci DQLab | 15800 |
+
++---------+-------------+-----------------------+-------+ 
 
 ## Quiz: Mana Query Filter dengan OR yang benar ?
+Manakah query Filter berikut menggunakan OR yang benar?
+
+JAWABAN - SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR harga < 50000;
+
+* SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR harga = '50000';
+* SELECT * FROM ms_produk WHERE nama_produk OR harga 'Gantungan Kunci DQLab' , < 50000;
+* SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR harga < 50000;
+* SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR nama_produk < 'Gantungan Kunci DQLab' ;
+
 ## Quiz: Mana FIlter yang akan mengeluarkan Hasil ?
+Manakah perintah SELECT dengan filter yang akan mengeluarkan hasil?
+
+JAWABAN - SELECT * FROM ms_produk WHERE harga > 50000 OR harga < 50000;
+
+* SELECT * FROM ms_produk WHERE harga = '50000' AND harga < 50000;
+* SELECT * FROM ms_produk WHERE harga > 50000 OR harga < 50000;
+* SELECT * FROM ms_produk WHERE nama_produk = 'Flashdisk DQLab 32 GB' AND nama_produk = 'Gantungan Kunci DQLab'
+* SELECT * FROM ms_produk WHERE nama_produk = 'Flashdisk DQLab 32 GB' AND harga= '50000'
+
 ## Kesimpulan
+Wah, semakin seru saja nih belajar SQL! Sebelum aku lupa, aku mencatat apa yang aku pelajari tadi. Siapa yang punya kebiasaan seperti aku? Dengan mencatat apa yang aku pelajari, aku merasa ilmu yang aku pelajari tadi lebih mudah untuk aku pahami.
+
+1. Filter di SQL diimplementasikan dengan menggunakan WHERE diikuti dengan satu atau lebih kondisi logis.
+1. Kondisi logis ini memiliki format nama kolom diikuti dengan nilai yang akan difilter. Untuk teks sederhana bisa menggunakan tanda sama dengan, sedangkan untuk nilai angka bisa menggunakan operator perbandingan matematika.
+1. Aku juga bisa menggunakan operand OR dan AND untuk menggabungkan beberapa kondisi menjadi satu kondisi baru yang harus terpenuhi untuk pengambilan data.
 
 # Mini Project
 ## Pendahuluan
