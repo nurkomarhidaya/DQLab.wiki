@@ -719,6 +719,15 @@ JAWABAN - SELECT a1.kode_produk kode, a1.nama_produk AS nama FROM ms_produk a1
 * SELECT t1.kode_produk AS kode, t1.nama_produk AS nama, t1.harga AS harga FROM ms_produk a1
 
 ## Kesimpulan
+Aku kembali mengambil catatanku dan menuliskan apa yang telah aku pelajari:
+
+1. Perintah SELECT dapat ditulis dengan variasi identitas kolom dan tabel berupa prefix dan alias.
+* Penulisan lengkap untuk nama kolom adalah prefix berupa nama tabel disertai tanda titik sebelum nama kolom itu sendiri.
+* Alias adalah nama lain yang diberikan untuk kolom maupun tabel.
+* Alias dapat digunakan dengan keyword AS atau tanpa keyword AS setelah nama kolom dan tabel.
+* Prefix nama tabel bisa menggunakan alias.
+
+Pemahaman mengenai prefix dan alias akan mendorong kemampuan identifikasi tabel maupun kolom yang terlibat untuk perintah SELECT yang lebih kompleks.
 
 # Menggunakan Filter
 ## Pendahuluan
