@@ -325,8 +325,62 @@ JAWABAN - SELECT kode_produk, harga FROM ms_produk
 * SELECT FROM ms_produk, harga, kode_produk
 
 ## Membatasi pengambilan Jumlah Row Data
+Selain pembatasan kolom, aku bisa membatasi jumlah baris data yang diambil. Seperti yang aku pelajari di materi RDMS sebelumnya, bahwa untuk tiap produk RDBMS, caranya agak berbeda-beda. Untuk MySQL dan PostgreSQL, aku dapat menggunakan LIMIT. Secara umum syntaxnya dinyatakan sebagai berikut
+
+`select nama_produk , harga from ms_produk LIMIT 3`
+
+Sebagai contoh, aku bisa menggunakan perintah LIMIT untuk membatasi pengambilan data dari tabel ms_produk sebanyak tiga baris data (row).
+
+Jika berjalan dengan lancar, akan terlihat hasil tiga data pertama yang ditampilkan seperti berikut
+Terlihat hanya tiga baris data pertama yang ditampilkan dari keseluruhan sepuluh baris data yang ada.
+
+### Tugas:
+Ambillah lima data teratas dari kolom nama_produk dan harga.
+
+Jika perintah yang diketikkan berjalan dengan benar, maka Live Code Editor Console akan menampilkan hasil seperti berikut.
+
++--------------------------+--------+
+
+| nama_produk              | harga  |
+
++--------------------------+--------+
+
+| Kotak Pensil DQLab       |  62500 |
+
+| Flashdisk DQLab 64 GB    |  55000 |
+
+| Gift Voucher DQLab 100rb | 100000 |
+
+| Flashdisk DQLab 32 GB    |  40000 |
+
+| Gift Voucher DQLab 250rb | 250000 |
+
++--------------------------+--------+
+
 ## Quiz: Mana penggunaan limit berikut yang benar ?
+Perintah berikut mana yang benar untuk mengambil data sejumlah 4 baris data untuk seluruh kolom?
+
+JAWABAN - SELECT * FROM ms_produk LIMIT 4
+
+* SELECT * FROM ms_produk LIMIT 4
+* SELECT kode_produk FROM ms_produk LIMIT 4
+* SELECT nama_produk FROM ms_produk LIMIT 4
+* SELECT kode_produk, nama_produk FROM ms_produk LIMIT 4
+
 ## Penggunaan SELECT DISTINCT statement
+Aku diminta mengambil data dari tabel ms_pelanggan oleh Senja. Menggunakan perintah yang telah dipelajari, aku menuliskan Syntax pada Live Code Editor:
+
+`SELECT * FROM ms_pelanggan`
+
+Ternyata, dari data pelanggan, aku menemukan duplikasi data, dalam nama_customer dan alamat untuk no_urut 3 & 11, serta 5 & 12 yang sama persis dengan kode_pelanggan yang berbeda. Tentunya ini akan berdampak pada hasil analisaku nantinya.
+
+Untuk menghilangkan data duplikasi, aku bisa menggunakan **SELECT DISTINCT** statement. Dengan **SELECT DISTINCT**, data yang sama atau duplikat akan dieliminasi dan akan ditampilkan data yang unik saja.
+
+Berikut syntax-nya:
+
+Aku langsung mempraktikkan syntax SELECT DISTINCT untuk mengambil data pelanggan dan menghilangkan duplikasi data.
+
+
 ## Kesimpulan
 
 # Prefix dan Alias
