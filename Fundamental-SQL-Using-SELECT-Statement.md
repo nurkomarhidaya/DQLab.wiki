@@ -708,6 +708,16 @@ Jika berjalan dengan lancar maka akan memunculkan hasil berikut.
 +--------------+------------------------------------+
 
 ## Quiz: Mana Kombinasi Prefik dan Alias yang Benar ?
+
+Mana saja perintah berikut yang merupakan kombinasi prefix dan alias yang benar?
+
+JAWABAN - SELECT a1.kode_produk kode, a1.nama_produk AS nama FROM ms_produk a1
+
+* SELECT a1.kode_produk kode, a1.nama_produk AS nama FROM ms_produk a1
+* SELECT t1.* FROM ms_produk AS tbl
+* SELECT t1.kode_produk a1, a1.nama_produk AS t1.nama FROM ms_produk AS t1
+* SELECT t1.kode_produk AS kode, t1.nama_produk AS nama, t1.harga AS harga FROM ms_produk a1
+
 ## Kesimpulan
 
 # Menggunakan Filter
