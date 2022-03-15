@@ -256,7 +256,48 @@ Aku mencatat beberapa tampilan penting yang menjadi contoh dari Senja buatku.
 
 Ketikkan perintah berikut pada code editor dan kemudian klik tombol Run,
 
+`select Nama_produk from ms_produk`
+
++------------------------------------+
+
+| Nama_produk                        |
+
++------------------------------------+
+
+| Kotak Pensil DQLab                 |
+
+| Flashdisk DQLab 64 GB              |
+
+| Gift Voucher DQLab 100rb           |
+
+| Flashdisk DQLab 32 GB              |
+
+| Gift Voucher DQLab 250rb           |
+
+| Pulpen Multifunction + Laser DQLab |
+
+| Tas Travel Organizer DQLab         |
+
+| Gantungan Kunci DQLab              |
+
+| Buku Planner Agenda DQLab          |
+
+| Sticky Notes DQLab 500 sheets      |
+
++------------------------------------+
+
+
 ## Quiz: Mana Perintah SQL yang benar ?
+Perintah berikut mana yang benar untuk mengambil kolom harga dari tabel ms_produk?
+
+JAWABAN - SELECT harga FROM ms_produk
+
+* SELECT * FROM ms_produk
+* SELECT ms_produk FROM harga
+* SELECT FROM ms_produk, harga
+* SELECT harga FROM ms_produk
+* Semua salah
+
 ## Mengambil lebih dari satu kolom dari tabel
 ## Quiz: Mana perintah SQL yang benar ?
 ## Membatasi pengambilan Jumlah Row Data
