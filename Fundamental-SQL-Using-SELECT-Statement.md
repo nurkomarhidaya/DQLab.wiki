@@ -380,6 +380,10 @@ Berikut syntax-nya:
 
 Aku langsung mempraktikkan syntax SELECT DISTINCT untuk mengambil data pelanggan dan menghilangkan duplikasi data.
 
+### Tugas:
+Tampilkan nama_customer dan alamat dari tabel ms_pelanggan dan hilangkan data duplikat. Jika benar, maka Live Code Editor akan menampilkan tabel seperti berikut pada console. 
+
+`select distinct nama_customer, alamat from ms_pelanggan`
 
 ## Kesimpulan
 
