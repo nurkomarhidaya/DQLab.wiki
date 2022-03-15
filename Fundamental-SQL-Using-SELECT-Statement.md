@@ -731,7 +731,52 @@ Pemahaman mengenai prefix dan alias akan mendorong kemampuan identifikasi tabel 
 
 # Menggunakan Filter
 ## Pendahuluan
+ “Nja, sampai sini aku sudah paham bagaimana menggunakan alias dan prefix. Tapi aku masih ada pertanyaan. Terkadang kita hanya ingin menampilkan data berdasarkan kondisi tertentu, jadi kita tidak butuh semua data dari tabel. Kalau seperti itu, berarti kita hanya ingin mengambil data produk dengan nama produk tertentu. Nah, di SQL caranya gimana ya?” tanyaku. Hal ini sedari tadi membuatku penasaran.
+
+ “Untuk case dimana kita ingin mengambil data berdasarkan kondisi tertentu saja, kita bisa menggunakan filter. SQL memiliki fungsi filter dengan menggunakan klausul WHERE. Jika kondisi WHERE terpenuhi, maka hasil query hanya akan menampilkan data yang sudah terfilter.”
+
+Seperti biasa, aku akan lebih memahami Senja jika ada praktik yang menyertai penjelasannya. Jadi kusampaikan saja, “Nja, boleh sekalian praktik enggak?”
+
+Senja hanya tersenyum dan hafal kebiasaanku. “Oke, biar lebih mudah dipahami, selanjutnya kita akan mempraktikkan bagaimana menggunakan klausul WHERE.”
+
+Aku pun segera membuka modul bagian klausul WHERE:
+
+Klausul WHERE untuk:
+
+* Filter data dengan kondisi teks tertentu.
+* Filter data dengan nilai angka tertentu.
+* Filter data dengan dua kondisi menggunakan operator AND dan OR.
+
 ## Menggunakan Where
+Klausul WHERE dari SELECT digunakan untuk memfilter data berdasarkan kondisi tertentu. Untuk syntax lengkapnya adalah sebagai berikut.
+
+`Select nama_kolom FROM nama_tabel WHERE kondisi;`
+
+Kondisi paling sederhana memiliki format sebagai berikut
+` [nama_kolom] = 'nilai_untuk_filter'`
+
+Biar lebih jelasnya, mari langsung contohkan dengan perintah berikut.
+`select * from ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab'`
+
+Terlihat hanya satu baris data saja yang dikeluarkan dari total sepuluh, yaitu data dimana kolom nama_produk berisi nilai 'Gantungan Kunci DQLab'. 
+
+Tugas:
+Cobalah ubah perintah SELECT pada code editor untuk mengeluarkan data dengan nama_produk bernilai 'Tas Travel Organizer DQLab'. Jika semua berjalan dengan lancar, maka hasilnya akan terlihat sebagai berikut.
+
+`select * from ms_produk WHERE nama_produk = 'Tas Travel Organizer DQLab'`
+
+Hasilnya -
++---------+-------------+----------------------------+-------+
+
+| no_urut | kode_produk | nama_produk                | harga |
+
++---------+-------------+----------------------------+-------+
+
+|       7 | prod-07     | Tas Travel Organizer DQLab | 48000 |
+
++---------+-------------+----------------------------+-------+
+
+
 ## Menggunakan Operator OR
 ## Filter Untuk Angka
 ## Menggunakan Operator END
