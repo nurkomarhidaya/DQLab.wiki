@@ -548,6 +548,16 @@ Jika berjalan lancar, maka Live Code Editor akan menampilkan hasil berikut:
 `select no_urut nomor, nama_produk nama from ms_produk`
 
 ## Quiz: Mana penggunaan Variasi Alias yang benar ?
+
+Mana penggunaan variasi alias yang benar untuk perintah SELECT berikut?
+
+JAWABAN - SELECT kode_produk as kode, nama_produk as nama FROM ms_produk;
+
+* SELECT * as kode FROM ms_produk;
+* SELECT * kode FROM ms_produk;
+* SELECT kode_produk as kode, nama_produk as nama FROM ms_produk;
+* SELECT * as * FROM ms_produk;
+
 ## Menggabungkan Prefik dan Alias
 ## Menggunakan Alias Pada Tabel
 ## Prefik dengan Alias Tebel
