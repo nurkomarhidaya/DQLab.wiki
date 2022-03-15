@@ -824,7 +824,32 @@ Tambahkan nama_produk 'Flashdisk DQLab 64 GB' ke dalam tabel. Jika berjalan deng
 +---------+-------------+----------------------------+-------+
 
 ## Filter Untuk Angka
+Sebelumnya, aku telah melakukan filtering untuk teks, namun WHERE tidak terbatas untuk tipe data teks saja tapi malah umumnya untuk angka.
+
+Berikut adalah contoh filter dimana kolom harga harus memiliki nilai di bawah 50000.
+
+`Select * From ms_produk WHERE harga < 50000`
+
+Jika dijalankan, maka aku akan mendapatkan tiga baris data sebagai berikut.
+
+Terlihat seluruh data yang diambil memiliki kondisi harga di bawah 50000.
+
+### Tugas:
+Tampilkan informasi dengan harga diatas 50000. Jika berjalan dengan lancar, maka akan mendapatkan hasil berikut.
+
+`Select * From ms_produk WHERE harga > 50000`
+
 ## Menggunakan Operator END
+
+Jika sebelumnya aku mempelajari Operand OR, aku juga bisa menggunakan operand AND agar dua atau lebih kondisi terpenuhi semuanya. Jika salah satu kondisi tidak terpenuhi, data tidak akan diambil. Secara umum syntaxnya diilustrasikan berikut ini
+
+`Select nama_kolom FROM nama_tabel WHERE kondisi1 AND kondisi2`
+
+Berikut adalah contoh dimana kedua kondisi digunakan dengan penghubung AND.
+
+SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' AND harga > 50000
+
+
 ## Quiz: Mana Query Filter dengan OR yang benar ?
 ## Quiz: Mana FIlter yang akan mengeluarkan Hasil ?
 ## Kesimpulan
