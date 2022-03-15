@@ -483,6 +483,36 @@ Coba ubah perintah SELECT di atas untuk mengubah nama kolom dengan details berik
 * **no_urut** menjadi **nomor**.
 * **nama_produk** menjadi **nama**.
 Jika berjalan lancar, maka akan muncul hasil berikut.
+CODE EDITOR -
+`select no_urut as nomor, nama_produk as nama from ms_produk`
+
++-------+------------------------------------+
+
+| nomor | nama                               |
+
++-------+------------------------------------+
+
+|     1 | Kotak Pensil DQLab                 |
+
+|     2 | Flashdisk DQLab 64 GB              |
+
+|     3 | Gift Voucher DQLab 100rb           |
+
+|     4 | Flashdisk DQLab 32 GB              |
+
+|     5 | Gift Voucher DQLab 250rb           |
+
+|     6 | Pulpen Multifunction + Laser DQLab |
+
+|     7 | Tas Travel Organizer DQLab         |
+
+|     8 | Gantungan Kunci DQLab              |
+
+|     9 | Buku Planner Agenda DQLab          |
+
+|    10 | Sticky Notes DQLab 500 sheets      |
+
++-------+------------------------------------+
 
 ## Quiz: Mana pengguna Alias yang benar untuk kolom ?
 ## Menghilangkan Keyword "AS"
