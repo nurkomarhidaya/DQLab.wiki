@@ -528,6 +528,25 @@ JAWABAN - SELECT kode_produk as kode FROM ms_produk;
 * SELECT kode_produk as kode_produk FROM ms_produk;
 
 ## Menghilangkan Keyword "AS"
+
+Keyword **AS** yang digunakan sebagai penanda alias pada kolom dapat dihilangkan dengan syntax:
+
+**Select nama_kolom nama_kolom_baru FROM nama_tabel;**
+
+Berikut adalah contoh yang sama dari sub-chapter sebelumnya, dimana untuk mengubah nama kolom dari **kode_produk** menjadi **product_code** dari tabel ms_produk dapat dilakukan tanpa menggunakan alias.
+
+`Select kode_produk product_code FROM ms_produk`
+
+### Tugas:
+Ubah nama kolom dari tabel ms_produk tanpa menggunakan Alias:
+
+* **no_uru**t menjadi **nomor**.
+* **nama_produk** menjadi **nama**.
+
+Jika berjalan lancar, maka Live Code Editor akan menampilkan hasil berikut:
+
+`select no_urut nomor, nama_produk nama from ms_produk`
+
 ## Quiz: Mana penggunaan Variasi Alias yang benar ?
 ## Menggabungkan Prefik dan Alias
 ## Menggunakan Alias Pada Tabel
