@@ -455,6 +455,15 @@ Jika berjalan dengan lancar maka hasilnya akan terlihat sebagai berikut.
 +-------------+
 
 ## Quiz: Mana pengguna Prefix berikut yang benar ?
+Mana saja perintah SELECT berikut dengan penggunaan prefix yang benar?
+
+JAWABAN - SELECT ms_produk.* FROM ms_produk;
+
+* SELECT ms_produk.* FROM ms_produk;
+* SELECT *.kode_produk FROM ms_produk;
+* SELECT ms_p.nama_produk FROM ms_produk;
+* SELECT kode_produk, nama_produk FROM ms_produk LIMIT 4;
+
 ## menggunakan alias pada kolom
 ## Quiz: Mana pengguna Alias yang benar untuk kolom ?
 ## Menghilangkan Keyword "AS"
