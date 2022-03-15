@@ -56,10 +56,80 @@ Ketiklah contoh yang diberikan pada baris di atas dengan live code editor.
 Output: 
 
 ## Fungsi Skalar Matematika - CEILING()
+Fungsi **CEILING()**
+
+Syntax:
+
+`SELECT CEILING(ColumnName)  `
+`FROM TableName;`
+
+Contoh.
+Select StudentID, FirstName, LastName, CEILING(Semester1) as Semester1, CEILING(Semester2) as Semester2, MarkGrowth from students
+
+### Tugas:
+Ketiklah contoh yang diberikan pada baris di atas pada live code editor.
+
+Output: 
+
 ## Fungsi Skalar Matematika - FLOOR()
+Fungsi FLOOR()
+
+Syntax: 
+
+`SELECT FLOOR(ColumnName)  `
+`FROM TableName;`
+
+Contoh.
+`Select StudentID, Firstname, LastName, FLOOR(Semester1) as Semester1, FLOOR(Semester2) as Semester2, MarkGrowth from students`
+
+### Tugas:
+Ketiklah contoh yang diberikan pada baris di atas pada live code editor.
+
+`Select StudentID, Firstname, LastName, FLOOR(Semester1) as Semester1, FLOOR(Semester2) as Semester2, MarkGrowth from students`
+
+Output: 
+
 ## Fungsi Skalar Matematika - ROUND()
+Fungsi **ROUND()**
+
+Syntax: 
+
+`SELECT ROUND(ColumnName)  `
+`FROM TableName;`
+
+Contoh. 
+`Select StudentID , FirstName, LastName, ROUND(Semester1,1) as Semester1, ROUND(Semester2,0) as Semester2, MarkGrowth from students`
+
+Tugas:
+Ketiklah contoh yang diberikan pada baris di atas pada live code editor.
+
+`Select StudentID , FirstName, LastName, ROUND(Semester1,1) as Semester1, ROUND(Semester2,0) as Semester2, MarkGrowth from students`
+
+Output
+
 ## Fungsi Skalar Matematika - SQRT()
+Fungsi SQRT()
+
+Syntax: 
+
+`SELECT SQRT(ColumnName) `
+`FROM TableName; `
+
+Contoh: 
+`select StudentID, FirstName, LastName, SQRT(Semester1) as Semester1, Semester2, MarkGrowth from students`
+
+### Tugas:
+Ketiklah contoh yang diberikan pada baris di atas pada live code editor.
+`select StudentID, FirstName, LastName, SQRT(Semester1) as Semester1, Semester2, MarkGrowth from students`
+Output:
+
 ## Tugas Peraktek
+Tugas:
+Gunakan fungsi MOD() untuk menghitung nilai sisa jika nilai Semester1 dibagi 2 dan fungsi EXP() untuk menghitung nilai eksponensial dari nilai MarkGrowth. Gunakan kedua fungsi tersebut dalam satu SELECT-Statement. 
+
+`Select StudentID, FirstName, LastName, MOD(Semester1,2) as Semester1, Semester2, EXP(MarkGrowth) from students`
+
+Jika berhasil, berikut output tabel yang diperoleh: 
 
 # Fungsi Text di SQL
 ## Fungsi Text
