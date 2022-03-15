@@ -517,6 +517,16 @@ CODE EDITOR -
 +-------+------------------------------------+
 
 ## Quiz: Mana pengguna Alias yang benar untuk kolom ?
+
+Mana penggunaan alias yang benar dari nama kode_produk menjadi kode dari table ms_produk?
+
+JAWABAN - SELECT kode_produk as kode FROM ms_produk;
+
+* SELECT kode as kode FROM ms_produk;
+* SELECT kode as kode_produk FROM ms_produk;
+* SELECT kode_produk as kode FROM ms_produk;
+* SELECT kode_produk as kode_produk FROM ms_produk;
+
 ## Menghilangkan Keyword "AS"
 ## Quiz: Mana penggunaan Variasi Alias yang benar ?
 ## Menggabungkan Prefik dan Alias
