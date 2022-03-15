@@ -180,7 +180,6 @@ Dan dalam tabel tersebut terdapat 10 baris data (row) dengan isi data yang berva
 ## Quiz: Apa Nama Komponen Tabel Ini ?
 ## Quiz: Mana yang sisebut Sebagai row ?
 ## Kesimpulan
-Kesimpulan
 Wah ternyata seru sekali belajar SQL! 
 
 Aku mulai membuka catataanku, mengambil pena, dan menuliskan apa yang aku pelajari:
@@ -386,6 +385,11 @@ Tampilkan nama_customer dan alamat dari tabel ms_pelanggan dan hilangkan data du
 `select distinct nama_customer, alamat from ms_pelanggan`
 
 ## Kesimpulan
+Aku mengambil catatanku, dan mulai menulis apa yang aku pelajari, sebelum aku melanjutkan belajarku:
+
+1. Perintah SELECT dapat digunakan untuk menentukan apa saja kolom yang akan diambil dengan menuliskan nama-nama kolom yang diinginkan menggunakan pemisah tanda koma.
+1. Perintah SELECT juga dapat digunakan untuk membatasi jumlah data yang dikeluarkan. Namun untuk berbagai produk bisa berbeda penulisannya. MySQL menggunakan LIMIT untuk tujuan tersebut.
+1. Perintah SELECT DISTINCT dapat digunakan untuk menghilangkan duplikasi baris dalam tabel dan hanya menampilkan baris data yang unik tanpa duplikasi.
 
 # Prefix dan Alias
 ## Pendahuluan
