@@ -1,4 +1,4 @@
-# Penggabungan Tabel dari Relasi Kolom
+# 1. Penggabungan Tabel dari Relasi Kolom
 ## Pendahuluan
 ## Tabel pertama:ms_item_warna
 ## Tabel kedua:ms_item_kategori
@@ -20,7 +20,7 @@
 ## Quiz: Berapa Jumlah Baris Hasil "Join Tanpa Kondisi" Berikur ?
 ## Kesimpulan
 ------------------
-# INNER JOIN
+# 2. INNER JOIN
 ## Pendahuluan
 ## Syntax INNER JOIN
 ## Tugas Praktek: Menggunakan INNER JOIN (1/3)
@@ -32,7 +32,7 @@
 ## Tugas Praktek: Menggunakan INNER JOIN (3/3)
 ## Kesimpulan
 -------------------
-# UNION
+# 3. UNION
 ## Pendahuluan
 ## Penggabungan hasil SELECT secara "Vertikal"
 ## Tabel yang Akan Digabungkan
@@ -44,7 +44,7 @@
 ## Quis
 ## Kesimpulan
 ------------------------
-# Mini Project
+# 4. Mini Project
 ## Pendahuluan
 ## Project INNER JOIN
 ## Poject UNION
