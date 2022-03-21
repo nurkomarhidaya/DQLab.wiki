@@ -152,11 +152,99 @@ Jika berhasil, berikut output tabel yang diperoleh:
 
 # Fungsi Text di SQL
 ## Fungsi Text
+“Aku sudah cukup paham soal fungsi skalar matematika, Nja. Thank you!”
+
+“Sip, tapi jangan senang dulu, karena masih ada fungsi lain. Sekarang kita akan membahas tentang fungsi skalar untuk text/string value. Fungsi ini digunakan jika kita ingin melakukan operasi pada text atau karakter di SQL, misalnya, mengubah huruf kecil ke huruf besar, menghitung jumlah karakter dari text, dll. Fungsi skalar text di SQL juga cukup banyak.”
+
+Aku menarik napas panjang, kukira fungsi skalar hanya tadi saja.
+
+“Jadi, aku bisa cek di mana untuk fungsi skalar text?”
+
+“Sama seperti fungsi skalar matematika, kita juga bisa mengecek fungsi - fungsi skalar text di dokumentasi postgresql: https://www.postgresql.org/docs/9.1/functions-string.html; dan dokumentasi mysql: https://dev.mysql.com/doc/refman/8.0/en/string-functions.html.  Aku kirim ya link ini ke kamu, Aksara.”
+
+Aku segera mengecek kotak masuk emailku.
+
+“Untuk  bahan praktik, kita akan mencoba beberapa fungsi saja yang sering digunakan saja, Aksara, yang ini,” tambah Senja sembari menunjuk tabel fungsinya untukku:
+* concat() : Menggabungkan semua argumen/input, NULL value akan diabaikan, Contok ( concat('abcde',2, NULL,22), Hasilnya : abcde222 )
+* split_part() : Membagi string/text berdasarkan delimiter/pemisahan yang ditentukan, kemudian mengembalikan value berdasrkan posisi string yang diinginkan (hitungan posisi mulai dari 1). Contoh : split_part('abc@def@ghi','@',2) - hailnya : def
+* substr() : mengektrak karakter/string yang diinginkan, Contoh : substr('alhabet', 3, 2) - hasilnya : ph
+* length() : Menghitung jumlah karakter dalam string/text, Contoh : length('jose') - Hasilnya : 4
+* replace() : Mengganti karakter dalam suatu string, COntoh : replace ('abcdefabcdef', 'cd', 'XX') - Hasil : abXXefabXXef
+* trim() : Menghapus karakter dalam suatu string, Contoh : 
+* upper() : mengubah huruf kecil ke huruf besar , Contoh : upper('tom') - HASIL (TOM)
+* lower() : Mengubah huruf besar ke huruf kecil , Contoh : lower ('TOM') - Hasil (tom)
+
 ## Fungsi Text - COUNCAT()
+Fungsi CONCAT()
+
+Syntax: 
+
+`SELECT CONCAT(ColumnName1, ColumnName2, ColumnNameN)  `
+`FROM TableName`; 
+
+Contoh:
+`Select StudentID,CONCAT(FirstName, LastName) as Name, Semester1, Semester2, MarkGrowth from students`
+
 ## Fungsi Text - SUBSTRING_INDEX()
+Fungsi Text SUBSTRING_INDEX()
+
+Syntax: 
+
+`SELECT SUBSTRING_INDEX(column, delimiter, index to return)  `
+`FROM TableName; `
+
+Keterangan:
+*  column --> merupakan nama kolom yang akan dipecah text-nya,
+*      delimiter --> karakter atau gabungan beberapa karakter untuk pemecah text pada kolom bersangkutan,
+*      index_to_return --> indeks dari pecahan text yang akan diambil.
+
+Contoh : 
+`select StudentID, SUBSTRING_INDEX(email,'@',1) as Name from students`
+
 ## Fungsi Text - SUBSTR()
+Fungsi Text SUBSTR()
+
+Syntax: 
+
+`SELECT SUBSTR(columnName, Start Index, Number of string to be extract)`
+`FROM TableName; `
+
+Keterangan:
+* columnName --> nama kolom yang akan dicari substring-nya
+* Start Index --> indeks dari text yang dimiliki (dimulai dari 1)
+* Number of string to be extract --> jumlah karakter atau beberapa karakter yang akan diambil.
+
+Contoh : 
+`Select StudentID, SUBSTR(FirstName,2,3) as Initial from students`
+
 ## Fungsi Text - LENGTH()
+Fungsi Text LENGTH()
+
+Syntax: 
+
+`SELECT LENGTH(ColumnName)`
+`FROM TableName; `
+
+Contoh : 
+`Select StudentID, FirstName, LENGTH(FirstName) as Total_Char from students`
+
+
 ## Fungsi Text - REPLACE()
+Fungsi Text REPLACE()
+
+Syntax: 
+
+SELECT REPLACE(ColumnName, Character/String to be change, New String/Character)
+FROM TableName; 
+Keterangan:
+
+* ColumnName --> nama kolom yang akan diganti isi tiap record/barisnya berdasarkan string/karakter tertentu
+* Character/String to be change --> string/karakter yang dimiliki untuk diganti
+* New String/Character --> string/karakter baru pengganti string/karakter sebelumnya
+
+Contoh : 
+`select StudentID, Email, REPLACE(Email, 'yahoo', 'gmail')as New_Email from students`
+
 ## Tugas Praktek
 
 # Fungsi Aggregate dan Group By
