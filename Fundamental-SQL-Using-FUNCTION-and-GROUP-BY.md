@@ -471,12 +471,19 @@ Tabel: tr_penjualan
 ### 5. Selain itu,  jangan lupa untuk menambahkan kolom baru dengan nama ‘kategori’ yang mengkategorikan total/revenue ke dalam 3 kategori: High: > 300K; Medium: 100K - 300K; Low: <100K.
 
 `SELECT kode_transaksi,kode_pelanggan,no_urut,kode_produk, nama_produk, qty, total,`
-`CASE  `
+
+`CASE `
+
     `WHEN total > 300000 THEN 'High'`
-    `WHEN total < 100000 THEN 'Low'   `
-    `ELSE 'Medium'  `
+
+    `WHEN total < 100000 THEN 'Low'`
+
+    `ELSE 'Medium'`
+
 `END as kategori `
+
 `FROM tr_penjualan;`
+
 
 ## Hasil Belajarku
 ## Claim Your Reward
