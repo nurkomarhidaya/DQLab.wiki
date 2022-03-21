@@ -541,6 +541,65 @@ Perbedaan mendasar dari JOIN dan UNION adalah JOIN menggabungkan 2 tabel atau le
 ------------------------
 # 4. Mini Project
 ## Pendahuluan
+“Sudah bisa menjawab kuis-kuisnya, Aksara?”
+
+Aku mengangguk. Syukurlah materi baru hari ini berjalan lancar dan aku belum menemukan persoalan berarti. “Ini juga berkat kamu,” pujiku tulus.
+
+“Baiklah, kamu tentu tahu kenapa saya cukup ‘ngebut’ mengajarimu banyak hal minggu ini. Soalnya dari atasan sudah menyiapkan mini proyek untuk kamu. Untuk mengerjakan proyek ini kamu perlu menguasai kompetensi dari materi yang diajarkan sepanjang minggu.”
+
+Ini bukan kali pertama aku diberi proyek setelah pembelajaran berakhir. Tapi, tetap saja tiap kali mendengarnya berhasil bikin aku tegang. Seperti biasa, aku tetap menyanggupi.
+
+“Sekarang istirahat saja dulu, Aksara. Sebentar lagi jam makan siang. Aku akan mengirim detail proyeknya melalui email. Nanti bisa langsung dikerjakan ya, tenggat waktunya besok siang,” tambah Senja sembari mengedipkan satu matanya padaku saat mengatakan tenggat waktu.
+
+Dan, email berisi mini proyek itu pun mampir ke kotak masuk kurang dari setengah jam sesudahnya:
+
+1. Project INNER JOIN, dan
+1. Project UNION.
+
+Akupun membuka project pertama (INNER JOIN).
+
 ## Project INNER JOIN
+Dalam database, terdapat tabel **ms_pelanggan** yang berisi data - data pelanggan yang membeli produk dan tabel **tr_penjualan** yang berisi data transaksi pembelian di suatu store.
+
+Suatu hari, departemen marketing & promotion meminta bantuan untuk meng-query data-data pelanggan yang membeli produk Kotak Pensil DQLab, Flashdisk DQLab 32 GB, dan Sticky Notes DQLab 500 sheets.
+
+Buatlah query menggunakan tabel **ms_pelanggan** dan **tr_penjualan** untuk mendapatkan data - data yang diminta oleh marketing yaitu **kode_pelanggan**, **nama_customer, alamat.**
+
+NB: Gunakan SELECT DISTINCT untuk menghilangkan duplikasi, jika diperlukan.
+
+Tabel ms_pelanggan
+
+Tabel tr_penjualan
+
+CODE Editor : 
+
+`SELECT DISTINCT ms_pelanggan.kode_pelanggan, ms_pelanggan.nama_customer, ms_pelanggan.alamat FROM ms_pelanggan`
+`INNER JOIN tr_penjualan`
+`ON ms_pelanggan.kode_pelanggan = tr_penjualan.kode_pelanggan`
+`WHERE tr_penjualan.nama_produk = 'Kotak Pensil DQLab' OR tr_penjualan.nama_produk = 'Flasdisk DQLab 32 GB' OR tr_penjualan.nama_produk = 'Sticky Notes DQLab 500 sheets'`
+
 ## Poject UNION
+Siapkan data katalog mengenai mengenai nama - nama produk yang dijual di suatu store. Data tersebut akan digunakan dalam meeting untuk mereview produk mana saja yang akan dilanjutkan penjualannya dan mana yang akan di diskontinu.
+
+Siapkan hanya data produk dengan harga di bawah 100K untuk kode produk prod-1 sampai prod-5; dan dibawah 50K untuk kode produk prod-6 sampai prod-10.
+
+Saat mengecek data produk di database, terdapat 2 tabel yang sama - sama berisi data katalog, yaitu :
+
+Tabel ms_produk_1
+
+Tabel ms_produk_2
+
+Code Editor : 
+`SELECT nama_produk, kode_produk, harga from ms_produk_1 where harga < 100000`
+`UNION`
+`SELECT nama_produk, kode_produk, harga from ms_produk_2 where harga < 50000;`
+
 ## Hasil Belajarku
+Wah, tidak terasa aku telah menyelesaikan modul **Fundamental SQL Using INNER JOIN and UNION**. Selama belajar dengan modul ini, aku sudah dapat memahami dan mampu mempraktikkan:
+
+* Penggabungan dua tabel dengan menggunakan WHERE clause dan teknik cross join.
+* Penggabungan dua tabel relasi dengan menggunakan INNER JOIN.
+* Penggabungan dua tabel secara vertikal dengan menggunakan UNION.
+* Mengerjakan mini project yang merupakan integrasi keseluruhan materi dan tentunya materi-materi pada modul-modul sebelumnya untuk menyelesaikan persoalan bisnis.
+
+Dengan kemampuan ini, aku lebih pede untuk mengolah data dengan SQL. Keterampilan ini sendiri adalah 60% aktivitas awal yang akan dilakukan seorang analis. Keep Fighting!
