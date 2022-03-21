@@ -363,11 +363,106 @@ Untuk chapter selanjutnya kita akan menggabungkan tabel dengan menggunakan **UNI
 -------------------
 # 3. UNION
 ## Pendahuluan
+Aku sedang mengerjakan kuis-kuis kecil ketika Senja datang membawa dua gelas minuman hangat. Dari aromanya bisa kutebak kalau itu kopi.
+
+“Kopi saya. Ini teh susu buatmu.” Pagi di ruangan kantor yang masih sejuk-sejuk dingin memang paling pas minum yang anget! Dan, Senja masih ingat kalau aku enggak ngopi.
+
+“Hari ini masih lanjut belajarnya, Aksara. Masih semangat kan?” tanya Senja sambil menyeruput kopinya lagi.
+
+“Tentang apa materinya?”
+
+“Saya melihat prosesmu bagus. Jadi kita sudah bisa lanjut ke bagian yang lebih kompleks, yaitu mengakses data dalam database dengan SQL (Structure Query Language).” Senja mengatakannya dengan begitu santai, padahal aku yang mendengarnya pun sudah mengerutkan alis.
+
+“Sip, aku tak mungkin menolak bukan? Hehehe,” jawabku terkekeh.
+
+“Pembelajaran kita hari ini akan dimulai dengan studi kasus praktik jadi learning by doing. Ini ada data berupa analisis hasil penjualan suatu store. Akan tetapi ketika kita coba cek di database, terdapat 2 tabel penjualan, yaitu :
+
+* Tabel A berisi data transaksi untuk kode transaksi ‘tr-001’ sampai ‘tr-003’, dan
+* Tabel B berisi data data transaksi untuk kode transaksi ‘tr-004’ sampai ‘tr-006’," buka Senja. 
+
+“Lalu, bagaimana cara yang cepat dan efektif untuk membuat analisis dari kedua tabel tersebut menggunakan SQL? Apakah bisa menggunakan metode JOIN seperti yang kupelajari sebelumnya?”
+
+“Mari kita selesaikan bersama.”
+
 ## Penggabungan hasil SELECT secara "Vertikal"
+“Untuk kasus seperti ini kita perlu menggunakan metode UNION agar kedua tabel tadi menjadi satu tabel,” jelas Senja.
+
+“UNION itu apa dan bagaimana mengoperasikannya?” tanyaku penuh rasa ingin tahu.
+
+**“UNION **adalah operator SQL yang digunakan untuk menggabungkan hasil dari 2 atau lebih **SELECT** - statement secara “Vertikal”, dengan **catatan**,” Senja membuka buku catatannya dan menggesernya padaku untuk dicerna.
+
+* Setiap hasil dari **SELECT** statement yang akan digabungkan (**UNION**) memiliki jumlah kolom yang sama
+* Kolom tersebut juga harus memiliki tipe data yang sama, dan
+* Kolom tersebut memiliki urutan posisi yang sama.
+
+Berikut format syntax-nya:
+
+`SELECT nama_kolom1, nama_kolom2, ..., nama_kolomn FROM tabel1`
+`UNION`
+`SELECT nama_kolom1, nama_kolom2, ..., namakolomn FROM tabel2`
+
+“Biar lebih mudah dipahami, mari kita praktekkan dengan tabel yang ingin dianalisis ini. Kamu bisa perhatikan ya langkah per langkahnya, Aksara.”
+
+Aku menekuri layar laptop menunggu Senja beraksi memperlihatkan contoh.
+
 ## Tabel yang Akan Digabungkan
+“Oke, pertama - tama mari kita SELECT seluruh kolom dari **tabel_A**.” Aku memperhatikan intruksi pertama Senja.
+
+“Selanjutnya kita SELECT seluruh kolom dari **tabel_B**,” tambah Senja.
+Dan, hasilnya seperti ini :
+
+Sesuai dengan syarat untuk penggabungan dengan UNION yang telah dijelaskan tadi bahwa:
+
+* jumlah kolom **tabel_A** dan **tabel_B** adalah sama
+* kolom-kolom pada tabel_A dan tabel_B memiliki tipe data yang sama, dan
+* kolom-kolom pada tabel_A dan tabel_B memiliki urutan posisi yang sama.
+
+Melalui pengecekan pada **tabel_A** dan **tabel_B** pastikan bahwa ketiga syarat penggabungan dengan **UNION** yang dinyatakan di atas terpenuhi. Langkah ini kita lakukan sebelum melanjutkan pada praktek berikutnya menggunakan **UNION**. 
+
+CODE Editor
+
+`SELECT * FROM tabel_a;`
+`SELECT * FROM tabel_b;`
+
 ## Menggunakan UNION
+Kedua **tabel_A** dan **tabel_B** sudah memiliki jumlah kolom yang sama, dan juga urutan posisi kolom juga sama, jadi bisa langsung menggabungkan kedua kolom tersebut dengan menambahkan **UNION**. 
+
+Ketikkanlah kode berikut di code editor:
+
+`SELECT * FROM tabel_A`
+`UNION`
+`SELECT * FROM tabel_B;`
+
+Tugas Praktek:
+
+Lakukanlah hal yang sama dengan yang dicontohkan, akan dipilih kode_pelanggan = 'dqlabcust03' sebagai kondisinya. 
+Jika query-nya diketikkan dengan benar maka tabel penggabungan yang tampil dengan kondisi kode_pelanggan = 'dqlabcust03' adalah:
+
+Code Editor
+
+`SELECT * FROM tabel_A`
+`WHERE kode_pelanggan = 'dqlabcust03'`
+`UNION`
+`SELECT * FROM tabel_B`
+`WHERE kode_pelanggan = 'dqlabcust03';`
+
+
 ## Menggunakan UNION dengan Klausa WHERE
+
+Aku bertanya pada Senja, “Terus, kalo ada kondisi WHERE, syntaxnya bagaimana? Misalnya aku hanya ingin menggabungkan tabel yang isinya data penjualan untuk kode produk **prod-04** saja?”
+
+”Mudah saja, tinggal tambahkan **WHERE** di kedua **SELECT**-statement, seperti berikut ini,
+
+
 ## Menyelaraskan (Conforming) Kolom
+Aku diam sebentar untuk menyimak. Tapi, masih ada pertanyaan yang mengganjal di benakku.
+
+“Hmm, aku masih bingung, Nja. Kebetulan data penjualan ini berada di kedua tabel A & B jumlah kolom dan posisinya sama serta nama kolomnya sama. Bagaimana kalau posisi kolom dari kedua tabelnya tidak sama? Apa tidak bisa di-**UNION**-kan?”
+
+“Tentu saja bisa, kamu bisa menyelaraskan kolom dari kedua tabel di SELECT-statement. Mari kita contohkan dengan data dari tabel berikut ini.”
+
+tabel Customers
+
 ## Menggunakan UNION dan menyelaraskan Kolom-Kolomnya
 ## Perbedaan antara UNION dan JOIN
 ## Quis
