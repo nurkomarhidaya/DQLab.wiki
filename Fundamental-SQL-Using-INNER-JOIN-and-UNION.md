@@ -250,12 +250,116 @@ Silakan ketikkan query berikut pada code editor
 Hasil yang diperoleh dengan penggunaan **SELECT … FROM … INNER JOIN … ON …**; adalah sama dengan penerapan **SELECT … FROM … WHERE …;**.
 
 ## tabel tr_penjualan dan tabel ms_produk
+Tak kusangka penggunaan INNER JOIN ini banyak sekali langkah per langkahnya. Untungnya aku sudah diberi modul oleh Senja, kalau tidak, buku catatanku bisa habis diisi oleh materi ini saja.
+
+“Setelah kita menggunakan tabel ms_item_warna dan ms_item_kategori, sekarang mari kita gunakan tabel tr_penjualan dan tabel ms_produk yang ada di-database, sehingga kita bisa lebih paham mengenai penerapan konsep JOIN di real case,” pinta Senja.
+
+“Oke, Nja.”
+
+”Mari kita lihat isi dari tabel tr_penjualan. Silakan ketikkan query berikut pada code editor.”
+
+`SELECT * FROM tr_penjualan;`
+`SELECT * FROM ms_produk;`
+
 ## QUIZ: Mengidentifikasi Key Column tebel tr_penjualan dan ms_produk
+“Oke, kita sampai pada kuisnya nih,” goda Senja lagi.
+
+Aku sudah siap untuk menawarkan diri mengerjakannya, tapi Senja menahanku. “Kali ini kamu cukup perhatikan dulu ya, tugas praktiknya nanti baru kamu yang kerjakan.”
+
+Aku menurut. Bisa diasistensi Senja, kapan lagi?
+
+“Nah, sebelum kita menggunakan INNER JOIN dalam menggabungkan 2 tabel, seperti yang sudah dijelaskan sebelumnya, kita perlu terlebih dahulu mengetahui kolom mana yang merupakan key kolom yang akan digunakan dalam JOIN. Jadi, manakah yang merupakan key kolom dari kedua tabel **tr_penjualan** dan **ms_produk** tersebut untuk digunakan dalam INNER JOIN?"
+
+JAWABAN : Kode_produk dari tabel tr_penjualan dengan kode_produk dari tabel ms_produk
+
+* total dari tabel tr_penjualan dengan harga dari tabel ms_produk
+* Kode_produk dari tabel tr_penjualan dengan kode_produk dari tabel ms_produk
+* Kode_produk dari tabel tr_penjualan dengan nama_produk dari tabel ms_produk
+* No_urut dari tabel tr_penjualan dengan kode_transaksi dari tabel ms_produk
+
 ## Tugas Praktek: Menggunakan INNER JOIN (2/3)
+“Oke, Aksara. Silakan dipraktikkan pada code editor untuk menggabungkan tabel tr_penjualan dan ms_produk dan menampilkan seluruh kolom dari kedua tabel.” 
+Aku mengecek lagi beberapa coretan penting materi tadi dan mulai mengerjakan kode-nya. Jika dijalankan berikutlah hasilnya
+
+CODE Editor
+
+`SELECT * FROM tr_penjualan  INNER JOIN ms_produk  ON tr_penjualan.kode_produk = ms_produk.kode_produk`
+
 ## Memahami Proses dan Hasil Query dengan INNER JOIN
+“Lanjut ya, Aksara. Kita ngejar supaya materi ini bisa kamu kuasai hari ini juga,” ujar Senja.
+
+Aku pun kembali serius menekuri layar laptop dan isi modul.
+
+“Perhatikan tabel hasil query pada tugas praktek sebelumnya, apakah perbedaan antara tabel sebelum penggabungan dengan INNER JOIN dan setelah penggabungan?”
+“Sekarang seluruh kolom dari kedua tabel berada di satu tabel dan berisi seluruh kolom - kolom dari kedua tabel. Jadi, Aku juga dapat dengan mudah mengidentifikasi nama produk dari setiap kode produk yang dibeli oleh customer.”
+
+“Iya, benar sekali, Aksara. Sekarang perhatikan lebih lanjut dan bandingkan antara kolom **kode_produk** pada hasil query dengan INNER JOIN di atas, dengan kolom **kode_produk** pada tabel **ms_produk**. Menurutmu apa yang berbeda?”
+
+“Hm, aku tidak menemukan **prod-06** di tabel hasil query, padahal di tabel **ms_produk** terdapat data **prod-06** yaitu pulpen multifunction + laser DQLAB.”
+
+“Tepat sekali, selanjutnya bandingkan dengan tabel tr_penjualan, apakah kamu menemukan data prod-06 di tabel tr_penjualan?” tanya Senja kembali menguji kepemahamanku.Dan, untungnya aku tak pernah mengantuk saat mendengar penjelasan Senja sepanjang materi. Kalau iya, habislah sudah!
+
+“Tidak ada transaksi dengan **kode_produksi prod-06** di tabel **tr_penjualan**.   Sepertinya aku mulai paham. INNER JOIN akan mencocokkan key kolom tabel **tr_penjualan** dengan key kolom **ms_produk**, jika value dari key kolom sama - sama ada di kedua tabel , maka baris itu akan dikembalikan sebagai hasil query dan membentuk satu tabel yang berisi seluruh kolom dari kedua tabel, sedangkan jika value key kolom hanya terdapat di satu kolom, maka baris ini tidak akan ditampilkan. **prod-06** ada di tabel di **ms_produk** tetapi tidak ada di data penjualan sehingga saat penggabungan tabel dengan INNER JOIN, data **prod-06** dari tabel **ms_produk** tidak akan muncul di hasil query.”
+
+Bibir Senja melengkung. Aku bisa mendapati senyum puas Senja atas jawabanku. Senyum apresiasi dari Senja selalu mampu menghangatkan hatiku. Senangnya! Walau sederhana tapi bermakna.
+
+“Tepat Sekali, Aksara. Sepertinya kamu sudah paham dengan penggunaan INNER JOIN. Silahkan lanjutkan  materinya di modul. Oh iya, pada bagian SELECT, kamu boleh memilih kolom mana saja yang ingin kamu tampilkan setelah kedua tabel di-JOIN.”
+
 ## Syntax INNER JOIN - Memilih Beberapa Kolom Untuk Ditampilkan
+“Satu lagi, Aksara. Sementara itu, jika kita ingin menampilkan beberapa kolom saja dari tabel hasil penggabungan, maka syntax SQL dari INNER JOIN dinyatakan sebagai berikut ini.”
+
+`SELECT tabel1.nama_kolom1, tabel1.nama_kolom2, ...., tabel2.nama_kolom2, ....,`
+`FROM tabel1`
+`INNER JOIN tabel2`
+`ON tabel_1.nama_kolom1 = tabel2.nama_kolom1;`
+
+Bagian query
+
+`SELECT tabel1.nama_kolom1, tabel1.nama_kolom2, ..., tabel2.nama_kolom2, .... `
+`FROM tabel1`
+
+menghendaki pemilihan kolom mana saja dari kedua tabel yang akan digabungkan. Disini diperlukan penggunaan prefix nama tabelnya.
+
+Selanjutnya, bagian query
+
+`INNER JOIN tabel2`
+
+digunakan untuk menggabungkan tabel1 dengan tabel2.
+
+Akhirnya, bagian query
+
+`ON tabel_1.nama_kolom1 = tabel2.nama_kolom1;`
+
+adalah acuan penggabungan **tabel1** dan **tabel2** berdasarkan kolom yang memiliki tingkat kecocokan yang tinggi. Kedua kolom dengan tingkat kecocokan yang tinggi pada masing-masing tabel disebut juga dengan **key column**. 
+
+Catatan:
+
+Perlu diperhatikan jika menampilkan kolom dengan nama yang sama di kedua tabel, maka pada bagian Select, tidak bisa hanya mengetikkan nama kolom saja, tetapi juga harus didahului oleh prefix nama tabel dimana kolom itu berasal untuk menghindari error karena ambiguitas," Senja mengingatkanku sekali lagi.
+
 ## Tugas Praktek: Menggunakan INNER JOIN (3/3)
+“Oke, semua dariku sudah. Sekarang silakan dipraktikkan pada code editor untuk menggabungkan tabel **tr_penjualan** dan **ms_produk** dengan kolom yang ditampilkan dari tabel **tr_penjualan** adalah **kode_transaksi, kode_pelanggan, kode_produk, qty**. Untuk tabel **ms_produk** tampilkan kolom **nama_produk** dan **harga**." 
+
+Aku mengangguk mantap. Senja sudah membekaliku sampai di sini. Ini saatnya aku mandiri.
+
+Kemudian aku membentuk kolom **total** yang merupakan hasil perkalian setiap baris pada kolom **harga** di tabel **ms_produk** dengan kolom **qty** di tabel **tr_penjualan**.
+ 
+"Tabel hasil penggabungan haruslah membentuk kolom-kolom dengan urutannya adalah **kode_transaksi**, **kode_pelanggan**, **kode_produk**, **nama_produk**, **harga, qty**, dan **total**," lanjut Senja lagi mengingatkan.
+
+CODE Editor
+
+`SELECT tr_penjualan.kode_transaksi, tr_penjualan.kode_pelanggan, tr_penjualan.kode_produk, ms_produk.nama_produk, ms_produk.harga, tr_penjualan.qty, ms_produk.harga* tr_penjualan.qty as total`
+`FROM tr_penjualan `
+`INNER JOIN ms_produk `
+`ON tr_penjualan.kode_produk = ms_produk.kode_produk;`
+
 ## Kesimpulan
+Pada chapter **INNER JOIN** ini kita telah mempelajari bagaimana menggabungkan dua tabel berdasarkan key column-nya.
+
+* Pada tahap awal kita menggunakan INNER JOIN untuk menggabungkan keseluruhan kolom yang dimiliki oleh kedua tabel tersebut. 
+* Selanjutnya, kita menerapkan INNER JOIN dengan menggunakan prefix nama tabel untuk memilih kolom-kolom mana saja yang akan ditampilkan pada tabel hasil penggabungan.
+
+Untuk chapter selanjutnya kita akan menggabungkan tabel dengan menggunakan **UNION**.
+
 -------------------
 # 3. UNION
 ## Pendahuluan
