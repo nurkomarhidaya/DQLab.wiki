@@ -44,28 +44,208 @@ Cobalah ketik query pada code editor untuk melihat keseluruhan isi dari kolom ta
 
 Jika berjalan dengan benar query-nya dan kemudian berjalan dengan lancar maka akan mendapatkan hasil berikut:
 
+`select * from ms_item_kategori;`
+`select * from ms_item_warna; `
 
 ## Quiz: Mana kolom dari kedua tabel yang memiliki kecocokan data ?
 ## Quiz: Mana data dari pasangan key column yang cocok ?
 
 ## Key Columns
+Penjelasan selanjutnya adalah mengenai key columns dan bagaimana penggunaannya dalam menggabungkan kedua tabel.
+
+Perhatikan kembali tabel **ms_item_warna** dan **ms_item_kategori** yang telah ditemui pada pembahasan sebelumnya.
+
+Dari rangkaian pembahasan sebelumnya, dapat disimpulkan bahwa kedua tabel tersebut memiliki hubungan/relasi yaitu pada kolom **nama_barang** (tabel ms_item_warna) dan kolom **nama_item** (tabel ms_item_kategori) karena banyak kecocokan dari isi data.
+
+Kedua kolom ini untuk selanjutnya disebut sebagai **kolom kunci** atau **_key columns_**.
+
 ## Menggabungkan Tebel dengan Key Column
+Saatnya  mempraktekkan penggabungan tabel ms_item_kategori dan ms_item_warna menggunakan key columns.
+
+Cobalah tuliskan query berikut di code editor:
+`Select * from ms_item_kategori, ms_item_warna where nama_barang = nama_item`
+
+Dapat dilihat **hasil dari penggabungan dua tabel** tersebut yaitu berupa **tabel baru dengan empat kolom dan enam baris data**. Perlu diketahui bahwa penggabungan ini bersifat sementara artinya tabel asli di database tidak mengalami perubahan, dan tabel baru hasil penggabungan ini juga tidak serta merta tersimpan di database.  
+
 ## Penjelasan Query Penggabungan Tabel
+Penggabungan dua tabel menjadi satu tabel baru menggunakan query **SELECT** pada subbab sebelumnya dilakukan dengan cara berikut:
+
+* menuliskan dua nama tabel yang akan digunakan dengan dipisahkan operator koma (,).
+* menuliskan pasangan key columns dengan penghubung operator sama dengan (=) di bagian filter atau kondisi.
+
+`SELECT * FROM ms_item_kategori, ms_item_warna`
+`WHERE nama_barang = nama_item;`
+
+Cara join seperti ini disebut dengan cara join menggunakan **operator koma**.
+
 ## Penjelasan Hasil Penggabungan Tabel
+Sejauh ini aku tidak menemukan masalah yang signifikan, tapi ketika berusaha menggabungkan tabel aku masih kesulitan. Untungnya Senja masih di sampingku.
+
+“Nja, aku mau nanya. Jika aku amati, penggabungan tabel menghasilkan enam baris data. Sedangkan di kedua tabel asal masing-masing memiliki delapan baris data. Lalu, kenapa bisa berkurang dua baris data?” tanyaku penasaran.
+
+“Untuk menjawab pertanyaan tersebut, cobalah perhatikan gambar berikut,” jawab Senja lugas langsung memberi penjelasan lengkap bersama visualnya
+
+Dua tabel di bagian atas yaitu tabel **ms_item_kategori** dan tabel **ms_item_warna** merupakan tabel sumber data, dan bagian bawah adalah tabel hasil penggabungan dari kedua tabel tersebut.
+
+Dari tabel hasil penggabungan terlihat bahwa baris data yang muncul hanyalah baris data yang isi datanya terdapat di kedua key columns, dan data yang isinya cocok untuk kedua tabel jumlahnya hanya enam dari total delapan baris data yang ada. Sedangkan baris data yang berisi belimbing, jamur, apel dan daun bawang, tidak terdapat di kedua tabel, sehingga baris data ini akan di-exclude dan tidak akan muncul di tabel hasil penggabungan.
+
 ## Penjelasan Proses Penggabungan Tabel
+Panah berwarna magenta menunjukkan proses pencocokan dan penggabungan data. Sebagai contoh: Baris data pertama dengan isi **“bayam”** pada key column **nama_item** (tabel **ms_item_kategori**), akan mencari isi yang sama di key column **nama_barang** (tabel **ms_item_warna**), dan ditemukan pada baris kedua kemudian dihubungkan menjadi satu baris di tabel baru hasil penggabungan.
+
+Pencocokan dengan pencarian ini berdasarkan bagian kondisi (_conditional clause_) pada query yang ditandai dengan warna kuning berikut.
+
+`SELECT * FROM ms_item_kategori, ms_item_warna `
+`WHERE nama_barang = nama_item;`
+
+Setelah seluruh data ditemukan dengan kondisi ini, dan jika tidak menentukan spesifik kolom maka seluruh kolom data dari kedua tabel akan dimunculkan dengan isi/baris data yang sama dan terdapat di kedua key column digabungkan menjadi satu baris pada tabel baru. 
+
+Isi data yang ditandai dengan warna merah adalah data yang tidak memiliki pasangan sehingga tidak bisa digabungkan, dan dengan demikian tidak memiliki data gabungan pada hasil akhir.
+
+Cara pencocokan dan penggabungan disebut dengan INNER JOIN - dimana isi dari key column kedua tabel harus cocok satu sama lain baru dapat digabungkan.
+
+Penjelasan Senja selalu lengkap seperti biasa. Aku mengintip buku catatan dari sudut mataku, tak terasa sudah sekitar tiga halaman habis oleh coretan tanganku. Malam ini harus kurapikan nih!
+
+“Satu lagi, Aksara. Saya perhatikan kamu suka sekali mencatat, jangan kelewat soal ini: jika kamu biasa bekerja dengan Excel, proses ini hampir menyerupai penggunaan fungsi **vlookup**. Jadi harusnya sudah terbiasa.”
+
+Aku terkekeh, “Hehehe, iya. Biar rapi. Biasanya aku taruh di buku diari juga.”
+
+“Metode belajarmu unik juga, Aksara. Kuisnya jangan lupa dikerjakan.”
+
+Aku mengangguk sambil mengangkat jari membentuk kata ‘peace’. Setelah kutelusuri lagi lebih dalam, tak hanya ada kuis saja tapi juga banyak sekali materi-materi baru lainnya! Mumpung Senja masih di sini, aku harus belajar ‘ngebut’ agar bisa bertanya kalau ada yang bingung.
+
 ## Quiz:Mana Query Penggabungan Tebel yang benar?
+Mana dari syntax query berikut yang menggabungkan tabel dengan operator koma?
+
+JAWABAN : SELECT * FROM A, B where kolom1 = kolom2
+
+* SELECT * FROM A & B where A.kolom1 = B.kolom2
+* SELECT * FROM A, B where A.kolom1 equal to B.kolom2
+* SELECT * FROM A and B where A.kolom1 = B.kolom2
+* SELECT * FROM A, B where kolom1 = kolom2
+
 ## Quiz: Mana Penjelasan Hasil Penggabungan yang benar?
+Mana dari penjelasan berikut ini yang benar untuk query di bawah ini.
+
+`SELECT * FROM ms_item_kategori, ms_item_warna WHERE nama_barang = nama_item;`
+
+JAWABAN : tabel ms_item_kategori dan ms_item_warna dapat digabungkan jika kondisi isi pada kolom nama_barang sesuai dengan isi pada kolom nama_item.
+
+* tabel nama_barang dan nama_item dapat digabungkan melalui pasangan key column ms_item_kategori dan ms_item_warna
+* tabel ms_item_kategori dan ms_item_warna dapat digabungkan jika kondisi isi pada kolom nama_barang sesuai dengan isi pada kolom nama_item.
+* Jika tidak ada isi yang sama di kedua tabel maka data dari kedua tabel akan digabungkan.
+* Jika ada isi yang sama di kedua tabel maka data dari kedua tabel tidak akan digabungkan.
 
 ## Bagaimana Jika urutan Tabel diubah?
+Jika akan mengubah urutan tabel di bagian FROM pada query inner join, maka hanya urutan kolom saja yang berubah tetapi isi data dan jumlah data tidak berubah.
+
+`SELECT * FROM ms_item_warna, ms_item_kategori where nama_barang = nama_item;`
+
+Terlihat jumlah data yang dihasilkan tetap 6 baris data, namun dengan **urutan kolom yang berbeda**.
+
+Dimana dua kolom pertama adalah dari tabel **ms_item_warna**, dan dua kolom berikutnya dari tabel **ms_item_kategori**. Hal ini sesuai dengan urutan nama tabel yang diketikkan setelah FROM.
+
 ## Menggunakan Prefix Nama Tabel
+Seperti yang dijelaskan sebelumnya, jika akan menggunakan wildcard (*), dan tidak menentukan spesifik nama kolom yang akan dimunculkan di bagian SELECT, maka secara default urutan kolom dimulai dengan kolom dari tabel yang dinyatakan pertama di bagian FROM. Akan tetapi, bisa juga memanfaatkan wildcard dengan menambahkan prefix nama tabel, dimana dengan merinci prefix nama tabel ini, dimungkinkan untuk menentukan urutan kolom dari tabel mana yang muncul duluan.
+
+Jika lupa dapat mengacu kembali ke Modul: **Fundamental SQL Using SELECT Statement, Chapter: Prefix dan Alias.**
+
+Sebagai contoh, jika akan menggabungkan kedua tabel, dengan menyatakan tabel **ms_item_warna** terlebih dahulu di bagian FROM, tetapi yang ingin dimunculkan kolomnya di awal hasil adalah dari yang **ms_item_kategori**, maka querynya akan menjadi sebagai berikut.
+
+`SELECT ms_item_kategori.*, ms_item_warna.* FROM ms_item_warna, ms_item_kategori where nama_barang = nama_item`
+
+Terlihat urutan kolom yang muncul adalah dari tabel **ms_item_kategori** terlebih dahulu.
+
 ## Penggabungan Tanpa Kondisi
+Sesuai dugaanku. Aku kembali menemukan hal yang membingungkan. Dan, tampaknya hari ini Senja memang sudah mendedikasikan waktunya untuk mengajariku karena (beruntungnya!) Senja masih tepat di sebelahku.
+
+“Nja, hehehe. Sorry mau ganggu lagi. Bagaimana kalau aku ingin menggabungkan tabel tanpa ada kondisi? Apakah tetap bisa memakai metode ini?”
+
+Senja memicingkan matanya pada layar laptop yang kutunjuk sebelum menjawab. “Pertanyaan bagus. Penjelasan dan praktek yang kita lakukan pada materi sebelumnya adalah penggabungan dua tabel dengan menggunakan kondisi, yaitu terdapat data yang sama pada key kolom dari kedua tabel. Akan tetapi, memang benar, dalam beberapa case di real problem, sering kali terdapat permasalahan tertentu dimana kita ingin menggabungkan tabel tanpa ada kondisi. Proses penggabungan ini juga dapat dilakukan dengan metode koma dan tanpa menggunakan kondisi relasi antar kolom.”
+
+Aku mencoba mencerna penjelasan Senja. Sebelum aku sempat memahami semuanya. Senja sudah mengajakku untuk melihat contoh.
+
+“Berikut adalah contoh query dari penggabungan seperti itu.”
+
+`SELECT * FROM ms_item_kategori, ms_item_warna`
+
+“Terlihat pada query kita hanya menyertakan nama dua tabel yang akan diambil datanya, tapi tidak ada informasi kondisi bagaimana kedua tabel tersebut berelasi satu dengan yang lainnya melalui key column. Lalu apa hasilnya?” tanya Senja retoris.
+
+“Kamu hanya butuh untuk mengetik  query ini pada code editor dan jalankan, jika berhasil dengan baik maka akan muncul hasil dengan enam puluh empat baris data seperti berikut.”
+
 ## Quiz: Berapa Jumlah Baris Hasil "Join Tanpa Kondisi" Berikur ?
+Perhatikan dua table berikut ini
+
+Jika kedua table tersebut digabungkan tanpa kondisi dengan query berikut
+
+`SELECT * FROM ms_item_kategori, ms_item_warna;`
+
+berapa jumlah baris data gabungan yang dihasilkan?
+
+JAWABAN : 80
+
+* 64
+* 72
+* 80
+* 82
+
 ## Kesimpulan
+Bahasa SQL diciptakan untuk sistem database relasional atau RDBMS. Dan aspek **relasional** inilah yang menjadi fitur paling penting dan unggul, dimana beberapa tabel dapat digabungkan menjadi satu sumber data baru.
+
+Cara menggabungkan antar tabel disebut sebagai mekanisme join. Pada bab ini telah dicontohkan bagaimana dua tipe join, yaitu **inner join** dan **cross join** diterapkan dengan dua contoh tabel sederhana.
+
+**Inner join** terjadi jika kedua tabel digabungkan melalui kolom kunci atau key column. Syarat penggabungan adalah dimana Isi data dari key column tabel yang satu harus dapat dicocokkan dengan isi data dari key column tabel yang lain.
+
+Sedangkan **cross join** terjadi dari penggabungan tabel tanpa kondisi, dan menghasilkan seluruh penggabungan data seperti proses perkalian.
+
+Untuk bab ini, inner join maupun cross join dilakukan dengan cara menggunakan operator koma dan pengkondisian where. Pada bab selanjutnya, akan terlihat penggunaan inner join dengan menggunakan keyword **INNER JOIN … ON.**
+
 ------------------
 # 2. INNER JOIN
 ## Pendahuluan
+Pagi ini ada yang membuatku menyunggingkan senyum: menemukan laptop dan beberapa berkas kerja Senja sudah rapi di sebelah mejaku. Ini artinya Senja akan mendampingiku lagi hari ini!
+
+“Eits, jangan girang dulu! Karena bakal ada materi baru yang enggak kalah ribet dibanding kasus kamu kemarin lho,” bisik Senja dari belakang pundakku. Aku sontak membalikkan badan karena terkejut oleh kemunculan Senja yang tiba-tiba.
+
+“Senja! Bikin kaget saja.”
+
+“Sorry, hahaha. Soalnya kamu senyum-senyum sendiri begitu. Oh ya, kemarin kamu sudah mempelajari mengenai konsep dan penggunaan inner join menggunakan operator koma dengan klausa **FROM…WHERE… **pada perintah **SELECT **untuk menggabungkan dua tabel menjadi satu sumber data baru. Hari ini kita naik level ya, sudah siap?”
+
+“Pastinya,” tantangku. Senja hanya tersneyum melihat kepercayaan diriku, padahal lubuk hati terdalamku tegang juga rasanya!
+
+“Selanjutnya saya akan menjelaskan bagaimana menggabungkan dua tabel dengan metode INNER JOIN lain, yaitu dengan keyword INNER JOIN, yang memberikan hasil yang sama, tetapi dengan konstruksi atau syntax yang sedikit berbeda. Konstruksi baru ini akan memberi manfaat lebih ketika pada suatu query melibatkan beberapa join sehingga penggunaan operator koma menjadi sangat terbatas. Sampai sini sudah cukup pusing?”
+
+Lagi-lagi Senja menggodaku. Aku menggeleng mantap, walau sebenarnya ada beberapa hal yang masih asing di telingaku. Tapi, kuyakin pasti akan paham akhirnya. Optimis itu harus!
+
+“Untuk penjelasan mengenai materi JOIN dengan penggunaan keyword INNER JOIN, kita akan kembali menggunakan dua contoh tabel sederhana, yaitu ms_item_warna dan ms_item_category, sehingga kita dapat dengan mudah memahami penggunaan keyword **INNER JOIN** untuk menggabungkan dua tabel tersebut. Here we go, Aksara.”
+
 ## Syntax INNER JOIN
+Aku menerima modul baru dari Senja. Saat kubuka, bab baru yang menyapaku adalah “Syntax INNER JOIN”.
+
+“Sudah tahu kan bahwa tujuan JOIN adalah menggabungkan dua atau lebih tabel yang berbeda di dalam database. Nah, JOIN ini hanya bisa dilakukan apabila tabel - tabel tersebut memiliki key kolom yang sama. Di SQL, terdapat beberapa tipe JOIN yaitu : INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN, dan SELF JOIN. Setiap tipe join memiliki tujuan dan hasil query yang berbeda. Pada metode INNER JOIN, baris dari kedua atau lebih tabel akan dibandingkan untuk mengecek baris - baris mana saja yang cocok satu sama lain berdasarkan kondisi JOIN yang ditentukan,” jelas Senja fasih. 
+
+“Memang JOIN itu sendiri ada berapa tipe sih, Nja?”“Untuk materi ini, kita akan ke tipe pertama, yaitu **INNER JOIN**. Namun demikian, pembahasan akan makin mendalam dengan memberikan konsep pengantar terlebih dahulu agar memudahkan dalam memahami tipe-tipe JOIN lainnya.”
+
+`Sintax INNER JOIN : `
+`SELECT * FROM tabel_1`
+`INNER JOIN tabel_2`
+`ON tabel_1.nama_kolom = tabel_2.nama_kolom;`
+
+Penggunaan prefix pada tabel_1.nama_kolom dan tabel_2.nama_kolom ditujukan agar terdapat kejelasan (_clarity_) kolom pada tabel mana yang dijadikan acuan dalam proses INNER JOIN. Tentunya, penggunaan prefix ini ini sangat bermanfaat jika ingin menggabungkan beberapa tabel. Untuk penjelasan lebih detail, coba ingat kembali penggunaan prefix dan alias, yang telah dipelajari pada modul "Fundamental SQL with SELECT statement chapter Prefix dan Alias".
+
+Jika masing-masing tabel tersebut dianalogikan sebagai dua himpunan maka proses INNER JOIN ekivalen dengan INTERSECTION (IRISAN) antara dua himpunan.
+
+Proses INNER JOIN memiliki konsep penggabungan untuk records pada kedua tabel yang bernilai sama.
+
 ## Tugas Praktek: Menggunakan INNER JOIN (1/3)
+Sejauh ini aku belum memiliki pertanyaan berarti dan semoga saja tidak ada. Dalam hati kuberdoa kelancaran pembelajaran ini juga sampai ke kuis dan tugasnya, hehehe.
+
+“Kita lanjut penjelasannya ya, Aksara,” ujar Senja menarikku kembali ke materi.
+
+“Nah, sebelumnya kan kita sudah menerapkan penggunaan **… WHERE …**; dari perintah **SELECT …** dan operator koma, untuk penggabungan tabel ms_item_warna dan ms_item_kategori. Selanjutnya, ini kita akan menggunakan klausa **INNER JOIN … ON …;** untuk menggabungkan kedua ms_item_warna dan ms_item_kategori berdasarkan sintaks INNER JOIN yang telah dijelaskan sebelumnya.”
+
+Silakan ketikkan query berikut pada code editor
+
+
 ## tabel tr_penjualan dan tabel ms_produk
 ## QUIZ: Mengidentifikasi Key Column tebel tr_penjualan dan ms_produk
 ## Tugas Praktek: Menggunakan INNER JOIN (2/3)
