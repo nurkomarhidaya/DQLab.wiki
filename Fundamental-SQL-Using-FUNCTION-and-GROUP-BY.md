@@ -249,15 +249,127 @@ Code Editor :
 
 # Fungsi Aggregate dan Group By
 ## Fungsi Aggregate
+“Aksara, sepertinya aku lupa menunjukkan tabel fungsi aggregate padamu. Sebentar.”
+
+Aku mengalihkan perhatianku dari layar laptop dan mendorong bangku mendekati Senja. “Ya?”
+
+“Seperti yang sudah dijelaskan bahwa fungsi aggregate ini digunakan untuk melakukan perhitungan pada sekelompok nilai. Biar lebih jelas kita akan mempraktikkan penggunaan fungsi aggregate di SQL dengan menggunakan fungsi - fungsi aggregate yang umum digunakan. Tapi sebelumnya, kamu simak saja dulu tabel fungsinya ini.”
+
+1. SUM() : Digunakan Untuk menjumlahkan sekelompo nilai (baris) dalam satu kolom
+1. COUNT() : Digunakan untuk menghitung jumlah baris
+1. AVG() : Digunakan Untuk menghitung nilai rata-rata dari  suatu kolom
+1. MIN() : Digunakan untuk menghitung nilai  minimum dari suatu kolom
+1. MAX() : Digunakan untuk menghitung nilai maximum dari suatu kolom
+1. FIRST() : Mengembalikan nilai pada baris pertama dari suatu kolom
+1. LAST() : Mengembalikan nilai pada baris terakhir dari suatu kolom
+
 ## Fungsi Aggregate - SUM()
+Syntax: 
+
+`SELECT SUM(ColumnName)  `
+`FROM TableName;` 
+
+COntoh : 
+`Select SUM(Semester1)as Total_1, SUM(Semester2) as Total_2 From students`
+
 ## Fungsi Aggregate - COUNT()
+Syntax: 
+
+`SELECT COUNT(ColumnName)  `
+`FROM TableName; `
+
+CONTOH : 
+`Select COUNT(FirstName) as Total_Student From students`
+
 ## Fungsi Aggregate - AVG()
+Syntax: 
+
+`SELECT AVG(ColumnName)  `
+`FROM TableName; `
+
+CONTOH : 
+`Select AVG(Semester1) as AVG_1, AVG(Semester2) as AVG_2 from students`
+
 ## Tugas Praktek
+Setelah memahami fungsi-fungsi sebelumnya, kali ini Senja memintaku untuk menggunakan fungsi MIN() dan MAX() untuk menghitung nilai dari kolom Semester1 dan Semester2. Aku menggunakan fungsi tersebut dalam satu SELECT-Statement.
+
+Jika berhasil, berikut output tabel yang diperoleh:
+
+Code Editor : 
+`Select MIN(Semester1) as Min1, MAX(Semester1) as Max1, MIN(Semester2) as Min2, MAX(Semester2) as Max2 from Students`
+
+Hasil : 
++-------+-------+-------+-------+
+
+| Min1  | Max1  | Min2  | Max2  |
+
++-------+-------+-------+-------+
+
+| 45.32 | 92.25 | 50.25 | 90.75 |
+
++-------+-------+-------+-------+
+
 ## Pengenalan GROUP BY
+“Nja, kamu perlu bilang kalau kita akan mengolah data penjualan tahun lalu bukan?”
+
+“Iya, ada apa?”
+
+“Kalau sudah ada datanya, kita pasti butuh mengelompokkannya dan menghitungnya berdasarkan penjualan setiap provinsi maupun dikelompokkan per bulan. Kalau kayak begitu kasusnya, pakai SQL bagaimana caranya ya?”
+
+“Gambaranmu bagus sekali, Aksara. Saya bantu jelaskan ya. Untuk mengelompokkan data di SQL kita menggunakan GROUP BY Statement. GROUP BY statement akan mengelompokkan data yang bernilai sama ke dalam satu group, dan dengan menggunakan fungsi aggregate seperti (COUNT, MAX, MIN, SUM, AVG) kita bisa melakukan agregasi untuk untuk setiap group atau kelompok yang terbentuk. Biar lebih jelas, coba pelajari penulisan syntax-nya,” jelas Senja.
+
+Aku pun menyimak syntax yang diberikan:
+`SELECT column_name(s)`
+`FROM table_name`
+`WHERE condition`
+`GROUP BY column_name(s)`
+`ORDER BY column_name(s);`
+
+Hal penting yang perlu diperhatikan adalah: 
+
+1. GROUP BY digunakan dengan SELECT, artinya kolom yang digunakan di GROUP BY statement, juga perlu ditempatkan di SELECT.
+1. GROUP BY ditempatkan setelah WHERE, tetapi jika tidak menggunakan WHERE maka langsung ditempatkan setelah FROM. 
+1. Jika menggunakan ORDER BY, maka GROUP BY ditempatkan sebelum ORDER BY. 
+
+ “Apakah kita bisa menggunakan group by untuk mengelompokkan data menggunakan 2 kriteria atau 2 kolom, Nja?” tanyaku penasaran.
+
+  “Tentu saja bisa. Group by bisa dilakukan dengan single column ataupun multiple column. Seperti ini contohnya:”
+
+* Group by Single Column, data dikelompokkan menggunakan kriteria dari satu kolom saja, misalnya mengelompokkan data berdasarkan provinsi saja. 
+* Group by Multiple Column, data dikelompokkan menggunakan kriteria dari dua kolom atau lebih, misalnya mengelompokkan data berdasarkan province dan brand.
+
 ## Group by Single Column
+Fungsi Group by **Single Column** memastikan data dapat dikelompokkan menggunakan kriteria dari satu kolom saja, misalnya mengelompokkan data berdasarkan provinsi saja.
+
+Contoh : 
+`Select province,COUNT(DISTINCT order_id) as total_order, SUM(item_price) as total_price From sales_retail_2019 GROUP BY province`
+
 ## Group by Multiple Column
+Dengan fungsi Group by Multiple Column, data dapat dikelompokkan menggunakan kriteria dari dua kolom atau lebih, misalnya mengelompokkan data berdasarkan province dan brand.
+
+Contoh: 
+`SELECT province, brand, COUNT(DISTINCT order_id) as total_order, SUM(item_price) as total_price FROM sales_retail_2019 GROUP BY province, brand`
+
 ## Fungsi Aggregate dengan Grouping
+“Tambahan lagi, Aksara. Kamu masih ingatkan fungsi agregasi yang kita pelajari dan praktikkan sebelumnya? Pada fungsi itu kita belum menggunakan group by sehingga hasil SUM dan COUNT kita adalah hasil SUM dan COUNT dari seluruh baris yang ada di tabel data penjualan.”
+
+“Ada data penjualannya kah, Nja? Biar lebih mudah membayangkan dan mempraktikkannya,” usulku.
+
+Senja membuka data penjualan perusahaan tahun lalu untukku. Wow!
+
+“Kalau begitu, kita praktik langsung saja. Sekarang coba kamu gunakan fungsi agregasi dan GROUP BY untuk menghitung total penjualan dari setiap provinsi di tahun 2019, dan kita bandingkan dengan hasil fungsi agregasi tanpa menggunakan group by,” pinta Senja.
+
+Contoh aggregate dengan grouping: 
+`SELECT province, COUNT(DISTINCT order_id) AS total_unique_order, SUM(item_price) AS revenue FROM sales_retail_2019 GROUP BY province`
+
 ## Penggunaan CASE ... WHEN ..
+ “Wah, terima kasih Senja, aku sudah mulai paham menggunakan fungsi aggregate di SQL. Tapi aku mau tanya deh, kalau aku diminta untuk menambahkan kolom rekomendasi atau remark dari hasil agregasi data, misalnya nilai penjualan bulan Maret 2019 lebih dari 30M, maka diberikan rekomendasi/remark “Target Achieved”, kalau kurang diberi remark “Follow Up”. Bagaimana melakukannya di SQL ya? 
+
+“Itu mudah saja, Aksara. Itu bisa kamu lakukan dengan CASE - statement di SQL. CASE - statement ini sama dengan IF - THEN - ELSE di pemrograman pada umumnya. Syntax dari CASE – statement seperti ini. Coba lihat.”
+
+CASE
+    WHEN condition1 THEN result1
+
 ## Tugas Praktek
 
 # Mini Project
