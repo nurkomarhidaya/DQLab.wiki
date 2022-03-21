@@ -245,6 +245,9 @@ Sejauh ini aku belum memiliki pertanyaan berarti dan semoga saja tidak ada. Dala
 
 Silakan ketikkan query berikut pada code editor
 
+`SELECT * FROM ms_item_warna INNER JOIN ms_item_kategori ON ms_item_warna.nama_barang = ms_item_kategori.nama_item`
+
+Hasil yang diperoleh dengan penggunaan **SELECT … FROM … INNER JOIN … ON …**; adalah sama dengan penerapan **SELECT … FROM … WHERE …;**.
 
 ## tabel tr_penjualan dan tabel ms_produk
 ## QUIZ: Mengidentifikasi Key Column tebel tr_penjualan dan ms_produk
