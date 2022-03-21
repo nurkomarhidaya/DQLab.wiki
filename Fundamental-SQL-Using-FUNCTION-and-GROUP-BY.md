@@ -186,8 +186,6 @@ Contoh:
 `Select StudentID,CONCAT(FirstName, LastName) as Name, Semester1, Semester2, MarkGrowth from students`
 
 ## Fungsi Text - SUBSTRING_INDEX()
-Fungsi Text SUBSTRING_INDEX()
-
 Syntax: 
 
 `SELECT SUBSTRING_INDEX(column, delimiter, index to return)  `
@@ -195,8 +193,8 @@ Syntax:
 
 Keterangan:
 *  column --> merupakan nama kolom yang akan dipecah text-nya,
-*      delimiter --> karakter atau gabungan beberapa karakter untuk pemecah text pada kolom bersangkutan,
-*      index_to_return --> indeks dari pecahan text yang akan diambil.
+*  delimiter --> karakter atau gabungan beberapa karakter untuk pemecah text pada kolom bersangkutan,
+*  index_to_return --> indeks dari pecahan text yang akan diambil.
 
 Contoh : 
 `select StudentID, SUBSTRING_INDEX(email,'@',1) as Name from students`
@@ -218,8 +216,6 @@ Contoh :
 `Select StudentID, SUBSTR(FirstName,2,3) as Initial from students`
 
 ## Fungsi Text - LENGTH()
-Fungsi Text LENGTH()
-
 Syntax: 
 
 `SELECT LENGTH(ColumnName)`
@@ -230,8 +226,6 @@ Contoh :
 
 
 ## Fungsi Text - REPLACE()
-Fungsi Text REPLACE()
-
 Syntax: 
 
 SELECT REPLACE(ColumnName, Character/String to be change, New String/Character)
@@ -246,6 +240,12 @@ Contoh :
 `select StudentID, Email, REPLACE(Email, 'yahoo', 'gmail')as New_Email from students`
 
 ## Tugas Praktek
+Gunakan fungsi UPPER() untuk mengubah kolom FirstName menjadi seluruhnya kapital dan gunakan LOWER() untuk mengubah kolom LastName menjadi seluruhnya non-kapital. Gunakan kedua fungsi tersebut dalam satu SELECT-Statement.
+
+Jika berhasil, berikut output tabel yang diperoleh:
+
+Code Editor : 
+`SELECT StudentID, UPPER(FirstName) as FirstName, LOWER(LastName)as LastName From students`
 
 # Fungsi Aggregate dan Group By
 ## Fungsi Aggregate
