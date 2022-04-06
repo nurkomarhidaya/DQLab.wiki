@@ -30,6 +30,15 @@
 ## Groupby dengan Custom Aggregations by dict
 ## Quiz
 
-
 # 4. Time Series in Pandas
+## Pendahuluan
+## Load Dataset as Time Series
+## Convert to Datetime
+## Resampling untuk Time Series Data
+## Downsampling Data
+## Resampling by Frequency
+## Visualisasi
+## Quiz
+## Penutup
+
 # 5. Mini Project
