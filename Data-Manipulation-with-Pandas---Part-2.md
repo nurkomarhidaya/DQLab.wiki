@@ -1,4 +1,12 @@
 # 1. Penggabungan Series/Dataframe
+## Penahuluan
+## Bagaimana Cara Menggabungkan Pandas Series/Dataframe?
+## Append
+## Concat
+## Merge - Part 1
+## Merge - Part 2
+## Join
+## Quiz
 
 # 2. Pivot, Melt, Stack & Unstack
 # 3. Aggregation & GroupBy
