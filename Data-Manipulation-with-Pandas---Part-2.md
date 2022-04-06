@@ -42,3 +42,12 @@
 ## Penutup
 
 # 5. Mini Project
+## Pendahuluan
+## Performa Penjualan di Setiap Cabang - Part 1
+## Performa Penjualan di Setiap Cabang - Part 2
+## Performa Penjualan di Setiap Cabang - Part 3
+## Performa Penjualan di Setiap Cabang - Part 4
+## Performa Penjualan di Setiap Cabang - Part 5
+## Performa Penjualan di Setiap Cabang - Part 6
+## Evaluasi Andra untuk Project yang Telah Disubmit
+## Hasil Blajarku
