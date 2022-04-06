@@ -20,5 +20,16 @@
 ## Quiz
 
 # 3. Aggregation & GroupBy
+## Pendahluan
+## Review inspesksi Data
+## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 1
+## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 2
+## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 3
+## Groupby dengan Multiple Aggregations
+## Groupby dengan Custom Aggregations
+## Groupby dengan Custom Aggregations by dict
+## Quiz
+
+
 # 4. Time Series in Pandas
 # 5. Mini Project
