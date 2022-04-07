@@ -50,4 +50,4 @@
 ## Performa Penjualan di Setiap Cabang - Part 5
 ## Performa Penjualan di Setiap Cabang - Part 6
 ## Evaluasi Andra untuk Project yang Telah Disubmit
-## Hasil Blajarku
+## Hasil Belajarku
