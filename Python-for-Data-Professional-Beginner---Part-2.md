@@ -277,6 +277,13 @@ Untuk menjalankan fungsi yang telah aku deklarasikan, aku dapat menuliskan poton
 > ![image](https://user-images.githubusercontent.com/36031213/162915542-e6f9ca07-919e-40dd-b56e-245330fb85d8.png)
 
 ## Fungsi Pertama
+_contoh_fungsi_ merupakan nama dari fungsi yang aku deklarasikan dan statemen-statemen di dalamnya disebut sebagai isi (body) dari fungsi.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162916254-bbee4aa2-a005-4430-a00a-8b1eeee9d808.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162916315-faf90ca1-4b30-4bee-bfc4-e7197eb29115.png)
+
+## Fungsi Kedua
 Sebuah fungsi dapat menerima serangkaian argumen pada bagian dalam kurung setelah nama fungsi telah aku definisikan.
 
 _fungsi_dengan_argumen_ membutuhkan dua argumen _(nama_depan, nama_belakang)_.
@@ -286,7 +293,7 @@ Python akan menjalankan sebuah fungsi hanya ketika aku telah mensuplai jumlah ar
 
 > ![image](https://user-images.githubusercontent.com/36031213/162915828-0af4f81a-0f04-4e04-a5e4-a8e7958234fe.png)
 
-## Fungsi Kedua
+
 ## Fungsi Ketiga
 ## Tugas Praktek
 ## Tugas Praktek
