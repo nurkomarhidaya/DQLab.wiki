@@ -472,6 +472,7 @@ Aku pun segera menempatkan data tersebut ke dalam file **harga_rumah.txt** seper
 
 > ![image](https://user-images.githubusercontent.com/36031213/162923579-e34a84d9-af6a-46cd-a8d2-8e06cbfc44e6.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162923826-febac70a-546c-4615-971a-e34b79fea783.png)
 
 
 ## Hasil Belajarku
