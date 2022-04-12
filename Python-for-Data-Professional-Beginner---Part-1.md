@@ -36,6 +36,14 @@ Selain alasan di atas terdapat beberapa alasan lain untuk menggunakan bahasa pem
 1. Python terintegrasi dengan baik dengan berbagai macam bahasa pemrograman dan layanan enterprise. Untuk bagian-bagian yang melibatkan sumber daya komputasi yang besar, pengembang dapat menggunakan fungsionalitas dalam bahasa pemrograman lainnya yang bersifat low-level yang telah dikemas ke dalam fungsionalitas Python.
 
 ## Quiz
+Bahasa pemrograman Python, termasuk salah satu bahasa pemrograman yang mudah dimengerti dan dibaca oleh manusia, hal ini membuat Python dapat disebut sebagai: JAWABAN
+
+* User-centric programming language
+* **High-level programming language**
+* Medium-level programming language
+* Advance programming language
+* Functional programming language
+
 ## Quiz
 ## Program Pertama "Hello Word"
 ## Program Pertamaku
