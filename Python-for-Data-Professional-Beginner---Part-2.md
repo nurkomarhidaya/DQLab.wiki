@@ -45,6 +45,14 @@ Selain dapat melakukan pemotongan terhadap tipe data _list/tuple_, aku juga dapa
 > ![image](https://user-images.githubusercontent.com/36031213/162902902-135e7076-b2a2-4844-afe4-01b72a8e255c.png)
 
 ## List Manipulation - Part 1
+Untuk memanipulasi tipe data list, aku dapat menggunakan sekumpulan fitur yang telah tersedia dalam bahasa pemrograman Python. Merujuk pada tabel di bawah, aku dapat memahami fitur-fitur untuk melakukan manipulasi data yang terdiri atas _append(), clear(), copy(), count() dan extend()_
+
+> ![image](https://user-images.githubusercontent.com/36031213/162903109-4b11c585-dd43-4a22-bce2-5ae44f19289c.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162903169-368ac55b-f511-4849-b784-f71d1160c02a.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162903208-32978e61-9613-4a2a-9f60-434886133076.png)
+
+
+
 ## List Manipulation - Part 2
 ## Tuple Manipulation
 ## Quiz
