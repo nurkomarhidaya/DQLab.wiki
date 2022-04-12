@@ -124,6 +124,20 @@ Untuk menentukan berapa jumlah data yang tersimpan di setiap elemen pada tuple/l
 > ![image](https://user-images.githubusercontent.com/36031213/162906730-1215a6fe-8b26-4b8b-a396-4334f974f578.png)
 
 ## Tugas Praktek
+“Aksara, untuk praktik kali ini, saya membebaskan kamu memilih case yang akan digunakan,” ujar Senja padaku.
+
+Aku pun mulai berpikir. Selama ini aku bikin program hitung-menghitung untuk kantor dan keluarga, kok enggak bikin buat diri sendiri juga yah? Apalagi belakangan aku suka nge-boba, kayaknya memang harus dilacak deh pengeluaran dan pemasukanku minimal 9 bulan terakhir. Kalau begitu, aku pakai case pengalamanku sendiri ini saja untuk dianalisis!
+
+Buat menganalisisnya, berarti aku harus merapikan struktur data yang kumiliki terlebih dulu dengan dictionary dan kuberi nama keuangan untuk merepresentasikan pengeluaran dan pemasukan. “Pakai format juta, lalu masukkan variabel keuangan,” ujarku sembari mengetik
+
+> ![image](https://user-images.githubusercontent.com/36031213/162907174-73bf8f57-cd22-4570-9cff-917a5a986897.png)
+
+Tugas:
+Dari variabel keuangan, aku akan menghitung rata-rata pengeluaran dan pemasukanku selama 9 bulan terakhir. Semoga keuanganku sehat-sehat saja. 
+
+> ![image](https://user-images.githubusercontent.com/36031213/162907311-3c59dd64-74f0-43bc-b713-b6265fec04f7.png)
+
+ 
 
 # 2. String Manipulation dengan Python
 ## Tinjauan Ulang String pada Python
