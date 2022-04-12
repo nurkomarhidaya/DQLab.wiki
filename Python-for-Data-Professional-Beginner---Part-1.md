@@ -380,6 +380,14 @@ Untungnya Senja memberikan beberapa tips untuk menyelesaikan tugas ini:
 
 # 3. Python Operators
 ## Pendahuluan
+Setelah aku berhasil mempelajari detail terkait dengan variables dan data type, sekarang aku akan mempelajari operator-operator yang tersedia di dalam Python. Di dalam Python, operator terbagi ke dalam 6 kelompok:
+1. Arithmetic operators
+1. Assignment operators
+1. Comparison operators
+1. Logical operators
+1. Identity operators
+1. Membership operators
+
 ## Aritmatic Operator
 ## Assignment Operator
 ## Quiz
