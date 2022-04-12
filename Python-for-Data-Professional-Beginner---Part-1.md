@@ -424,6 +424,12 @@ Pada umumnya, operator identitas sering digunakan bersamaan dengan fungsi type()
 
 Nah, aku coba mempraktekkan contoh tutorial yang diberikan Senja pada _live code editor_.
 > ![image](https://user-images.githubusercontent.com/36031213/162889124-a59da17e-8252-4378-bf87-cca5dc70d3e0.png)
+akan menampilkan pesan True.
+
+Setelah line di bawah ini selesai dieksekusi, Python akan secara otomatis mengubah tipe data dari x menjadi _float_
+> ![image](https://user-images.githubusercontent.com/36031213/162889255-231a39cc-d5be-4690-891e-86b0e9c8476b.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162889309-cb6874b4-0ed4-4217-940b-d390de3a13a9.png)
+
 
 
 ## Membership Operator
