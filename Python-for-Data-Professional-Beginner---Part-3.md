@@ -28,4 +28,15 @@
 ## Quiz
 
 # 4. Polymorphism & Overloading
+## Polymorphism pada Python - Part 1
+## Polymorphism pada Python - Part 2
+## Tugas Praktek
+## Tugas Praktek
+## Overloading
+## Tugas Praktek
+
 # 5. Mini Quiz
+## Pendahuluan
+## Studi Kasus dari Senja
+## Hasil Belajarku
+## Journey Belajar
