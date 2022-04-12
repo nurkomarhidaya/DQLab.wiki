@@ -195,8 +195,12 @@ Aku mengikuti contoh yang diberikan dengan mengetik syntax pada live code editor
 > ![image](https://user-images.githubusercontent.com/36031213/162912062-3e38c3a5-59da-4bf6-8848-49c243a56472.png)
 > ![image](https://user-images.githubusercontent.com/36031213/162912210-650a9abc-98bf-40bb-abd2-9ad1461b82a4.png)
 
-
 ## Pemecahan, Penggabungan, dan Penggantian String
+Pada bagian ini, aku akan mempelajari bagaimana cara memecah suatu string dengan kondisi tertentu sehingga menghasilkan list of string. Kemudian, akan dipelajari bagaimana cara menggabungkan beberapa list of string menjadi string saja. Akhirnya, aku akan mengganti sub-string tertentu dengan sub-string lainnya sehingga mengubah string awalnya.
+
+Tugas:
+Agar lebih memahami bagaimana penerapannya pada Python, aku akan mengikuti contoh penggunaan yang diberikan dari tabel berikut dengan mengetik syntax pada live code editor.
+
 ## Menentukan Posisi dan Jumlah Sub-string pada String
 ## Menentukan String Apakah Diawali/Diakhiri oleh Sub-string
 ## Tugas Praktek
