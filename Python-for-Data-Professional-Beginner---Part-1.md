@@ -257,12 +257,12 @@ Tipe data list bersifat **mutable** yang berarti setiap elemen di dalam list dap
 ### Tugas:
 Aku diberikan tugas untuk menerapkan variasi tipe data list dengan mengikuti petunjuk yang diberikan Senja. Berikut petunjuknya:
 
-Petunjuk 1: Input data _1, 'dua', 3, 4.0, 5_ ke dalam _contoh_list_
-Petunjuk 2: Ambil Elemen pertama dari _contoh_list_ untuk menampilkan output 1 menggunakan print statement
-Petunjuk 3: Ambil Elemen ke empat dari _contoh_list_ untuk menampilkan output 4.0 menggunakan print statement
-Petunjuk 4: Input data _1, 'dua', 3, 4.0, 5_ ke dalam _contoh_list_
-Petunjuk 5: Rubah Elemen keempat dalam _contoh_list_ menjadi _'empat'_
-Petunjuk 6: Tampilkan output elemen keempat yang telah dirubah tersebut menggunakan print statement
+* Petunjuk 1: Input data _1, 'dua', 3, 4.0, 5_ ke dalam _contoh_list_
+* Petunjuk 2: Ambil Elemen pertama dari _contoh_list_ untuk menampilkan output 1 menggunakan print statement
+* Petunjuk 3: Ambil Elemen ke empat dari _contoh_list_ untuk menampilkan output 4.0 menggunakan print statement
+* Petunjuk 4: Input data _1, 'dua', 3, 4.0, 5_ ke dalam _contoh_list_
+* Petunjuk 5: Rubah Elemen keempat dalam _contoh_list_ menjadi _'empat'_
+* Petunjuk 6: Tampilkan output elemen keempat yang telah dirubah tersebut menggunakan print statement
 
 > `contoh_list = [1, 'dua', 3, 4.0, 5]`
 
@@ -294,10 +294,10 @@ akan menghasilkan error di console, yaitu _TypeError_
 ### Tugas:
 Sekarang aku diberikan tugas untuk menerapkan variasi tipe data tuple dengan mengikuti petunjuk yang diberikan Senja:
 
-Petunjuk 1: Input data **Januari sampai dengan April** ke dalam contoh_tuple
-Petunjuk 2: Ambil Elemen pertama dari _contoh_tuple_ untuk menampilkan output 1 menggunakan print statement
-Petunjuk 3: **Input kembali** data **Januari sampai dengan April** ke dalam _contoh_tuple_
-Petunjuk 4: Rubah Elemen pertama dalam _contoh_tuple_ menjadi _'Desember'_
+* Petunjuk 1: Input data **Januari sampai dengan April** ke dalam contoh_tuple
+* Petunjuk 2: Ambil Elemen pertama dari _contoh_tuple_ untuk menampilkan output 1 menggunakan print statement
+* Petunjuk 3: **Input kembali** data **Januari sampai dengan April** ke dalam _contoh_tuple_
+* Petunjuk 4: Rubah Elemen pertama dalam _contoh_tuple_ menjadi _'Desember'_
 
 ## Set Type
 ## Mapping Type
