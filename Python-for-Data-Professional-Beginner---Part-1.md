@@ -548,6 +548,8 @@ Pertama-tama aku mempelajari struktur kontrol **while loops** menggunakan contoh
 
 Dari tugas di atas, aku belajar bahwa statemen **while** akan terus menjalankan aksi di dalamnya, selama kondisi yang dituliskan di samping kanan statemen **while** terus terpenuhi. Melalui penambahan nilai i sebagai salah satu aksi dalam statemen **while**, saat nilai i = 4, kondisi dari statemen **while** tidak akan terpenuhi dan eksekusi program akan dilanjutkan ke perintah print(total_tagihan).
 
+> ![image](https://user-images.githubusercontent.com/36031213/162893090-62af4a07-25d8-4c21-bcaf-90ddfdbc3e18.png)
+
 ## Python while loops - part2
 ## Python while loops - part3
 ## Python for loops - Part1
