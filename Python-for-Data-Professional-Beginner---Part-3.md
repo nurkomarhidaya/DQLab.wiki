@@ -247,6 +247,7 @@ Suatu child class dapat mengakses atribut ataupun fungsi yang dimiliki oleh pare
 
 > ![image](https://user-images.githubusercontent.com/36031213/162937853-1a3ffeef-ff8b-4918-b3a2-523ddba61da6.png)
 
+https://codeshare.io/JbvV6d
 
 
 ## Inheritance pada Python - Part 2
