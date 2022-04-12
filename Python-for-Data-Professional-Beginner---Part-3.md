@@ -7,6 +7,16 @@
 ## Quiz
 
 # 2. Classes & Objects
+## Class dan Objek dalam Python - Part 1
+## Class dan Objek dalam Python - Part 2
+## Class dan Objek dalam Python - Part 3
+## Class dan Objek dalam Python - Part 4
+## Quiz
+## Quiz
+## Behavior pada Class
+## Tugas Praktek
+## Tugas Praktek
+
 # 3. Encapsulation & Inheritance
 # 4. Polymorphism & Overloading
 # 5. Mini Quiz
