@@ -304,6 +304,8 @@ Bahasa Python mengizinkan aku untuk memberikan suatu nilai default terkait denga
 
 > ![image](https://user-images.githubusercontent.com/36031213/162916814-2c875dfa-5a8f-4128-a56e-a97f0c3a97bd.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162916934-dbda1960-6882-4656-9afb-9998ba131927.png)
+
 
 ## Tugas Praktek
 ## Tugas Praktek
