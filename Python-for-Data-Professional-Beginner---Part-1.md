@@ -223,7 +223,23 @@ Temukan salah satu nama variabel yang tidak valid dari lima pilihan berikut : JA
 4. **Text Type**: Pada Python, tipe data string (str) digunakan untuk menyimpan data teks. Tipe data string dimulai dengan tanda kutip (baik kutip satu/ dua) dan diakhir dengan tanda kutip. Contoh: "Teks", "Contoh teks menggunakan Python", dan 'Teks pada Python'
 
 ## Quiz
+… merupakan sebuah tipe data yang hanya berisikan dua nilai kebenaran. JAWABAN
+
+* Numeric
+* Float
+* Integer
+* **Boolean**
+* Text
+
 ## Quiz
+Tipe data … merupakan tipe data yang dapat digunakan untuk menampung bilangan berkoma atau bilangan riil. JAWABAN
+
+* **Float**
+* Integer
+* Boolean
+* Text
+* String
+
 ## Sequence Type - Part 1
 ## Sequence Type - Part 2
 ## Set Type
