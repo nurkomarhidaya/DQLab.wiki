@@ -75,6 +75,16 @@ Aku juga mempelajari fitur yang dapat digunakan untuk melakukan manipulasi data 
 > ![image](https://user-images.githubusercontent.com/36031213/162904372-49273084-799d-4a72-95c1-a5d92adfaf86.png)
 
 ## Set Manipulation - Part 1
+Sedikit berbeda dengan tipe data list dan tuple, pada tipe data set terdapat cukup banyak fitur yang disediakan oleh bahasa Python.
+
+Tugas:
+Ketikkan potongan kode pada kolom Contoh Penggunaan di live code editor.
+> ![image](https://user-images.githubusercontent.com/36031213/162904541-fd82db1e-9770-4ddd-9beb-c6cb38c8c6b0.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162904602-be3b207b-422c-43e3-93fa-f8e33df641fe.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162904674-aa354966-7d73-43be-b992-4f2628b5d658.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162904718-01780d47-f684-4c19-b3cd-3313b39bbb87.png)
+
+
 ## Set Manipulation - Part 2
 ## Quiz
 ## Dictionary Manipulation
