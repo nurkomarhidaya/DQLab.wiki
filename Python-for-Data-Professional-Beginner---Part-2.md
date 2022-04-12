@@ -1,7 +1,16 @@
 # 1. Collection Manipulation dengan Python
 ## Memulai dengan Collection Manipulation
 ## Apa itu Collection Manipulation?
+**Collections manipulation** adalah salah satu teknik yang penting untuk dikuasai setiap programmer. Melalui penguasaan materi _collections  manipulation_, aku dapat mengolah berbagai tipe data _collections_dalam Python yang meliputi:
+
+* list,
+* tuple,
+* set, dan
+* Dictionary.
+
 ## Mengakses List dan Tuple - Part 1
+Seperti yang telah aku pelajari pada modul Python for Data Professional Beginner - Part 1: Bab “Sequence Type”, aku dapat mengakses elemen pada suatu _list_ ataupun _tuple_ dengan menggunakan indeks atau semacam nomor urut dari _list_ atau _tuple_ tersebut. Indeks pada suatu tipe data _list_ atau _tuple_ dimulai dari angka 0.
+
 ## Mengakses List dan Tuple - Part 2
 ## Menggabungan Dua atau lebig List atau Tuple
 ## Quiz
