@@ -396,7 +396,13 @@ Untuk menuliskan isi dari suatu berkas, aku dapat menggunakan fungsi _write()_ a
 
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162921123-0267cc1e-d084-46b9-b15b-490247543a35.png)
+
 ## Quiz
+![image](https://user-images.githubusercontent.com/36031213/162921182-2d1841b7-0e64-4b97-b30f-09a30dbaac0e.png)
+
+
+
 ## Library Matematika pada Python
 ## Fungsi dalam Library Matematika Part 1
 ## Fungsi dalam Library Matematika Part 2
