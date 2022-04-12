@@ -369,6 +369,16 @@ Selain dapat membaca dan menampung isi dari sebuah berkas secara sekaligus mengg
 
 
 ## Membaca Berkas Teks - Part 2
+Fungsi _readlines()_ akan mengembalikan sebuah list yang setiap elemennya merupakan setiap baris dalam sebuah berkas teks.
+
+**Note**: Karena ada perubahan hosting file hello.txt yang tidak ditempatkan di direktori lokal sistem DQLab kamu dapat mempraktikkan bagian A1 dan A2 pada komputer kamu. Untuk itu file hello.txt dapat kamu unduh melalui https://storage.googleapis.com/dqlab-dataset/hello.txt. 
+
+> ![image](https://user-images.githubusercontent.com/36031213/162919857-7022736d-67e1-4a7b-8ede-0390adda588c.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162919907-bbef0d4d-a90e-44e6-bd66-6591ce8428e0.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162919980-6508df88-deb7-4cf9-afd1-fd5810c6ecc0.png)
+
 ## Menulis Berkas Teks - Part 1
 ## Menulis Berkas Teks - Part 2
 ## Quiz
