@@ -270,6 +270,9 @@ fungsi lembur pada objek senja sebagai bagian dari class IlmuwanData akan menamb
 
 > ![image](https://user-images.githubusercontent.com/36031213/162938677-72956c1e-7c80-4bd1-a6e2-8b318cdc2bc9.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162938879-ce0155a0-440a-4706-92d9-1af9c829ed6d.png)
+
+https://codeshare.io/JbyeJd
 
 ## Quiz
 ## Quiz
