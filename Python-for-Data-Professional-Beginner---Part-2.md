@@ -137,10 +137,22 @@ Dari variabel keuangan, aku akan menghitung rata-rata pengeluaran dan pemasukank
 
 > ![image](https://user-images.githubusercontent.com/36031213/162907311-3c59dd64-74f0-43bc-b713-b6265fec04f7.png)
 
- 
+Cara di atas adalah dua cara yang valid untuk mendeklarasikan variabel dengan bertipe string. Kemudian, untuk mendeklarasikan tipe data string ke dalam beberapa baris, aku dapat melakukannya dengan mengapitnya dengan tanda kutip satu ataupun tanda kutip dua sebanyak 6 kali (3 di bagian awal dan 3 di bagian akhir dari string). Sebagai contoh:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162909683-c74a508f-7fb6-42a1-b7f3-f47b59ab56e2.png)
+
+akan menghasilkan:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162909733-6f5f8814-a3b1-41bd-9485-70ecf50c8155.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162909789-336620e4-8628-406c-b6da-e21a2d98ef1a.png)
 
 # 2. String Manipulation dengan Python
 ## Tinjauan Ulang String pada Python
+Seperti yang telah aku pelajari pada bab sebelumnya, layaknya general-purpose programming language lainnya, Python mengizinkan aku untuk mengolah berbagai berbagai tipe data, tak terkecuali tipe data text. Dalam Python, tipe data text dapat aku deklarasikan sebagai sebuah string dengan mengapitnya menggunakan tanda kutip satu ataupun tanda kutip dua. Sebagai contoh:
+![image](https://user-images.githubusercontent.com/36031213/162909530-75219a87-8ad4-4828-81fa-f5689bb21971.png)
+
+
 ## Apa itu String Manipulation?
 ## Operator "+" untuk Tipe Data String
 ## Menghilangkan Spasi di Awal dan/atau di Akhir
