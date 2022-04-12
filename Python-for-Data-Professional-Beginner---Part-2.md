@@ -274,6 +274,8 @@ Untuk menjalankan fungsi yang telah aku deklarasikan, aku dapat menuliskan poton
 
 > ![image](https://user-images.githubusercontent.com/36031213/162915434-2dc1d0ff-39e5-4420-b459-9bae24d49b90.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162915542-e6f9ca07-919e-40dd-b56e-245330fb85d8.png)
+
 
 ## Fungsi Pertama
 ## Fungsi Kedua
