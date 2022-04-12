@@ -53,6 +53,14 @@ Kemudian, dari class yang telah aku definisikan, aku dapat menciptakan objek (Di
 Pada contoh di atas, Aku dan senja merupakan realisasi (objek) dari class Karyawan yang sebelumnya telah aku buat. Dari potongan kode ini, aksara dan senja adalah dua objek yang berbeda.
 
 ## Class dan Objek dalam Python - Part 2
+Pada bagian pertama, aku telah berhasil membuat sebuah class dan objek-objek sebagai bentuk realisasi dari sebuah class. Akan tetapi, class yang telah aku definisikan belum memiliki atribut ataupun fungsi-fungsi yang dapat merepresentasikan objek Karyawan dengan baik.
+
+Agar dapat membuat class Karyawan dengan baik, pertama, aku akan mempelajari cara merepresentasikan atribut/properti dalam sebuah class.  Dalam sebuah class, aku dapat mendefinisikan dua jenis atribut yaitu.
+
+1. **Class Attribute** adalah properti/atribut yang bernilai sama untuk oleh seluruh objek 
+1. **Instance Attribute** adalah properti/atribut yang nilainya berbeda-beda untuk setiap objek dari sebuah class.
+
+
 ## Class dan Objek dalam Python - Part 3
 ## Class dan Objek dalam Python - Part 4
 ## Quiz
