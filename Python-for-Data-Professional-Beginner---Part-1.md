@@ -337,6 +337,14 @@ Sekarang aku diberikan tugas untuk menerapkan variasi set dan frozenset oleh Sen
 > ![image](https://user-images.githubusercontent.com/36031213/162886548-92e6fa64-3e95-4203-ba58-5dbe1d807add.png)
 
 ## Mapping Type
+Tipe data **mapping** dapat digunakan untuk memetakan sebuah nilai ke nilai lainnya. Dalam Python, tipe data mapping disebut dengan istilah **dictionary**. Tipe data _dictionary_ dapat dideklarasikan dengan diawali oleh tanda kurung buka kurawal ( { ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan tanda kurung tutup ( } ). Setiap elemen pada tipe data _dictionary_dideklarasikan dengan format:
+> `"kunci" : "nilai"`
+
+Hal inilah yang membedakan tipe data _mapping_ dengan tipe data _set_. Untuk lebih memperjelas tipe data _mapping_, aku mempelajari potongan kode berikut:
+> ![image](https://user-images.githubusercontent.com/36031213/162886820-e2b2ad6b-e9bb-46f8-befb-63330c47ef4e.png)
+
+
+
 ## Tugas Praktek
 ## Tugas Praktek
 ## Tugas Praktek
