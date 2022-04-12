@@ -444,6 +444,9 @@ cara lebih mudah dengan menjelaskan presedensi (urutan eksekusi) dari operator.
 atau dapat menuliskannya ke dalam jumlah baris yang lebih sedikit seperti pada potongan kode berikut
 > ![image](https://user-images.githubusercontent.com/36031213/162889652-86923a8f-6726-490e-9681-c077a121290e.png)
 
+### Tugas:
+Hitung lah harga yang harus dibayarkan menggunakan barang senilai 150,000, dengan diskon 30% dan pajak 10%, menggunakan cara yang aku gunakan awal dan cara lebih singkat. 
+> ![image](https://user-images.githubusercontent.com/36031213/162889927-2f5a7033-523c-4fe3-8f09-40e10aade8e4.png)
 
 ## Nilai Prioritas Operator dalam Python - Part 2
 ## Quiz
