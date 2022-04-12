@@ -449,6 +449,13 @@ Hitung lah harga yang harus dibayarkan menggunakan barang senilai 150,000, denga
 > ![image](https://user-images.githubusercontent.com/36031213/162889927-2f5a7033-523c-4fe3-8f09-40e10aade8e4.png)
 
 ## Nilai Prioritas Operator dalam Python - Part 2
+Dalam bahasa pemrograman Python, tabel berikut mencakup nilai prioritas dan arah pengerjaan dari setiap operator.
+> ![image](https://user-images.githubusercontent.com/36031213/162890187-1dc464a2-1a4b-49c6-ad0d-e56ef2c3c384.png)
+
+Dari tabel di atas, dapat terlihat bahwa tanda () memiliki nilai prioritas yang paling tinggi. Hal itu menandakan jika di dalam suatu statemen yang melibatkan beberapa operator secara sekaligus, setiap operasi yang berada di dalam tanda () akan dikerjakan terlebih dahulu.
+Kemudian, jika terdapat beberapa operasi dalam tanda (), tanda kurung yang berada di sebelah paling kiri akan dikerjakan terlebih dahulu dikarenakan arah pengerjaan dari tanda () adalah dari kiri ke kanan.
+
+
 ## Quiz
 ## Tugas Praktek
 
