@@ -177,9 +177,16 @@ Aku dapat mengakses setiap atribut milik class Karyawan secara langsung di luar 
 
 > ![image](https://user-images.githubusercontent.com/36031213/162933658-1d88cdc2-1eec-428e-8958-ff9c1c23dacb.png)
 
-
-
 ## Encapsulation pada Python - Part 2
+Pada contoh di atas, terlihat bahwa atribut nama pada setiap objek dapat diakses secara bebas di luar scope dari sebuah class. Agar suatu properti ataupun fungsi dari sebuah class tidak dapat diakses secara bebas di luar scope milik suatu class, aku dapat mendefinisikan access modifier (level akses) saat sebuah atribut/fungsi didefinisikan.
+
+Terdapat 2 macam access modifier dalam Python, yakni.
+
+1. **Public access:** dapat aku definisikan dengan secara langsung menuliskan nama dari atribut/ fungsi. Dalam sebuah objek, atribut/fungsi yang bersifat public access dapat diakses di luar scope sebuah class
+1. **Private access:** dapat aku definisikan dengan menambahkan **double underscore (__)** sebelum menuliskan nama dari atribut/fungsi. Dalam sebuah objek, atribut/fungsi yang bersifat private access hanya dapat diakses di dalam scope sebuah class.
+
+Tugas:
+Untuk memperkuat pemahamanku terkait konsep enkapsulasi dalam paradigma OO, aku menggunakan contoh syntax dan mengetiknya pada live code editor:
 ## Quiz
 ## Quiz
 ## Inheritance pada Python - Part 1
