@@ -482,6 +482,15 @@ Dengan <**conditions**> berisikan operator yang mengembalikan nilai kebenaran; a
 Dalam menuliskan serangkaian aksi (<**do_action_1**>, ... , <**do_action_n**>) dalam sebuah statemen **if**, aku harus mengemas setiap aksi dalam sebuah blok dengan menambahkan indentasi (jorokan) dari pada aksi.
 
 ## Python Conditioning for Decision - Part 2
+Aku mempelajari kode yang diberikan Senja dan coba mempraktekkannya ke dalam live code editor:
+> ![image](https://user-images.githubusercontent.com/36031213/162891193-fb5a3312-0c49-4a6d-9915-d4aeeb3234c3.png)
+Kemudian, untuk melengkapi sebuah statement if, aku bisa menambahkan satu ataupun lebih statemen desisi elif, untuk melakukan pengecekan kondisi lainnya, saat kondisi dalam statement if atau elif di atasnya tidak terpenuhi.
+
+### Tugas:
+Praktekkan kode berikut di live code editor pada baris setelah kode sebelumnya yang telah dibuat.
+> ![image](https://user-images.githubusercontent.com/36031213/162891307-18d59879-f992-44a2-a9aa-853f812ec511.png)
+ps: Aku juga bisa mengubah nilai x sehingga lebih mudah memahami statemen desisi mana yang akan dieksekusi oleh potongan kode yang telah aku jalankan.
+
 ## Python Conditioning for Decision - Part 3
 ## Tugas Praktek
 ## Tugas Praktek
