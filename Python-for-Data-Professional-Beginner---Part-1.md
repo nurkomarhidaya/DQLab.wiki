@@ -517,8 +517,25 @@ Solusi yang terlintas dalam bayanganku: Kalkulator ini harus dapat menghitung su
 
 > ![image](https://user-images.githubusercontent.com/36031213/162892226-97ccdc2c-4d71-40aa-a54b-757d3adfa9a2.png)
 
-
 ## Tugas Praktek
+Aku menunjukkan potongan kode dan hasil dari kalkulator yang telah aku buat ke Senja yang sudah berhasil menampilkan kalimat:
+
+**Selamat pagi, Anda harus membayar tagihan sebesar:**
+
+Kulihat kedua alis Senja bertaut, ini pertanda kodeku pasti ada yang keliru.
+“Kalau kamu hanya memasukkan perintah ‘selamat pagi’ seakan kalau tagihan ini dikirim hanya saat pagi, padahal bisa kapan saja sesuai kebutuhan,” komentar Senja. Begini, jam pengiriman email kantor kita mulai dari 6 pagi sampai 9 malam.
+### Tugas:
+Tolong masukkan variabel keterangan waktu tersebut di kodemu. Lalu, diatur dengan detail berikut:
+
+1. Diatas jam 07 malam adalah salam 'selamat malam'
+1. Diatas jam 05 sore adalah salam 'selamat sore'
+1. Diatas jam 12 siang, adalah 'selamat siang'
+1. dan selain itu 'selamat pagi'
+
+“Oh, oke. Paham,” sahutku sembari merevisi. Saran yang bagus, kedepannya aku harus berpikir kritis.
+> ![image](https://user-images.githubusercontent.com/36031213/162892520-31153318-a51d-4770-aab6-137c188e5033.png)
+
+
 ## Python Primitive Loop Control
 ## Python while loops - part1
 ## Python while loops - part2
