@@ -239,7 +239,8 @@ Tugas:
 “Kalau mengikuti yang sudah kupelajari, langkah pertama adalah menghitung jumlah kemunculan kata jeruk dan salak di tiap judul artikel,” batinku.
 Aku kembali berkutat di depan layar laptop.
 
-> ![image](https://user-images.githubusercontent.com/36031213/162913941-af47f55c-24d7-4023-98c1-d60c183c66fc.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162914573-d48e0bbd-e228-492a-9010-94a69148e75c.png)
+
 
 ## Tugas Praktek
 Setelah selesai menghitung jumlah kemunculan kata, aku mencoba berpikir dari sudut pandang si pemilik majalah. Kalau aku jadi mereka, tentunya aku juga ingin tahu apakah kata yang muncul itu bermuatan positif atau tidak. Nah ini!
