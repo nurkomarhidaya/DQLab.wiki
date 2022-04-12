@@ -213,6 +213,32 @@ akan menyebabkan error yang menyatakan bahwa objek Karyawan tidak memiliki atrib
 > ![image](https://user-images.githubusercontent.com/36031213/162935328-dfd2cf80-7cb6-4e66-8752-e342d638b6ee.png)
 
 ## Inheritance pada Python - Part 1
+**Inheritance** adalah salah satu mekanisme di konsep OO yang mengizinkan aku untuk mendefinisikan sebuah class baru berdasarkan class yang sebelumnya telah dideklarasikan.
+
+Melalui konsep inheritance, sebuah class baru dapat memiliki atribut dan fungsi pada class yang sebelumnya telah didefinisikan. Pada konsep inheritance, atribut/fungsi yang akan diwariskan hanyalah atribut/fungsi dengan access modifier public, atribut/fungsi dengan access modifier private tidak akan diturunkan
+
+Tugas:
+Definisikan class Karyawan pada Live Code Editor:
+
+![image](https://user-images.githubusercontent.com/36031213/162936852-73f6b1fa-416a-4955-bdbb-5491ce606bbe.png)
+
+melakukan inheritance (menurunkan seluruh atribut dan fungsi dari class Karyawan) ke **class AnalisData**
+
+![image](https://user-images.githubusercontent.com/36031213/162937088-4f8bd90f-f8be-46fe-a140-8b2c132acc5d.png)
+
+objek AnalisData dapat mengakses fungsi lembur milik class Karyawan
+
+![image](https://user-images.githubusercontent.com/36031213/162937328-c3b90a36-ac1a-4793-9df0-3a0e3666dfde.png)
+
+Selanjutnya,
+
+objek IlmuwanData dapat mengakses fungsi tambahan_proyek milik class Karyawan
+
+![image](https://user-images.githubusercontent.com/36031213/162937522-2761224f-e7ad-4790-a661-3246fab22bd6.png)
+
+
+
+
 ## Inheritance pada Python - Part 2
 ## Quiz
 ## Quiz
