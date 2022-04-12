@@ -306,8 +306,11 @@ Bahasa Python mengizinkan aku untuk memberikan suatu nilai default terkait denga
 
 > ![image](https://user-images.githubusercontent.com/36031213/162916934-dbda1960-6882-4656-9afb-9998ba131927.png)
 
-
 ## Tugas Praktek
+> ![image](https://user-images.githubusercontent.com/36031213/162917143-8a482e33-502f-4148-963e-53144814d337.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162917232-104fdde3-c771-4e49-8dbc-b9a3cec4120e.png)
+
 ## Tugas Praktek
 ## Tugas Praktek
 
