@@ -432,6 +432,18 @@ Aku mengetikkan potongan kode berikut dalam _live code editor_:
 
 
 ## Fungsi dalam Library Matematika Part 2
+Aku masih melanjutkan bagian terakhir dari (bulit-in) library matematika pada Python yang dapat digunakan untuk perhitungan matematis.
+
+Tugas:
+Aku mempraktekkan potongan kode berikut dalam live code editor:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162922590-8285f6ce-9e64-417d-a0cb-b9dc43b7539f.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162922643-a950c277-bfe7-4cf3-a059-96661fc606c1.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162922746-6902010b-a539-4c03-b2f7-6de0bd67841e.png)
+
+
+
 ## Quiz
 ## Quiz
 
