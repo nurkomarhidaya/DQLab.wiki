@@ -250,8 +250,24 @@ Dengan cepat, aku mendeklarasikan daftar bernama kata_positif yang berisi nuansa
 
 > ![image](https://user-images.githubusercontent.com/36031213/162914207-1a080af1-9db8-4305-ac3f-0ce1ee19f1b2.png)
 
-
 # 3. Functions
+**Function** adalah sebuah blok statemen yang hanya akan dijalankan saat ia dipanggil. Secara tidak sadar, selama proses belajar ini, aku telah mencoba menggunakan fungsi-fungsi dalam bahasa pemrograman Python.
+
+Fungsi _len()_ untuk mengukur jumlah elemen dalam sebuah list dan fungsi _print()_ untuk menampilkan pesan pada layar konsol merupakan contoh dari bentuk fungsi yang telah disediakan oleh bahasa pemrograman Python, atau dengan kata lain _built-in functions_.
+
+Selain fungsi yang telah disediakan oleh Python, Python mengizinkan aku untuk mendeklarasikan fungsi dalam kode yang aku tuliskan yang dikenal dengan user defined function.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162915043-336f4ae3-ec79-4a0a-a6e6-529927da4c65.png)
+
+Aku menuliskan dalam catatanku:
+
+* **nama_fungsi** adalah nama untuk fungsi yang kita definisikan, memiliki aturan seperti penamaan variabel
+* **argument** adalah variabel masukan ke fungsi, bisa tanpa variabel, satu variabel atau lebih
+* **statement_1 … statement_n** adalah algoritma yang telah kita transfer dalam bahasa Python. Ini merupakan inti dari fungsi yang kita definisikan. Seluruh statement adalah menjorok (indent) ke dalam seperti yang pernah dipelajari pada conditioning dan looping
+* **return_value** adalah variabel output dari fungsi kita. Bisa tanpa variabel, satu variabel, atau lebih.
+
+
+
 ## Apa Itu Fungrions?
 ## Fungsi Pertama
 ## Fungsi Kedua
