@@ -430,10 +430,15 @@ Setelah line di bawah ini selesai dieksekusi, Python akan secara otomatis mengub
 > ![image](https://user-images.githubusercontent.com/36031213/162889255-231a39cc-d5be-4690-891e-86b0e9c8476b.png)
 > ![image](https://user-images.githubusercontent.com/36031213/162889309-cb6874b4-0ed4-4217-940b-d390de3a13a9.png)
 
-
-
 ## Membership Operator
+**Operator keanggotaan (membership)** dapat digunakan untuk memeriksa anggota dari sebuah tipe data sequence/set. Operator keanggotaan meliputi:
+> ![image](https://user-images.githubusercontent.com/36031213/162889470-1c48a164-e0f9-41cf-a1dd-2781352e8b47.png)
+
 ## Nilai Prioritas Operator dalam Python - Part 1
+Setelah mempelajari berbagai operator dalam bahasa pemrograman Python, tentunya aku juga ingin bisa menuliskan operasi-operasi variabel yang bersifat ekspresif dan ringkas.
+
+Sebagai contoh, untuk menuliskan sebuah program menghitung diskon dan pajak pembelian berdasarkan ilmu yang telah aku pelajari, aku dapat menuliskannya dengan potongan kode berikut:
+
 ## Nilai Prioritas Operator dalam Python - Part 2
 ## Quiz
 ## Tugas Praktek
