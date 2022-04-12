@@ -343,6 +343,11 @@ Tipe data **mapping** dapat digunakan untuk memetakan sebuah nilai ke nilai lain
 Hal inilah yang membedakan tipe data _mapping_ dengan tipe data _set_. Untuk lebih memperjelas tipe data _mapping_, aku mempelajari potongan kode berikut:
 > ![image](https://user-images.githubusercontent.com/36031213/162886820-e2b2ad6b-e9bb-46f8-befb-63330c47ef4e.png)
 
+Potongan kode di atas adalah contoh pendeklarasian dari tipe data dictionary. Kemudian, bagaimana dengan cara mengakses informasi dari tipe data ini?
+> ![image](https://user-images.githubusercontent.com/36031213/162886889-559f930c-04b0-4936-af85-67bc6942e983.png)
+
+Dengan mencoba potongan code ini pada live code editor, maka aku akan mendapatkan output: 
+> ![image](https://user-images.githubusercontent.com/36031213/162886940-c78aedbf-dd08-43a7-9c09-0ccc96b3890e.png)
 
 
 ## Tugas Praktek
