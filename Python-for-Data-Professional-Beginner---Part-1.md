@@ -461,9 +461,16 @@ Sebagai contoh, pada proses deklarasi variabel nilai di bawah ini.
 Dari contoh di atas, meskipun operator perkalian (*) memiliki nilai prioritas yang lebih tinggi dari operator pengurangan (-), tanda () akan membuat Python mengerjakan bagian pengurangan terlebih dahulu, sebelum akhirnya mengalikan hasil pengurangan dengan bilangan 100.
 > ![image](https://user-images.githubusercontent.com/36031213/162890357-b6c6f26c-8ff8-4a5c-a0cd-1b63a3dae97d.png)
 
-
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162890492-185c770a-eef4-4647-86b3-68c9c106660a.png)
+
 ## Tugas Praktek
+Kenapa tidak terpikirkan olehku, ya? Harusnya aku tidak perlu mendeklarasikan variabel **total_pajak** dan aku bisa langsung menampung hasil perhitungan akhir saat mendeklarasikan variabel total_harga. Jadi, kodeku akan berjalan jika aku menambahkan setiap harga barang yang telah dipotong diskon sebelum menghitung pajak.
+> ![image](https://user-images.githubusercontent.com/36031213/162890660-c2d15331-7d8c-4991-9b49-f1d3741e8bec.png)
+
+### Tugas:
+Dengan cara yang diajarkan Senja, aku akan membuat potongan kode diatas menjadi lebih simpel. Jangan lupa ada pajak 10%.
+> ![image](https://user-images.githubusercontent.com/36031213/162890764-0f9d4b53-438e-4347-ab8f-b4de5921d731.png)
 
 # 4. Pythons Conditioning & Looping
 ## Python Conditioning for Decision - Part 1
