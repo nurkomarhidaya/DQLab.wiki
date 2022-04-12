@@ -450,5 +450,28 @@ Aku mempraktekkan potongan kode berikut dalam live code editor:
 
 # 5. Mini Quiz
 ## Pendahuluan
+Pada _mini_project dalam modul "Basic Python for Data Professional Beginner - Part 2", aku akan diuji oleh Senja cara memprediksi harga rumah di Tangerang berdasarkan luas tanah, luas bangunan, serta kedekatan lokasi dengan pusat kota.
+
+Data yang tersedia dalam format teks harus dibaca terlebih dahulu dan kemudian mengubahnya ke dalam **list of dict**. Data yang berupa **list of dict** ini akan digunakan untuk memprediksi harga rumah di Tangerang
+
 ## Harga Rumah diTangerang
+“Terima kasih, Aksara! Akhirnya kelar juga pekerjaan kemarin. Masih semangat, kan? Belum kapok kalau ada proyek baru datang lagi? Hahaha,” goda Senja.
+
+“Asalkan ada bonus, maju terus,” candaku.
+
+“Oke, kali ini serius. Kita diminta untuk mengembangkan model prediksi harga rumah di di Tangerang berdasarkan luas tanah, luas bangunan serta kedekatan lokasi dengan pusat kota. Untuk mengembangkan model prediksi ini, saya telah mengumpulkan beberapa data yang diperlukan. Coba kamu lihat,” jelas Senja.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162923285-05279426-5da3-48f6-a6bf-c2c4c482d4d1.png)
+
+“Berarti aku akan memprediksi harga rumah ini berdasarkan kemiripan atribut dari data yang telah ada ini?” tanyaku memastikan. Senja mengangguk.
+
+Aku pun segera menempatkan data tersebut ke dalam file **harga_rumah.txt** seperti berikut ini:
+> ![image](https://user-images.githubusercontent.com/36031213/162923399-f112f5e6-348d-43ec-889b-673b9798d326.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162923481-2afacaca-e5ab-48f4-993e-96480f505321.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162923579-e34a84d9-af6a-46cd-a8d2-8e06cbfc44e6.png)
+
+
+
 ## Hasil Belajarku
