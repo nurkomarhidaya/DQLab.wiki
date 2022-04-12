@@ -177,6 +177,16 @@ Aku mengikuti contoh yang diberikan dengan mengetik syntax pada **live code edit
 
 
 ## Menghilangkan Spasi di Awal dan/atau di Akhir
+Sekarang aku akan mempelajari bagaimana menghilangkan kelebihan spasi yang dimiliki di awal dan/atau di akhir variabel string. Pertama, aku melihat fitur yang diberikan pada tabel contoh.
+
+Tugas:
+Agar lebih memahami bagaimana penerapan fitur ini pada Python, aku akan mengikuti contoh yang tercantum pada tabel dengan cara mengetikkannya pada live code editor.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162911513-8a696ec9-34ba-4dc5-9ea4-0bc7b72dc712.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162911591-7ac5f28f-1253-403b-aad9-e3fc7edb291d.png)
+
+
 ## Merubah Caps pada String
 ## Pemecahan, Penggabungan, dan Penggantian String
 ## Menentukan Posisi dan Jumlah Sub-string pada String
