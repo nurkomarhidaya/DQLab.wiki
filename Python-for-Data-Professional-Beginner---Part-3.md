@@ -187,6 +187,27 @@ Terdapat 2 macam access modifier dalam Python, yakni.
 
 Tugas:
 Untuk memperkuat pemahamanku terkait konsep enkapsulasi dalam paradigma OO, aku menggunakan contoh syntax dan mengetiknya pada live code editor:
+
+![image](https://user-images.githubusercontent.com/36031213/162934177-e762f7de-30e2-4daf-a610-6ccf2c6b5748.png)
+
+Pada potongan kode di atas, atribut **nama_perusahaan** bersifat **public**yang mengartikan bahwa aku dapat mengakses atribut ini di luar scope class Karyawan
+
+![image](https://user-images.githubusercontent.com/36031213/162934309-11674cd7-92bf-4e6e-b97f-a11bc0d60435.png)
+
+Kemudian, atribut **__nama, __usia, __pendapatan_tambahan, __insentif_lembur** dan pendapatan bersifat **private** sehingga atribut ini hanya dapat diakses di dalam scope class Karyawan.
+
+Saat aku mencoba mengakses atribut-atribut ini di luar scope class Karyawan, Python akan mengembalikan error yang menyatakan bahwa **class Karyawan** tidak memiliki atribut tersebut. Sebagai contoh,
+
+![image](https://user-images.githubusercontent.com/36031213/162934502-9858140e-a573-4829-812e-eccc18141555.png)
+
+akan menyebabkan error yang menyatakan bahwa objek Karyawan tidak memiliki atribut  **__nama.**
+
+![image](https://user-images.githubusercontent.com/36031213/162934557-7b5f312f-133c-4a29-9d0e-79799fc0d5bf.png)
+
+
+
+
+
 ## Quiz
 ## Quiz
 ## Inheritance pada Python - Part 1
