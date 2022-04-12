@@ -557,8 +557,25 @@ Dalam sebuah struktur kontrol pengulangan, aku dapat menggunakan perintah _break
 > ![image](https://user-images.githubusercontent.com/36031213/162893298-a8cd66c7-6e76-4158-8876-76c7b4f79ce8.png)
 
 ## Python while loops - part3
+> ![image](https://user-images.githubusercontent.com/36031213/162895232-669a05ee-19a2-4d93-864a-bd16b4f46b33.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162895319-d5649f0c-4fb7-451e-9953-9038fc2ffc78.png)
+
 ## Python for loops - Part1
+> ![image](https://user-images.githubusercontent.com/36031213/162895395-14e97ffa-319c-4237-9bd1-f6e33d4ada61.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162895451-a9e007de-26b4-47af-a1a7-aa950f93252d.png)
+
 ## Python for loops - Part2
+Serupa dengan struktur pengulangan while, aku juga dapat memanfaatkan statement break dan continue di dalamnya. Aku mencoba potongan kode di bawah menggunakan live code editor untuk penggunaan statement break.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162895597-21f387ac-a542-4b35-8363-80a0cd672282.png)
+
+Setelah dijalankan akan menghasilkan
+![image](https://user-images.githubusercontent.com/36031213/162895679-2dd73ee4-b25a-423d-bfd1-984b00db19c8.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162895792-5a083dcf-d20d-4061-8a93-fc470241d19b.png)
+
+
 ## Python for loops - Part3
 ## Tugas Praktek
 
