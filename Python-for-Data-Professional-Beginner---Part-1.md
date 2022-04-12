@@ -354,8 +354,16 @@ Tugas:
 Menggunakan tipe data mapping, aku diminta Senja untuk menampilkan nama & pekerjaan John Doe, seorang Programmer.
 > ![image](https://user-images.githubusercontent.com/36031213/162887062-1c4f8314-22ae-4643-aff3-9ba43050094a.png)
 
-
 ## Tugas Praktek
+Ternyata seru juga! Aku jadi berniat mengembangkan program kalkulator potongan harga ini untuk beberapa barang sekaligus agar lebih fungsional. Kalau begitu, aku perlu rapikan dulu informasi setiap barang di tabel ini.
+
+“Lalu, aku tinggal merepresentasikan semuanya ke tipe data dictionary, dengan begitu akan lebih mudah mengolahnya,” gumamku.
+Aku pun mulai mendeklarasikan variabel sepatu, baju, dan celana untuk menampung informasi barang ke dalam live _code_ editor.
+> ![image](https://user-images.githubusercontent.com/36031213/162887205-389df658-cb6e-420d-8401-71f7a6faf318.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162887244-1838c2fb-618d-48a3-ac8e-32c1baee1f1c.png)
+
+
 ## Tugas Praktek
 ## Tugas Praktek
 
