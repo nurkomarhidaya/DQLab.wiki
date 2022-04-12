@@ -496,6 +496,15 @@ ps: Aku juga bisa mengubah nilai x sehingga lebih mudah memahami statemen desisi
 > ![image](https://user-images.githubusercontent.com/36031213/162891439-60c94657-2095-4bee-83ff-68762d44ab31.png)
 
 ## Python Conditioning for Decision - Part 3
+Dari yang aku pelajari pada bagian awal dari statemen desisi, operator desisi juga dapat digunakan dengan operator logika. 
+Sebagai catatan tambahan, aku juga belajar bahwa aksi dalam sebuah desisi statemen dapat dituliskan desisi statemen tambahan (lainnya) yang dikenal dengan istilah **nested if**.
+
+### Tugas:
+Praktekkan potongan kode berikut dalam live code editor.
+> ![image](https://user-images.githubusercontent.com/36031213/162891832-cac131bb-a0ec-4845-a46e-f79859ee7794.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162891893-f6748f38-4064-453e-a6ef-fed655ae0f30.png)
+
 ## Tugas Praktek
 ## Tugas Praktek
 ## Python Primitive Loop Control
