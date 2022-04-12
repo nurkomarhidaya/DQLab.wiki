@@ -39,4 +39,17 @@
 
 
 # 4. Manipulasi Berkas Teks dan Library Matematika pada Python
+## Manipulasi Berkas Teks
+## Membaca Berkas Teks - Part 1
+## Membaca Berkas Teks - Part 2
+## Menulis Berkas Teks - Part 1
+## Menulis Berkas Teks - Part 2
+## Quiz
+## Quiz
+## Library Matematika pada Python
+## Fungsi dalam Library Matematika Part 1
+## Fungsi dalam Library Matematika Part 2
+## Quiz
+## Quiz
+
 # 5. Mini Quiz
