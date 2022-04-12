@@ -164,6 +164,7 @@ Aku mengikuti contoh yang diberikan dengan mengetik syntax pada live code editor
 
 > ![image](https://user-images.githubusercontent.com/36031213/162910974-4780d8f6-5c2a-4ead-9870-98e9b79315d4.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162911042-ba6b2264-8f9e-4586-a4e4-1f7dd54163d5.png)
 
 ## Operator "+" untuk Tipe Data String
 ## Menghilangkan Spasi di Awal dan/atau di Akhir
