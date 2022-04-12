@@ -254,7 +254,22 @@ Setiap elemen dari list memiliki indeks yang dimulai dari angka 0 dan terus bert
 Tipe data list bersifat **mutable** yang berarti setiap elemen di dalam list dapat dirubah nilainya setelah proses pendeklarasian _list_. Sebagai contoh:
 > ![image](https://user-images.githubusercontent.com/36031213/162884314-51470ea7-427e-4b2a-928e-24fccbf77fc6.png)
 
+### Tugas:
+Aku diberikan tugas untuk menerapkan variasi tipe data list dengan mengikuti petunjuk yang diberikan Senja. Berikut petunjuknya:
 
+Petunjuk 1: Input data _1, 'dua', 3, 4.0, 5_ ke dalam _contoh_list_
+Petunjuk 2: Ambil Elemen pertama dari _contoh_list_ untuk menampilkan output 1 menggunakan print statement
+Petunjuk 3: Ambil Elemen ke empat dari _contoh_list_ untuk menampilkan output 4.0 menggunakan print statement
+Petunjuk 4: Input data _1, 'dua', 3, 4.0, 5_ ke dalam _contoh_list_
+Petunjuk 5: Rubah Elemen keempat dalam _contoh_list_ menjadi _'empat'_
+Petunjuk 6: Tampilkan output elemen keempat yang telah dirubah tersebut menggunakan print statement
+
+> `contoh_list = [1, 'dua', 3, 4.0, 5]`
+> `print(contoh_list[0])`
+> `print(contoh_list[3])`
+> `contoh_list = [1, 'dua', 3, 4.0, 5]`
+> `contoh_list[3] = 'empat'`
+> `print(contoh_list[3])`
 
 ## Sequence Type - Part 2
 ## Set Type
