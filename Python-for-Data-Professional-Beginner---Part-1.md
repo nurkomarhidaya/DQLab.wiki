@@ -69,6 +69,7 @@ Keren! Aku baru tahu kalau Python memiliki fungsi print() yang berguna untuk men
 Sekarang aku diberikan tugas dari Senja untuk menampilkan kalimat “Halo Dunia” dan “Riset Bahasa Python” menggunakan fungsi print().
 
 `print("Halo Dunia")`
+
 `print("Riset Bahasa Python")`
 
 ## Struktur Program Python - Part1
