@@ -84,6 +84,8 @@ Ketikkan potongan kode pada kolom Contoh Penggunaan di live code editor.
 > ![image](https://user-images.githubusercontent.com/36031213/162904674-aa354966-7d73-43be-b992-4f2628b5d658.png)
 > ![image](https://user-images.githubusercontent.com/36031213/162904718-01780d47-f684-4c19-b3cd-3313b39bbb87.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162904956-85f2650d-c39f-471f-95ad-c0db6e62fa9a.png)
+
 
 ## Set Manipulation - Part 2
 ## Quiz
