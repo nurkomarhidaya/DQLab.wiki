@@ -323,6 +323,7 @@ Bahasa Python mengizinkan aku untuk memberikan suatu nilai default terkait denga
 
 # 4. Manipulasi Berkas Teks dan Library Matematika pada Python
 ## Manipulasi Berkas Teks
+### 1. Membaca file di local computer
 Pengolahan berkas teks pada Python tidak membutuhkan proses import dependencies lainnya seperti pada bahasa-bahasa pemrograman lainnya. Untuk memanipulasi berkas teks pada bahasa pemrograman Python, mula-mula aku harus membuka/membuat berkas teks yang aku inginkan dengan menggunakan fungsi open(). Fungsi open() menerima 2 parameter, di mana parameter pertama merupakan nama dari file yang ingin dibuka/dibuat dan mode yang berkaitan dengan aksi yang ingin dilakukan terhadap file yang telah terbuka. Sebagai contoh:
 
 `file = open("hello.txt", "r")`
