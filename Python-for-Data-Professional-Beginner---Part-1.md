@@ -389,7 +389,13 @@ Setelah aku berhasil mempelajari detail terkait dengan variables dan data type, 
 1. Membership operators
 
 ## Aritmatic Operator
+**Operator arithmetic** digunakan pada tipe data numerik, untuk melakukan operasi matematika sederhana yang terdiri atas:
+> ![image](https://user-images.githubusercontent.com/36031213/162888226-bdec70e1-4532-4ea2-b657-61f74b565d5b.png)
+
 ## Assignment Operator
+Operator assignment digunakan untuk mendeklarasikan nilai secara langsung ke suatu variabel.
+![image](https://user-images.githubusercontent.com/36031213/162888311-1674ec62-95e6-4745-924b-0df59a6b28a4.png)
+
 ## Quiz
 ## Quiz
 ## Comparison Operator
