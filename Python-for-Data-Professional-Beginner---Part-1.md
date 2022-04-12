@@ -1,7 +1,30 @@
 # 1. Mari Mengenal Python
 ## Pengantar
+
+Sesampai di ruangan, aku sibuk berpikir apakah bos mengetahui jika aku diam-diam membantu tim lain mendata profil pelanggan supermarket?
+“Aksara, saya puas dengan performa kerjamu. Kamu layak dipromosikan jadi data analyst perusahaan dan dipindahkan ke divisi data di bawah kepemimpinan Kroma serta dibimbing langsung Senja dan Andra.”
+Ini begitu mendadak. Aku masih mencerna informasi ini dalam diam.
+Semuanya serba cepat.
+Aku sudah memiliki laptop baru dan dua modul untuk dipelajari pada hari pertama bekerja di divisi baru. Sembari menunggu instruksi, aku membuka isi modul berharap ada bacaan seru.
+Tapi…
+
+Aku mengangguk sopan. “Sebenarnya tadi itu juga clue untuk pelatihanmu hari ini tentang Bahasa Pemrograman Python, hal paling fundamental dalam dunia data,” ujar Senja sambil menarik bangku untuk duduk di sebelahku. Mencoba melupakan kejadian tadi, aku memfokuskan diri pada penjelasan Senja. 
+
 ## Mari Mengenal Python
+Python akan sangat membantuku memahami materi-materi lainnya. Kalau sudah paham mengenai Python aku sudah memiliki pijakan dasar. Oke, baiklah!
+
 ## Apa dan Kenapa Python - Part 1?
+
+Python adalah bahasa pemrograman yang ditujukan untuk **_general-purpose programming_** dan termasuk dalam kategori **_high-level programming language_**.
+
+Sebagai general-purpose programming language, Python digunakan untuk berbagai macam permasalahan seperti: pengembangan aplikasi web ataupun mobile, data science, dll.
+
+Python masuk ke dalam kategori high-level programming language dikarenakan bahasa pemrograman Python yang mudah untuk dibaca dan dituliskan oleh manusia.
+
+Bahasa  pemrograman  Python  diciptakan  oleh Guido van Rossum dan pertama kali diperkenalkan pada tahun 1991 sebagai sebuah proyek open-source.
+
+Sifat **open-source** dari Python mengartikan bahwa setiap orang dapat mengembangkan program komputer dengan menggunakan bahasa pemrograman Python baik untuk **tujuan komersil/non-komersil**.
+
 ## Apa dan Kenapa Python - Part 2?
 ## Quiz
 ## Quiz
