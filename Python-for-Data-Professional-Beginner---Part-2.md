@@ -123,7 +123,6 @@ Untuk menentukan berapa jumlah data yang tersimpan di setiap elemen pada tuple/l
 
 > ![image](https://user-images.githubusercontent.com/36031213/162906730-1215a6fe-8b26-4b8b-a396-4334f974f578.png)
 
-
 ## Tugas Praktek
 
 # 2. String Manipulation dengan Python
