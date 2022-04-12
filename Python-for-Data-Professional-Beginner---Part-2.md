@@ -229,6 +229,19 @@ Agar lebih memahami bagaimana penerapannya pada Python, aku akan mengikuti conto
 
 
 ## Tugas Praktek
+Aku mengecek ponsel. Sejak kukirimkan progress latihanku terakhir pada Senja, belum ada kabar lagi sampai saat ini. Senja memang tiba-tiba pergi dari mejanya tadi. Sedikit bosan, aku coba membuka-buka dokumen di laptop. Aku menemukan folder “LATIHAN” dan teringat kalau ada satu latihan kecil yang belum kukerjakan. “Mumpung lagi lowong, aku coba deh.”
+
+Aku mengeklik dokumen PENGOLAHAN DATA TEKS. Di dalamnya aku diminta untuk meneliti popularitas antara buah salak dan buah jeruk berdasarkan judul artikel yang muncul di majalah Buah Sehat. Aku mulai menyiapkan susunan kodeku: 
+
+> ![image](https://user-images.githubusercontent.com/36031213/162913801-822733cb-468d-426a-9d1a-5acc17193405.png)
+
+Tugas:
+“Kalau mengikuti yang sudah kupelajari, langkah pertama adalah menghitung jumlah kemunculan kata jeruk dan salak di tiap judul artikel,” batinku.
+Aku kembali berkutat di depan layar laptop.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162913941-af47f55c-24d7-4023-98c1-d60c183c66fc.png)
+
+
 ## Tugas Praktek
 
 # 3. Functions
