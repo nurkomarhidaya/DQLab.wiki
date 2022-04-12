@@ -29,5 +29,14 @@
 ## Tugas Praktek
 
 # 3. Functions
+## Apa Itu Fungrions?
+## Fungsi Pertama
+## Fungsi Kedua
+## Fungsi Ketiga
+## Tugas Praktek
+## Tugas Praktek
+## Tugas Praktek
+
+
 # 4. Manipulasi Berkas Teks dan Library Matematika pada Python
 # 5. Mini Quiz
