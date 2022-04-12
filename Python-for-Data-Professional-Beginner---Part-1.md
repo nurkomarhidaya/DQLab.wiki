@@ -265,13 +265,40 @@ Petunjuk 5: Rubah Elemen keempat dalam _contoh_list_ menjadi _'empat'_
 Petunjuk 6: Tampilkan output elemen keempat yang telah dirubah tersebut menggunakan print statement
 
 > `contoh_list = [1, 'dua', 3, 4.0, 5]`
+
 > `print(contoh_list[0])`
+
 > `print(contoh_list[3])`
+
 > `contoh_list = [1, 'dua', 3, 4.0, 5]`
+
 > `contoh_list[3] = 'empat'`
+
 > `print(contoh_list[3])`
 
 ## Sequence Type - Part 2
+Setelah mempelajari tipe data **list**, aku mempelajari tipe data **tuple**. Tipe data _tuple_ juga berfungsi untuk menampung sekumpulan data. Tipe data ini diawali dengan tanda kurung buka ( ( ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan tanda kurung tutup ( ) ). Sebagai contoh:
+> ![image](https://user-images.githubusercontent.com/36031213/162884916-ff10d346-3bda-4456-88ac-56dcef1fec29.png)
+
+Aturan indeks dan cara mengakses elemen pada sebuah tuple serupa dengan list. Sebagai contoh:
+> ![image](https://user-images.githubusercontent.com/36031213/162884954-765baefe-dea1-4190-a1ae-0df426377662.png)
+
+Berbeda dengan tipe data list, tipe data tuple bersifat **immutable** yang berarti elemen pada tipe data tuple tidak dapat diubah setelah proses pendeklarasiannya.
+
+Pada saat aku mengubah elemen pada tuple seperti pada kode berikut, 
+> ![image](https://user-images.githubusercontent.com/36031213/162885051-58d0f8a9-552d-4cd5-9358-79bd3f0b98a8.png)
+
+akan menghasilkan error di console, yaitu _TypeError_
+> ![image](https://user-images.githubusercontent.com/36031213/162885124-9ed708dc-eda6-4ac6-a43b-c9f555d219fe.png)
+
+### Tugas:
+Sekarang aku diberikan tugas untuk menerapkan variasi tipe data tuple dengan mengikuti petunjuk yang diberikan Senja:
+
+Petunjuk 1: Input data **Januari sampai dengan April** ke dalam contoh_tuple
+Petunjuk 2: Ambil Elemen pertama dari _contoh_tuple_ untuk menampilkan output 1 menggunakan print statement
+Petunjuk 3: **Input kembali** data **Januari sampai dengan April** ke dalam _contoh_tuple_
+Petunjuk 4: Rubah Elemen pertama dalam _contoh_tuple_ menjadi _'Desember'_
+
 ## Set Type
 ## Mapping Type
 ## Tugas Praktek
