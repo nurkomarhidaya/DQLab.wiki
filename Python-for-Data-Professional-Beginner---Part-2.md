@@ -321,9 +321,26 @@ Bahasa Python mengizinkan aku untuk memberikan suatu nilai default terkait denga
 
 > ![image](https://user-images.githubusercontent.com/36031213/162917635-a70e5abc-3b8e-4ca5-9d33-78a9290e5b15.png)
 
-
 # 4. Manipulasi Berkas Teks dan Library Matematika pada Python
 ## Manipulasi Berkas Teks
+Pengolahan berkas teks pada Python tidak membutuhkan proses import dependencies lainnya seperti pada bahasa-bahasa pemrograman lainnya. Untuk memanipulasi berkas teks pada bahasa pemrograman Python, mula-mula aku harus membuka/membuat berkas teks yang aku inginkan dengan menggunakan fungsi open(). Fungsi open() menerima 2 parameter, di mana parameter pertama merupakan nama dari file yang ingin dibuka/dibuat dan mode yang berkaitan dengan aksi yang ingin dilakukan terhadap file yang telah terbuka. Sebagai contoh:
+
+`file = open("hello.txt", "r")`
+
+Argumen/parameter "r" mengartikan bahwa file yang akan dibuka berada dalam mode “read” sehingga nantinya aku tidak dapat menambahkan/ menuliskan ulang isi tulisan dari file "hello.txt".
+
+Perintah ini dapat digunakan untuk menutup file yang telah aku buka.
+
+`file.close()`
+
+Aku juga belajar bahwa selain mode "r" yang hanya digunakan untuk membaca file, terdapat juga mode lainnya seperti:
+
+1. **w:** write, mode ini dapat aku gunakan untuk menulis ke dalam sebuah berkas teks. Jika berkas tidak tersedia, maka Python akan secara otomatis membuat sebuah berkas baru dengan nama yang telah di spesifikasikan. Saat menulis dengan menggunakan mode ini, jika file semula tidak kosong, maka isi yang sebelumnya terdapat di dalam berkas akan terhapus.
+1. **a:** append, mode ini dapat aku gunakan untuk menambahkan isi dari sebuah berkas teks. Mode ini juga akan membuat sebuah berkas teks baru dengan nama yang telah kita spesifikasikan jika berkas teks tidak tersedia.
+1. **w+:** write+, mode ini dapat aku gunakan untuk membaca ataupun menuliskan isi dari sebuah berkas teks.
+1. **a+:** append+, mode ini dapat aku gunakan untuk membaca ataupun menambahkan isi dari sebuah berkas teks.
+
+
 ## Membaca Berkas Teks - Part 1
 ## Membaca Berkas Teks - Part 2
 ## Menulis Berkas Teks - Part 1
