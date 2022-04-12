@@ -317,6 +317,11 @@ sedangkan pada tipe data set:
 Akan menghasilkan output :
 > ![image](https://user-images.githubusercontent.com/36031213/162885798-c0dcbcc0-b01e-457a-9c92-300b75f4383c.png)
 
+Dari kedua contoh output pada program, dapat terlihat:
+1. Berbeda dengan tipe data set, tipe data list memperdulikan urutan dari setiap elemen saat list dideklarasikan.
+2. Berbeda dengan list yang mengizinkan adanya duplikasi elemen, **tipe data set tidak mengizinkan adanya elemen dengan nilai yang sama di dalamnya**. 
+
+Keunikan dari kedua tipe data ini tentunya menjadi pengetahuan yang berguna. Dan aku akan mempelajarinya kembali pada bagian struktur kontrol pengulangan!
 
 ## Mapping Type
 ## Tugas Praktek
