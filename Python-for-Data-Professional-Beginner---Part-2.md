@@ -186,8 +186,15 @@ Agar lebih memahami bagaimana penerapan fitur ini pada Python, aku akan mengikut
 
 > ![image](https://user-images.githubusercontent.com/36031213/162911591-7ac5f28f-1253-403b-aad9-e3fc7edb291d.png)
 
-
 ## Merubah Caps pada String
+Pada bagian ini, aku akan mempelajari cara merubah caps (penggunaan huruf besar dan kecil). Jika diawal kalimat pada suatu string yang dimiliki belum berupa huruf kapital, maka dengan menggunakan fitur _.capitalize()_ kita dengan mudah mengubah _string_ tersebut menjadi kalimat yang benar secara bahasa.
+
+Tugas:
+Aku mengikuti contoh yang diberikan dengan mengetik syntax pada live code editor untuk memahami bagaimana fitur _.capitalize(), .lower(), dan .upper()_ bekerja pada Python.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162912062-3e38c3a5-59da-4bf6-8848-49c243a56472.png)
+
+
 ## Pemecahan, Penggabungan, dan Penggantian String
 ## Menentukan Posisi dan Jumlah Sub-string pada String
 ## Menentukan String Apakah Diawali/Diakhiri oleh Sub-string
