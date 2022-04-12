@@ -157,8 +157,14 @@ Cara di atas adalah dua cara yang valid untuk mendeklarasikan variabel dengan be
 
 > ![image](https://user-images.githubusercontent.com/36031213/162910369-9707d5eb-cd70-424a-bb6e-c36ae51fb020.png)
 
-
 ## Apa itu String Manipulation?
+Aku belajar bahwa String Manipulation adalah teknik yang digunakan dalam memanipulasi data yang disimpan dalam tipe data str. Pada bahasa Python, untuk mempermudah proses pengolahan data, tipe data string dapat diperlakukan layaknya seperti tipe data list
+Tugas:
+Aku mengikuti contoh yang diberikan dengan mengetik syntax pada live code editor untuk memahami bagaimana String Manipulation bekerja pada Python.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162910974-4780d8f6-5c2a-4ead-9870-98e9b79315d4.png)
+
+
 ## Operator "+" untuk Tipe Data String
 ## Menghilangkan Spasi di Awal dan/atau di Akhir
 ## Merubah Caps pada String
