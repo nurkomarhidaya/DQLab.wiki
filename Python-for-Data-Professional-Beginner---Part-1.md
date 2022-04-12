@@ -31,4 +31,20 @@
 ## Tugas Praktek
 
 # 3. Python Operators
+## Pendahuluan
+## Aritmatic Operator
+## Assignment Operator
+## Quiz
+## Quiz
+## Comparison Operator
+## Logical Operator
+## Quiz
+## Quiz
+## Identity Operator
+## Membership Operator
+## Nilai Prioritas Operator dalam Python - Part 1
+## Nilai Prioritas Operator dalam Python - Part 2
+## Quiz
+## Tugas Praktek
+
 # 4. Mini Quiz
