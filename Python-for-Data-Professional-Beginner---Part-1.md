@@ -323,6 +323,11 @@ Dari kedua contoh output pada program, dapat terlihat:
 
 Keunikan dari kedua tipe data ini tentunya menjadi pengetahuan yang berguna. Dan aku akan mempelajarinya kembali pada bagian struktur kontrol pengulangan!
 
+Bagaimana dengan tipe data frozenset? Tipe data **frozenset** sebenarnya hanya merupakan set yang bersifat **immutable**, yang artinya setiap elemen di dalam frozenset tidak dapat diubah setelah proses deklarasinya. Untuk membuat tipe data frozenset, aku dapat merujuk potongan kode di bawah ini:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162886435-8724b49d-3617-42fc-931b-a9101b850f99.png)
+
+
 ## Mapping Type
 ## Tugas Praktek
 ## Tugas Praktek
