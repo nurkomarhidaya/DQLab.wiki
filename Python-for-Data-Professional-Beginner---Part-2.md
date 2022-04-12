@@ -53,9 +53,17 @@ Untuk memanipulasi tipe data list, aku dapat menggunakan sekumpulan fitur yang t
 
 > ![image](https://user-images.githubusercontent.com/36031213/162903445-e8c86fbb-e9b4-4325-93a4-4a5141d5782e.png)
 
-
-
 ## List Manipulation - Part 2
+Selanjutnya aku akan mempelajari fitur **index(), insert(), pop(), remove(), reverse(), dan sort()** untuk melakukan manipulasi.
+
+Tugas:
+Ketikkanlah kode yang diberikan pada contoh penggunaan di live code editor.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162903760-4529ada7-657b-406c-9f8e-71955a0dc2cd.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162903822-cc888e42-983f-4a79-ad92-b3acd744458d.png)
+
+
+
 ## Tuple Manipulation
 ## Quiz
 ## Set Manipulation - Part 1
