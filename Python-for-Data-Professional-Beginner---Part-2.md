@@ -17,6 +17,9 @@ Harus kucicil belajar dari sekarang. Aku membuka bab pertama isi modul kedua. Ma
 ## Mengakses List dan Tuple - Part 1
 Seperti yang telah aku pelajari pada modul Python for Data Professional Beginner - Part 1: Bab “Sequence Type”, aku dapat mengakses elemen pada suatu _list_ ataupun _tuple_ dengan menggunakan indeks atau semacam nomor urut dari _list_ atau _tuple_ tersebut. Indeks pada suatu tipe data _list_ atau _tuple_ dimulai dari angka 0.
 
+> ![image](https://user-images.githubusercontent.com/36031213/162901027-33bc3472-b1c8-4307-be06-ddd45f9bafcc.png)
+
+
 ## Mengakses List dan Tuple - Part 2
 ## Menggabungan Dua atau lebig List atau Tuple
 ## Quiz
