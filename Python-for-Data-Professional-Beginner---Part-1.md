@@ -63,3 +63,7 @@
 ## Tugas Praktek
 
 # 5. Mini Quiz
+## Pendahuluan
+## Ekspedisi Pamanku
+## Hasil Belajarku
+## Journey Belajar
