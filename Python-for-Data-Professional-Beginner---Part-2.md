@@ -276,8 +276,16 @@ Untuk menjalankan fungsi yang telah aku deklarasikan, aku dapat menuliskan poton
 
 > ![image](https://user-images.githubusercontent.com/36031213/162915542-e6f9ca07-919e-40dd-b56e-245330fb85d8.png)
 
-
 ## Fungsi Pertama
+Sebuah fungsi dapat menerima serangkaian argumen pada bagian dalam kurung setelah nama fungsi telah aku definisikan.
+
+_fungsi_dengan_argumen_ membutuhkan dua argumen _(nama_depan, nama_belakang)_.
+Python akan menjalankan sebuah fungsi hanya ketika aku telah mensuplai jumlah argumen yang sesuai saat fungsi didefinisikan.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162915694-ed346cde-eeb6-497a-8826-9e3f97956a1b.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162915828-0af4f81a-0f04-4e04-a5e4-a8e7958234fe.png)
+
 ## Fungsi Kedua
 ## Fungsi Ketiga
 ## Tugas Praktek
