@@ -478,3 +478,10 @@ Aku pun segera menempatkan data tersebut ke dalam file **harga_rumah.txt** seper
 https://codeshare.io/9OzdoM
 
 ## Hasil Belajarku
+Tidak terasa, aku berhasil menyelesaikan modul Python for Data Professional Beginner - Part 2. Dari materi yang telah aku pelajari dan praktekkan dalam module ini, aku telah mampu:
+
+* Memahami & mempraktikkan penggunaan collection manipulations (list, tuple, set dan dictionary) pada Python.
+* Memahami & mempraktikkan penggunaan string manipulation pada Python.
+* Memahami & mempraktikkan pembuatan fungsi yang didefinisikan sendiri untuk kebutuhan tertentu dengan menggunakan Python.
+* Memahami & mempraktikkan cara membaca data dari file menggunakan Python
+* Mengerjakan latihan dalam membuat program Python untuk penyelesaian kasus bisnis sederhana.
