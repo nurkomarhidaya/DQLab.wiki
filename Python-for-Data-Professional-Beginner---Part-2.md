@@ -25,8 +25,14 @@ Kemudian, untuk mengakses elemen dari belakang pada suatu list/tuple, aku juga d
 
 > ![image](https://user-images.githubusercontent.com/36031213/162901378-1f85e99f-ae46-4589-b3c8-41d7f91e2252.png)
 
-
 ## Mengakses List dan Tuple - Part 2
+Cara collections manipulation pertama yang akan aku pelajari adalah memotong (slicing) list/tuple dengan menggunakan rentangan nilai indeks (range of index).
+
+> ![image](https://user-images.githubusercontent.com/36031213/162901527-c1c6f2fc-4a04-4ef2-bcaa-d267f6e32eb8.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162901575-975ab2bb-daa4-40b8-a0af-28e598b8a10e.png)
+
+
 ## Menggabungan Dua atau lebig List atau Tuple
 ## Quiz
 ## List Manipulation - Part 1
