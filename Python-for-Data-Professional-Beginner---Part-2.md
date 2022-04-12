@@ -442,10 +442,11 @@ Aku mempraktekkan potongan kode berikut dalam live code editor:
 
 > ![image](https://user-images.githubusercontent.com/36031213/162922746-6902010b-a539-4c03-b2f7-6de0bd67841e.png)
 
-
+## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162922915-99c05971-863d-41ef-8863-cb8c0d4b03de.png)
 
 ## Quiz
-## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162922985-da889f16-6a0c-4ada-be19-c3c0f5a92c24.png)
 
 # 5. Mini Quiz
 ## Pendahuluan
