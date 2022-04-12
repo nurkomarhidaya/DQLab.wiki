@@ -86,8 +86,17 @@ Ketikkan potongan kode pada kolom Contoh Penggunaan di live code editor.
 
 > ![image](https://user-images.githubusercontent.com/36031213/162904956-85f2650d-c39f-471f-95ad-c0db6e62fa9a.png)
 
-
 ## Set Manipulation - Part 2
+Sedikit berbeda dengan tipe data list dan tuple, pada tipe data set terdapat cukup banyak fitur manipulasi yang bisa aku gunakan.
+
+Tugas:
+Ketikkan potongan kode yang diberikan pada Contoh Penggunaan pada live code editor:
+> ![image](https://user-images.githubusercontent.com/36031213/162905168-fdab4824-e6d6-46dd-8a50-79f7ac571965.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162905238-8c040dbd-f4fc-420a-8475-35d50ade591e.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162905295-4fb91517-3bea-4eb4-b2b9-e068792e917f.png)
+
+
+
 ## Quiz
 ## Dictionary Manipulation
 ## Useful Tips and Tricks
