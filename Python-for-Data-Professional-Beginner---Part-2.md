@@ -293,8 +293,18 @@ Python akan menjalankan sebuah fungsi hanya ketika aku telah mensuplai jumlah ar
 
 > ![image](https://user-images.githubusercontent.com/36031213/162915828-0af4f81a-0f04-4e04-a5e4-a8e7958234fe.png)
 
-
 ## Fungsi Ketiga
+Saat aku melakukan pemanggilan fungsi dengan jumlah argumen yang tidak sesuai, Python akan mengembalikan pesan error yang menyatakan bahwa terdapat argumen yang belum disuplai agar fungsi dapat dijalankan dengan baik.
+
+Berikut ini adalah contoh pesan error yang akan dikembalikan oleh Python saat aku hanya menyuplai satu argumen saja untuk _fungsi_dengan_argumen_:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162916670-df55cae6-b76e-4a30-9f35-d33f86faad9c.png)
+
+Bahasa Python mengizinkan aku untuk memberikan suatu nilai default terkait dengan sebuah argumen dalam sebuah fungsi. Melalui fitur ini, suatu argumen dalam sebuah fungsi akan bersifat opsional.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162916814-2c875dfa-5a8f-4128-a56e-a97f0c3a97bd.png)
+
+
 ## Tugas Praktek
 ## Tugas Praktek
 ## Tugas Praktek
