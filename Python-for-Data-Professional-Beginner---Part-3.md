@@ -137,6 +137,24 @@ Layaknya proses pendefinisian fungsi pada Python, fungsi-fungsi dalam sebuah cla
 > ![image](https://user-images.githubusercontent.com/36031213/162932332-aa88b2d4-4af9-4b40-bdad-634270edac78.png)
 
 ## Tugas Praktek
+Seperti biasa, aku selalu pusing setiap usai membaca teori data. “Gimana, Aksara?” tanya Senja tanpa memalingkan perhatian dari laptop.
+
+“Kayaknya butuh praktik deh,” sahutku.
+
+“Oke, ini coba kamu bikin sistem manajemen perusahaan sederhana pakai Object Oriented (OO) ya. Artinya dalam program ini kamu harus mampu memuat informasi nama, alamat, nomor telepon, dan daftar karyawan yang bekerja. Satu lagi, jangan lupa masukkan fungsi untuk mengaktifkan dan menonaktifkan karyawan.”
+
+“Siap. Ini aku masukkan informasi class karyawan juga kali yah?” tanyaku sembari bersiap-siap memasukkan kode dan mendaftar informasi karyawan secara lebih rapi, mulai dari nama, usia, pendapatan tetap, tambahan, dan insentif lembur.
+
+“Bagus juga itu. Bikin saja pendapatan mula-mula karyawannya bernilai 0, lalu bisa bertambah oleh fungsi lembur dan fungsi tambahan proyek sebagai parameter dan variabel pendapatan tambahan karyawan.”
+
+Aku mengangguk dan siap bertempur. Terakhir aku menyelipkan fungsi untuk menghitung total pendapatan. Ini paling penting, hehehe.
+
+Tugas:
+Lengkapi class Karyawan dan class Perusahaan menggunakan potongan kode pada Live Code Editor.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162932599-e7ed37df-0a8a-48bb-b97c-db14edd06f6d.png)
+
+
 ## Tugas Praktek
 
 # 3. Encapsulation & Inheritance
