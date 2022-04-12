@@ -34,8 +34,12 @@ Cara collections manipulation pertama yang akan aku pelajari adalah memotong (sl
 
 > ![image](https://user-images.githubusercontent.com/36031213/162901751-aa5d0bb5-9011-4fda-a88f-349edcabb7d2.png)
 
-
 ## Menggabungan Dua atau lebig List atau Tuple
+Selain dapat melakukan pemotongan terhadap tipe data _list/tuple_, aku juga dapat menggabungkan isi dari suatu _list_ (ataupun _tuple_) dengan list lainnya (atau dengan _tuple_ lainnya) dengan menggunakan operator penambahan (+). 
+
+> ![image](https://user-images.githubusercontent.com/36031213/162902154-23582b9b-0b3c-4852-8a04-1a372fba37c3.png)
+
+
 ## Quiz
 ## List Manipulation - Part 1
 ## List Manipulation - Part 2
