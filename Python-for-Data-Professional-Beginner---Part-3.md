@@ -27,8 +27,14 @@ Dalam bahasa pemrograman Python, terdapat 3 konsep utama OO yaitu.
 1. **Polymorphism**: Konsep untuk menggunakan fungsi-fungsi dengan nama/tujuan yang sama dengan cara yang berbeda.
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162929138-29d72ca0-7b84-44bc-9f0f-cbfb4716f04a.png)
+
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162929419-d64dc032-9c2f-4218-8de8-6bfd1cd56a13.png)
+
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162929603-b24132f7-e113-45cc-9078-7e27896184fb.png)
+
 
 # 2. Classes & Objects
 ## Class dan Objek dalam Python - Part 1
