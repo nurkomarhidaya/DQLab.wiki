@@ -302,6 +302,22 @@ Sekarang aku diberikan tugas untuk menerapkan variasi tipe data tuple dengan men
 > ![image](https://user-images.githubusercontent.com/36031213/162885454-c9a340da-c272-4fd6-b3ac-3180ebda5d3d.png)
 
 ## Set Type
+Serupa dengan tipe data sequence, tipe data **set** digunakan untuk menampung sekumpulan data dengan tipe lainnya. Terdapat dua jenis dari tipe data set yaitu, **set** dan **frozenset**.
+
+Tipe data **set** diawali dengan tanda kurung buka kurawal ( { ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan tanda kurung tutup ( } ). Namun berbeda dengan tipe data sequence, seperti list, tipe data objek tidak mengizinkan adanya elemen dengan nilai yang sama dan tidak memperdulikan urutan dari elemen.
+Sebagai contoh:
+> ![image](https://user-images.githubusercontent.com/36031213/162885634-3237b74f-2786-4116-bc4e-3278706a85ce.png)
+
+Akan menghasilkan output:
+> ![image](https://user-images.githubusercontent.com/36031213/162885691-6c31124e-b667-4cf0-9b30-fbc4b4f748bd.png)
+
+sedangkan pada tipe data set:
+> ![image](https://user-images.githubusercontent.com/36031213/162885747-311f3838-1b40-4b15-93c7-a3fec015374b.png)
+
+Akan menghasilkan output :
+> ![image](https://user-images.githubusercontent.com/36031213/162885798-c0dcbcc0-b01e-457a-9c92-300b75f4383c.png)
+
+
 ## Mapping Type
 ## Tugas Praktek
 ## Tugas Praktek
