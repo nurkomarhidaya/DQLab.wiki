@@ -272,10 +272,13 @@ fungsi lembur pada objek senja sebagai bagian dari class IlmuwanData akan menamb
 
 > ![image](https://user-images.githubusercontent.com/36031213/162938879-ce0155a0-440a-4706-92d9-1af9c829ed6d.png)
 
-https://codeshare.io/JbyeJd
+https://codeshare.io/Rby9OV
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162939474-d48af470-bb05-44d6-90d1-81710b8317ee.png)
+
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162939564-bda696b2-6ec6-4b75-b400-1d3a63a0184e.png)
 
 # 4. Polymorphism & Overloading
 ## Polymorphism pada Python - Part 1
