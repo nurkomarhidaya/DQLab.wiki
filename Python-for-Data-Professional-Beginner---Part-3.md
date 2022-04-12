@@ -251,6 +251,16 @@ https://codeshare.io/JbvV6d
 
 
 ## Inheritance pada Python - Part 2
+Pada bagian pertama aku telah mempelajari bagaimana child class mewarisi fungsi/atribut dari parent class dengan menggunakan fungsi super(). Melalui konsep inheritance, child class dapat memodifikasi atribut/ fungsi yang diwarisi oleh sebuah parent class dengan mendefinisikan ulang atribut/ fungsi menggunakan nama yang sama. 
+
+Tugas:
+Aku mencoba contoh berikut dengan Live Code Editor
+
+![image](https://user-images.githubusercontent.com/36031213/162938365-b2bb2ea4-c29f-4135-914f-5ab8b03f0906.png)
+
+![image](https://user-images.githubusercontent.com/36031213/162938429-7c18b4ec-25d0-4319-84dd-182a1ff64bd1.png)
+
+
 ## Quiz
 ## Quiz
 
