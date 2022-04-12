@@ -206,8 +206,17 @@ Agar lebih memahami bagaimana penerapannya pada Python, aku akan mengikuti conto
 
 > ![image](https://user-images.githubusercontent.com/36031213/162913149-776d7fa8-f0a5-4793-9ef1-922d5d2c9431.png)
 
-
 ## Menentukan Posisi dan Jumlah Sub-string pada String
+Pada bagian ini, aku akan mempelajari bagaimana cara menentukan posisi awal suatu sub-string dan jumlah kemunculan sub-string tersebut pada suatu string agar lebih memahami bagaimana penerapannya pada Python.
+
+Tugas:
+Aku akan mengikuti contoh penggunaan yang diberikan dari tabel berikut dengan mengetiknya pada live code editor.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162913318-695070de-1555-4ab8-9115-6de445a2a0ee.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162913385-e837a194-1424-4df0-b16a-a67f757577ac.png)
+
+
 ## Menentukan String Apakah Diawali/Diakhiri oleh Sub-string
 ## Tugas Praktek
 ## Tugas Praktek
