@@ -53,3 +53,6 @@
 ## Quiz
 
 # 5. Mini Quiz
+## Pendahuluan
+## Harga Rumah diTangerang
+## Hasil Belajarku
