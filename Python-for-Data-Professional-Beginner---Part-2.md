@@ -1,5 +1,11 @@
 # 1. Collection Manipulation dengan Python
 ## Memulai dengan Collection Manipulation
+Hari pertama aku mempelajari Python bersama Senja, aku masih belum mendapat kesulitan yang berarti. Sebaliknya, aku merasa mendapatkan duniaku. Di sinilah aku dapat menjadi diriku sendiri: mengerjakan yang sejak dulu aku sukai.
+
+Meja sebelahku masih kosong, sepertinya Senja belum datang. Aku membuka laptopku dulu dan segera melanjutkan pembelajaran modul kedua Python. Total modul yang Senja berikan padaku kemarin ada tiga!
+
+Harus kucicil belajar dari sekarang. Aku membuka bab pertama isi modul kedua. Materi mengenai “Collection Manipulation”, “List dan Tuple” hingga “Set Manipulation” langsung menyapaku.
+
 ## Apa itu Collection Manipulation?
 **Collections manipulation** adalah salah satu teknik yang penting untuk dikuasai setiap programmer. Melalui penguasaan materi _collections  manipulation_, aku dapat mengolah berbagai tipe data _collections_dalam Python yang meliputi:
 
