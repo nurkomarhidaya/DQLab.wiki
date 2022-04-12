@@ -218,6 +218,16 @@ Aku akan mengikuti contoh penggunaan yang diberikan dari tabel berikut dengan me
 
 
 ## Menentukan String Apakah Diawali/Diakhiri oleh Sub-string
+Pada bagian ini, aku akan mempelajari bagaimana menentukan apakah suatu string diawali atau diakhiri dengan suatu substring (teks) tertentu.
+
+Tugas:
+Agar lebih memahami bagaimana penerapannya pada Python, aku akan mengikuti contoh penggunaan yang diberikan menggunakan fitur dalam tabel berikut dengan mengetiknya pada live code editor.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162913569-f2290541-f4ea-4f65-ab2f-02fa2a8da900.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162913635-b35ac160-71ba-4cc4-9191-6eb93ec0267d.png)
+
+
 ## Tugas Praktek
 ## Tugas Praktek
 
