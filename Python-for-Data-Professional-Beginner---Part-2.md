@@ -101,6 +101,23 @@ Ketikkan potongan kode yang diberikan pada Contoh Penggunaan pada live code edit
 > ![image](https://user-images.githubusercontent.com/36031213/162905733-a2c33879-a820-4d5b-9078-c902179a6990.png)
 
 ## Dictionary Manipulation
+
+Aku menunjukkan subjudul yang sedang kupelajari saat ini: “Dictionary Manipulation” pada Senja.
+“Oke, pas banget. Bab ini ada praktiknya, nanti kupandu ya. Bagian string manipulation juga.”
+Sembari menunggu Senja membuka laptopnya, aku kembali melanjutkan membaca:
+Terakhir, untuk memanipulasi tipe data dictionary.
+
+Tugas:
+Ketikkan potongan kode berikut pada live code editor:
+> ![image](https://user-images.githubusercontent.com/36031213/162906050-4ef6aeab-cdd5-4e08-af89-7ece189180d1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162906127-436df7d2-b3fc-4e89-ae60-044420d55a0d.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162906202-f75367f3-bdde-44ab-b56a-1613888b2762.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162906312-b430a99c-36d2-44fa-bbb1-1356524b493b.png)
+
+
+
+
 ## Useful Tips and Tricks
 ## Tugas Praktek
 
