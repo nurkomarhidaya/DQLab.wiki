@@ -365,6 +365,8 @@ Selain dapat membaca dan menampung isi dari sebuah berkas secara sekaligus mengg
 
 > ![image](https://user-images.githubusercontent.com/36031213/162919446-a5b6dbdf-8dd0-44fc-a929-6dfd7fd1e45c.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162919620-10ffd4d4-3b0e-4493-879d-31e529a76d11.png)
+
 
 ## Membaca Berkas Teks - Part 2
 ## Menulis Berkas Teks - Part 1
