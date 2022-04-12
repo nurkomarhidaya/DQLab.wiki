@@ -419,6 +419,17 @@ Python adalah salah satu bahasa yang paling diminati untuk pengolahan data secar
 > `import math`
 
 ## Fungsi dalam Library Matematika Part 1
+Di dalam _library math_ aku mempelajari berbagai fungsi, beberapa diantaranya dapat dilihat pada tabel di bawah ini.
+
+Tugas:
+Aku mengetikkan potongan kode berikut dalam _live code editor_:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162922189-e0256192-a320-4b7f-81fc-633ecb3b917a.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162922287-0b528e72-bc8b-45bf-96e2-b4236811dbfc.png)
+
+
+
 ## Fungsi dalam Library Matematika Part 2
 ## Quiz
 ## Quiz
