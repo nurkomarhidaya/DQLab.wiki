@@ -121,6 +121,8 @@ Untuk menentukan berapa jumlah data yang tersimpan di setiap elemen pada tuple/l
 > ![image](https://user-images.githubusercontent.com/36031213/162906511-ae23d35c-7f81-4458-907c-7e0bc1d2227a.png)
 > ![image](https://user-images.githubusercontent.com/36031213/162906556-b69737a2-80ed-413f-82f1-2c7fa794cb5d.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162906730-1215a6fe-8b26-4b8b-a396-4334f974f578.png)
+
 
 ## Tugas Praktek
 
