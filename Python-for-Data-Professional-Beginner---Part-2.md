@@ -64,9 +64,13 @@ Ketikkanlah kode yang diberikan pada contoh penggunaan di live code editor.
 
 > ![image](https://user-images.githubusercontent.com/36031213/162903952-9b705429-6b0b-49e1-8e58-f4c38c291d66.png)
 
-
-
 ## Tuple Manipulation
+Aku juga mempelajari fitur yang dapat digunakan untuk melakukan manipulasi data dengan tipe data tuple
+
+> ![image](https://user-images.githubusercontent.com/36031213/162904146-c3b08202-0eaa-410c-9697-c10f49d8e4d9.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162904226-07ee51eb-fa63-45be-8818-7cd81f3f7958.png)
+
 ## Quiz
 ## Set Manipulation - Part 1
 ## Set Manipulation - Part 2
