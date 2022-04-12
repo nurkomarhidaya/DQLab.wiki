@@ -506,6 +506,18 @@ Praktekkan potongan kode berikut dalam live code editor.
 > ![image](https://user-images.githubusercontent.com/36031213/162891893-f6748f38-4064-453e-a6ef-fed655ae0f30.png)
 
 ## Tugas Praktek
+menghitung tagihan pembayaran karena saat ini prosesnya masih manual.
+### Tugas:
+“Aksara, kantor kita akan merilis penawaran baru terkait jasa pembuatan data warehouse. Bisa tolong kembangkan kalkulatormu untuk menghitung tagihan pembayaran? Soalnya selama ini kita masih manual,” jelas Senja sembari memberikan contoh nota tagihan kantor.
+
+Aku belum mengiyakan karena sedikit ragu. Mengingat sebelumnya aku sempat salah. Tapi dalam hati aku berkata, pasti bisa! Kali ini aku harus mampu membuat kalkulator lebih rumit.
+
+Solusi yang terlintas dalam bayanganku: Kalkulator ini harus dapat menghitung subtotal setiap jasa yang diambil dari kolom harga/ hari dan total hari dari setiap jasa. Ternyata Senja juga memikirkan hal yang sama dengan instruksinya yang sangat membantu.
+> ![image](https://user-images.githubusercontent.com/36031213/162892172-4484e316-8979-42fa-a832-ec9bd99dda50.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162892226-97ccdc2c-4d71-40aa-a54b-757d3adfa9a2.png)
+
+
 ## Tugas Praktek
 ## Python Primitive Loop Control
 ## Python while loops - part1
