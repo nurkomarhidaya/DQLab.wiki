@@ -361,6 +361,11 @@ Aku akan mengasumsikan baris-baris di bawah comment merupakan isi dari “hello.
 
 Selain dapat membaca dan menampung isi dari sebuah berkas secara sekaligus menggunakan fungsi _read()_, aku juga dapat menggunakan fungsi _readline()_ ataupun _readlines()_ untuk membaca isi dari suatu berkas teks. Dengan menggunakan fungsi readline(), Python akan membaca konten dari sebuah berkas secara baris per baris, dimulai dari baris paling awal.
 
+> ![image](https://user-images.githubusercontent.com/36031213/162919342-931306d5-313a-4b91-8bba-c313787ad9f7.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162919446-a5b6dbdf-8dd0-44fc-a929-6dfd7fd1e45c.png)
+
+
 ## Membaca Berkas Teks - Part 2
 ## Menulis Berkas Teks - Part 1
 ## Menulis Berkas Teks - Part 2
