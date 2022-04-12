@@ -411,7 +411,11 @@ Operator assignment digunakan untuk mendeklarasikan nilai secara langsung ke sua
 > ![image](https://user-images.githubusercontent.com/36031213/162888746-46854f56-fe88-449f-9509-13ed821c18e8.png)
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162888868-e8674f7f-0e9a-448e-8fbd-dd9f43392372.png)
+
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162888945-4236ae31-6a6b-42a7-b981-e16cd2414a0c.png)
+
 ## Identity Operator
 ## Membership Operator
 ## Nilai Prioritas Operator dalam Python - Part 1
