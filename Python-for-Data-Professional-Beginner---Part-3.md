@@ -156,6 +156,11 @@ Lengkapi class Karyawan dan class Perusahaan menggunakan potongan kode pada Live
 
 
 ## Tugas Praktek
+> ![image](https://user-images.githubusercontent.com/36031213/162932746-b0d73814-a5e4-405e-b7f2-3d1ca3b75de1.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162932837-2e349609-9fea-4e39-83a5-b17bf08b76fc.png)
+
+
 
 # 3. Encapsulation & Inheritance
 ## Encapsulation pada Python - Part 1
