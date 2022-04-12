@@ -160,6 +160,7 @@ Lengkapi class Karyawan dan class Perusahaan menggunakan potongan kode pada Live
 
 > ![image](https://user-images.githubusercontent.com/36031213/162932837-2e349609-9fea-4e39-83a5-b17bf08b76fc.png)
 
+https://codeshare.io/xvdrej
 
 
 # 3. Encapsulation & Inheritance
