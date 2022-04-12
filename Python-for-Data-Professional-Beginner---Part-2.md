@@ -379,6 +379,8 @@ Fungsi _readlines()_ akan mengembalikan sebuah list yang setiap elemennya merupa
 
 > ![image](https://user-images.githubusercontent.com/36031213/162919980-6508df88-deb7-4cf9-afd1-fd5810c6ecc0.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162920087-3000c175-7694-4bb7-8422-48a6baa0875c.png)
+
 ## Menulis Berkas Teks - Part 1
 ## Menulis Berkas Teks - Part 2
 ## Quiz
