@@ -417,6 +417,15 @@ Operator assignment digunakan untuk mendeklarasikan nilai secara langsung ke sua
 > ![image](https://user-images.githubusercontent.com/36031213/162888945-4236ae31-6a6b-42a7-b981-e16cd2414a0c.png)
 
 ## Identity Operator
+**Operator identitas** dapat digunakan untuk membandingkan identitas dari dua buah variabel.
+> ![image](https://user-images.githubusercontent.com/36031213/162889033-f5e5a3bd-8d4d-4704-bcd7-945f513092b2.png)
+
+Pada umumnya, operator identitas sering digunakan bersamaan dengan fungsi type(), yang mana fungsi type() akan menerima sebuah objek dan mengembalikan tipe data dari objek tersebut. Di bawah ini adalah contoh penggunaan operator identitas dan fungsi type().
+
+Nah, aku coba mempraktekkan contoh tutorial yang diberikan Senja pada _live code editor_.
+> ![image](https://user-images.githubusercontent.com/36031213/162889124-a59da17e-8252-4378-bf87-cca5dc70d3e0.png)
+
+
 ## Membership Operator
 ## Nilai Prioritas Operator dalam Python - Part 1
 ## Nilai Prioritas Operator dalam Python - Part 2
