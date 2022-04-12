@@ -55,6 +55,14 @@ JAWABAN
 * James Gosling, 1995
 
 ## Program Pertama "Hello Word"
+Setelah memahami teori-teori fundamental terkait dengan "Apa dan Mengapa Python?" aku diminta membuat sebuah program sederhana dengan Python.
+Fungsi Python yang akan pertama kali aku pelajari adalah fungsi print().  Dengan fungsi print(), aku dapat menampilkan pesan ke layar pengguna.
+
+### Tugas
+menampilkan pesan “Hello World!” pada layar menggunakan fungsi print()
+
+`print ("Hello World!")`
+
 ## Program Pertamaku
 ## Struktur Program Python - Part1
 ## Tugas Peraktek
