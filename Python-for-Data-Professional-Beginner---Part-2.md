@@ -115,10 +115,13 @@ Ketikkan potongan kode berikut pada live code editor:
 
 > ![image](https://user-images.githubusercontent.com/36031213/162906312-b430a99c-36d2-44fa-bbb1-1356524b493b.png)
 
-
-
-
 ## Useful Tips and Tricks
+Untuk menentukan berapa jumlah data yang tersimpan di setiap elemen pada tuple/list, aku dapat menggunakan fungsi buit-in _len()_
+
+> ![image](https://user-images.githubusercontent.com/36031213/162906511-ae23d35c-7f81-4458-907c-7e0bc1d2227a.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162906556-b69737a2-80ed-413f-82f1-2c7fa794cb5d.png)
+
+
 ## Tugas Praktek
 
 # 2. String Manipulation dengan Python
