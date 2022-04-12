@@ -438,6 +438,12 @@ Setelah line di bawah ini selesai dieksekusi, Python akan secara otomatis mengub
 Setelah mempelajari berbagai operator dalam bahasa pemrograman Python, tentunya aku juga ingin bisa menuliskan operasi-operasi variabel yang bersifat ekspresif dan ringkas.
 
 Sebagai contoh, untuk menuliskan sebuah program menghitung diskon dan pajak pembelian berdasarkan ilmu yang telah aku pelajari, aku dapat menuliskannya dengan potongan kode berikut:
+> ![image](https://user-images.githubusercontent.com/36031213/162889599-82cf61c7-980d-4e28-b54f-26d6b0a7e4f1.png)
+
+cara lebih mudah dengan menjelaskan presedensi (urutan eksekusi) dari operator.
+atau dapat menuliskannya ke dalam jumlah baris yang lebih sedikit seperti pada potongan kode berikut
+> ![image](https://user-images.githubusercontent.com/36031213/162889652-86923a8f-6726-490e-9681-c077a121290e.png)
+
 
 ## Nilai Prioritas Operator dalam Python - Part 2
 ## Quiz
