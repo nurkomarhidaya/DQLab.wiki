@@ -246,13 +246,13 @@ Bentuk dari tipe data sequence ini adalah **List** dan **Tuple**.
 Pada part 1 ini, aku akan mempelajari tipe data list terlebih dahulu.
 
 Tipe data **list** diawali dengan tanda kurung siku buka ( [ ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan kurung siku tutup ( ] ). Sebagai contoh:
-![image](https://user-images.githubusercontent.com/36031213/162884198-01281a99-90ec-42d8-bfcc-dbfcf2658509.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162884198-01281a99-90ec-42d8-bfcc-dbfcf2658509.png)
 
 Setiap elemen dari list memiliki indeks yang dimulai dari angka 0 dan terus bertambah satu nilainya hingga elemen terakhir dari _list_. Sebagai contoh:
-![image](https://user-images.githubusercontent.com/36031213/162884265-621b2b86-f599-4c29-a6d1-74022d220049.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162884265-621b2b86-f599-4c29-a6d1-74022d220049.png)
 
 Tipe data list bersifat **mutable** yang berarti setiap elemen di dalam list dapat dirubah nilainya setelah proses pendeklarasian _list_. Sebagai contoh:
-![image](https://user-images.githubusercontent.com/36031213/162884314-51470ea7-427e-4b2a-928e-24fccbf77fc6.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162884314-51470ea7-427e-4b2a-928e-24fccbf77fc6.png)
 
 
 
