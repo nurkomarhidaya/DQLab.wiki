@@ -193,6 +193,7 @@ Tugas:
 Aku mengikuti contoh yang diberikan dengan mengetik syntax pada live code editor untuk memahami bagaimana fitur _.capitalize(), .lower(), dan .upper()_ bekerja pada Python.
 
 > ![image](https://user-images.githubusercontent.com/36031213/162912062-3e38c3a5-59da-4bf6-8848-49c243a56472.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162912210-650a9abc-98bf-40bb-abd2-9ad1461b82a4.png)
 
 
 ## Pemecahan, Penggabungan, dan Penggantian String
