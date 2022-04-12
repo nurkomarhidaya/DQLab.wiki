@@ -41,8 +41,9 @@ Selain dapat melakukan pemotongan terhadap tipe data _list/tuple_, aku juga dapa
 
 > ![image](https://user-images.githubusercontent.com/36031213/162902460-9fa42ce9-6c94-4fd6-bdb0-2a026c7f4af4.png)
 
-
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162902902-135e7076-b2a2-4844-afe4-01b72a8e255c.png)
+
 ## List Manipulation - Part 1
 ## List Manipulation - Part 2
 ## Tuple Manipulation
