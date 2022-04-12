@@ -327,6 +327,14 @@ Bagaimana dengan tipe data frozenset? Tipe data **frozenset** sebenarnya hanya m
 
 > ![image](https://user-images.githubusercontent.com/36031213/162886435-8724b49d-3617-42fc-931b-a9101b850f99.png)
 
+### Tugas:
+Sekarang aku diberikan tugas untuk menerapkan variasi set dan frozenset oleh Senja:
+
+1. Tugas 1:Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data list dan tampilkan hasilnya
+2. Tugas 2: Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data set dan tampilkan hasilnya
+3. Tugas 3: Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data frozenset dan tampilkan hasilnya
+
+> ![image](https://user-images.githubusercontent.com/36031213/162886548-92e6fa64-3e95-4203-ba58-5dbe1d807add.png)
 
 ## Mapping Type
 ## Tugas Praktek
