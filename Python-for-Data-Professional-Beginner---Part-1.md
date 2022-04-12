@@ -407,6 +407,9 @@ Operator assignment digunakan untuk mendeklarasikan nilai secara langsung ke sua
 > ![image](https://user-images.githubusercontent.com/36031213/162888651-0080051e-8c15-4e00-9ce1-f7bee1053ec0.png)
 
 ## Logical Operator
+**Operator logical** digunakan untuk menggabungkan beberapa nilai kebenaran atas suatu statemen logika.
+> ![image](https://user-images.githubusercontent.com/36031213/162888746-46854f56-fe88-449f-9509-13ed821c18e8.png)
+
 ## Quiz
 ## Quiz
 ## Identity Operator
