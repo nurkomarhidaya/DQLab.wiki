@@ -62,6 +62,11 @@ Agar dapat membuat class Karyawan dengan baik, pertama, aku akan mempelajari car
 
 
 ## Class dan Objek dalam Python - Part 3
+Berkaitan dengan kedua jenis atribut yang telah aku pelajari, aku menggunakan contoh berikut untuk memperkuat pemahamanku terkait dengan konsep **class attribute**.
+
+Class Karyawan pada umumnya memiliki beberapa atribut seperti nama, usia, pendapatan serta nama perusahaan di mana karyawan tersebut bekerja. Untuk merepresentasikan diriku dan Senja sebagai karyawan yang bekerja di sebuah perusahaan yang sama (anggap saja perusahan ABC), aku dapat merepresentasikan dengan menggunakan konsep class attribute
+
+
 ## Class dan Objek dalam Python - Part 4
 ## Quiz
 ## Quiz
