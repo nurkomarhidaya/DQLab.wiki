@@ -347,8 +347,20 @@ Berkas teks yang berada di suatu alamat di internet dapat dibaca berdasarkan url
 Akhirnya, aku dapat menggunakan kode berikut
 > ![image](https://user-images.githubusercontent.com/36031213/162918548-73d4eba5-f5c9-42e2-aa0c-aa5d17b5c828.png)
 
-
 ## Membaca Berkas Teks - Part 1
+
+Setelah mempelajari bagaimana membuka/membuat sebuah berkas teks dalam Python, aku akan mempelajari sintaks untuk dapat membaca isi dari sebuah berkas. Untuk membaca isi dari sebuah teks aku dapat menggunakan potongan kode berikut.
+
+Aku akan mengasumsikan baris-baris di bawah comment merupakan isi dari “hello.txt”
+
+> ![image](https://user-images.githubusercontent.com/36031213/162918774-0288e65b-9371-4c1f-afcb-c28f5ba98752.png)
+
+**Note**: Karena ada perubahan hosting file hello.txt yang tidak ditempatkan di direktori lokal sistem DQLab kamu dapat mempraktikkan bagian A1 dan A2 pada komputer kamu. Untuk itu file hello.txt dapat kamu unduh melalui https://storage.googleapis.com/dqlab-dataset/hello.txt.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162918961-c0b990ce-f3cf-4aad-9b96-69784e8af672.png)
+
+Selain dapat membaca dan menampung isi dari sebuah berkas secara sekaligus menggunakan fungsi _read()_, aku juga dapat menggunakan fungsi _readline()_ ataupun _readlines()_ untuk membaca isi dari suatu berkas teks. Dengan menggunakan fungsi readline(), Python akan membaca konten dari sebuah berkas secara baris per baris, dimulai dari baris paling awal.
+
 ## Membaca Berkas Teks - Part 2
 ## Menulis Berkas Teks - Part 1
 ## Menulis Berkas Teks - Part 2
