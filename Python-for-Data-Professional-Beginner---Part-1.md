@@ -577,6 +577,12 @@ Setelah dijalankan akan menghasilkan
 
 
 ## Python for loops - Part3
+Ternyata, aku belajar bahwa ada istilah **nested loops**, yaitu pengulangan bersarang. Dengan nested loops, aku dapat mengkombinasikan (menambahkan) struktur pengulangan lain di dalamnya.  Aku mencoba potongan kode di bawah menggunakan _live code editor_:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162896212-51d30bcc-1173-4743-b63f-3c94447f095f.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162896262-bdea092e-c1d5-4cf9-a29c-2c96d7b471e4.png)
+
 ## Tugas Praktek
 
 # 5. Mini Quiz
