@@ -382,6 +382,13 @@ Fungsi _readlines()_ akan mengembalikan sebuah list yang setiap elemennya merupa
 > ![image](https://user-images.githubusercontent.com/36031213/162920087-3000c175-7694-4bb7-8422-48a6baa0875c.png)
 
 ## Menulis Berkas Teks - Part 1
+Untuk menuliskan isi dari suatu berkas, aku dapat menggunakan fungsi _write()_ atau _writelines()_ yang telah disediakan oleh Python. Sebelum masuk ke dalam contoh penggunaan fungsi _write()_ atau _writelines()_, penting bagiku untuk mengingat bahwa mode yang aku spesifikasikan pada fungsi _open()_ akan mempengaruhi bagaimana Python menuliskan isi ke dalam berkas teks. Jika aku menggunakan mode w, maka Python akan menghapus seluruh isi dalam berkas sebelum menuliskan konten yang aku spesifikasikan.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162920569-d7b6656e-e210-4d93-a5bf-ca9e4bb86cf2.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162920640-cc58a1ba-15e4-42e4-8d74-753b85d076c7.png)
+
+
 ## Menulis Berkas Teks - Part 2
 ## Quiz
 ## Quiz
