@@ -168,9 +168,26 @@ Dari pilihan-pilihan di bawah ini, manakah yang bukan merupakan struktur dari se
 * **Pointers**
 
 ## Quiz
+Dalam bahasa pemrograman Python, … berfungsi untuk memberikan nilai dari sebuah variabel. JAWABAN
+
+* Whitespace
+* Operators
+* **Literals**
+* Pointers
+* Assignment
 
 # 2. Python Variables & Data Types
 ## Python Variabel
+Setelah mengetahui konsep sederhana dari sebuah variabel, aku diminta mencoba mendeklarasikan beberapa variabel dalam bentuk teks ataupun bilangan dan melakukan operasi yang melibatkan sekumpulan variabel. 
+
+Pada bagian ini, aku akan mengkaji variabel dan tipe data secara lebih detail. Pada pertemuan sebelumnya aku berhasil mendeklarasikan variabel dengan menggunakan ekspresi seperti:
+
+![image](https://user-images.githubusercontent.com/36031213/162882939-7bb17375-7842-4dfa-ac57-a8c2af824578.png)
+
+Tips:
+Dalam mendeklarasikan sebuah variabel, berilah nama yang mewakili isi dari variabel tersebut. Sebagai contoh :
+![image](https://user-images.githubusercontent.com/36031213/162882993-10c650be-d0e0-4e1c-9c51-9774430b873b.png)
+
 ## Aturan Penamaan Python Variabel
 ## Quiz
 ## Quiz
