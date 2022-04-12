@@ -241,8 +241,14 @@ Aku kembali berkutat di depan layar laptop.
 
 > ![image](https://user-images.githubusercontent.com/36031213/162913941-af47f55c-24d7-4023-98c1-d60c183c66fc.png)
 
-
 ## Tugas Praktek
+Setelah selesai menghitung jumlah kemunculan kata, aku mencoba berpikir dari sudut pandang si pemilik majalah. Kalau aku jadi mereka, tentunya aku juga ingin tahu apakah kata yang muncul itu bermuatan positif atau tidak. Nah ini!
+
+Tugas:
+Dengan cepat, aku mendeklarasikan daftar bernama kata_positif yang berisi nuansa kata positif untuk menghitung jumlah kemunculan kata_positif bagi tiap artikel jeruk dan salak, seperti ini:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162914207-1a080af1-9db8-4305-ac3f-0ce1ee19f1b2.png)
+
 
 # 3. Functions
 ## Apa Itu Fungrions?
