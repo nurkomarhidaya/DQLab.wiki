@@ -72,6 +72,8 @@ Aku juga mempelajari fitur yang dapat digunakan untuk melakukan manipulasi data 
 > ![image](https://user-images.githubusercontent.com/36031213/162904226-07ee51eb-fa63-45be-8818-7cd81f3f7958.png)
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162904372-49273084-799d-4a72-95c1-a5d92adfaf86.png)
+
 ## Set Manipulation - Part 1
 ## Set Manipulation - Part 2
 ## Quiz
