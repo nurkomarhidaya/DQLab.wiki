@@ -299,6 +299,8 @@ Sekarang aku diberikan tugas untuk menerapkan variasi tipe data tuple dengan men
 * Petunjuk 3: **Input kembali** data **Januari sampai dengan April** ke dalam _contoh_tuple_
 * Petunjuk 4: Rubah Elemen pertama dalam _contoh_tuple_ menjadi _'Desember'_
 
+> ![image](https://user-images.githubusercontent.com/36031213/162885454-c9a340da-c272-4fd6-b3ac-3180ebda5d3d.png)
+
 ## Set Type
 ## Mapping Type
 ## Tugas Praktek
