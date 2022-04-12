@@ -428,6 +428,7 @@ Aku mengetikkan potongan kode berikut dalam _live code editor_:
 
 > ![image](https://user-images.githubusercontent.com/36031213/162922287-0b528e72-bc8b-45bf-96e2-b4236811dbfc.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162922441-e1122b8d-ddbc-4663-a687-353ce5267e52.png)
 
 
 ## Fungsi dalam Library Matematika Part 2
