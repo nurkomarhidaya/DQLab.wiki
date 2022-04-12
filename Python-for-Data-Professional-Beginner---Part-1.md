@@ -607,4 +607,15 @@ Aku menyambar ponsel di meja dan membuka pesan singkat dari paman tempo hari yan
 > ![image](https://user-images.githubusercontent.com/36031213/162896951-16b51bf7-ebfc-4964-bc1a-5856968ef305.png)
 
 ## Hasil Belajarku
+Wah senangnya! Aku telah berhasil menyelesaikan pelajaran Python pertamaku, Python for Data Professional Beginner - Part 1.
+Dari materi yang telah aku pelajari dan praktekkan, aku telah mempelajari:
+
+* Alasan Python secara luas digunakan dalam komputasi saintifik, web, ranah data (data domain).
+* Konstruksi dari struktur bahasa pemrograman Python.
+* Teknik mempraktekkan penggunaan tipe data pada Python.
+* Teknik mempraktekkan penggunaan jenis-jenis operator pada Python.
+* Teknik mempraktekkan penggunaan pengkondisian untuk pengambilan keputusan dan perulangan pada Python.
+* Program Python untuk penyelesaian kasus bisnis sederhana.
+
 ## Journey Belajar
+> ![image](https://user-images.githubusercontent.com/36031213/162897238-1e28c861-c5cb-423f-b0b6-ae32312d1506.png)
