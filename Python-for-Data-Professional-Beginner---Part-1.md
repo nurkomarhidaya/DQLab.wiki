@@ -368,6 +368,15 @@ Setelah berhasil merepresentasikan setiap barang ke dalam tipe data dictionary d
 > ![image](https://user-images.githubusercontent.com/36031213/162887402-c4a4a2cc-1d3c-4e25-8a3b-ea30461f6c84.png)
 
 ## Tugas Praktek
+Dengan data yang aku miliki, aku bisa menghitung total harga jual dengan potongan harga beserta pajak sebesar 10% dari nilai jual.
+Untungnya Senja memberikan beberapa tips untuk menyelesaikan tugas ini:
+1. Tips 1. # Data yang dinyatakan ke dalam dictionary
+1. Tips 2. # Hitung harga masing-masing data setelah dikurangi diskon
+1. Tips 3. # Hitung harga total
+1. Tips 4. # Hitung harga kena pajak
+1. Tips 5. # Cetak total_harga + total_pajak
+
+> ![image](https://user-images.githubusercontent.com/36031213/162887522-8457edd3-b7fd-4b62-8a5d-4916ef47bc19.png)
 
 # 3. Python Operators
 ## Pendahuluan
