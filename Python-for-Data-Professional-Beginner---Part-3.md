@@ -256,9 +256,19 @@ Pada bagian pertama aku telah mempelajari bagaimana child class mewarisi fungsi/
 Tugas:
 Aku mencoba contoh berikut dengan Live Code Editor
 
-![image](https://user-images.githubusercontent.com/36031213/162938365-b2bb2ea4-c29f-4135-914f-5ab8b03f0906.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162938365-b2bb2ea4-c29f-4135-914f-5ab8b03f0906.png)
 
-![image](https://user-images.githubusercontent.com/36031213/162938429-7c18b4ec-25d0-4319-84dd-182a1ff64bd1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162938429-7c18b4ec-25d0-4319-84dd-182a1ff64bd1.png)
+
+Fungsi lembur pada objek aksara sebagai bagian dari class AnalisData akan menambahkan total_pendapatan milik objek sebesar 250000 mengikuti insentif_lembur milik class Karyawan
+
+> ![image](https://user-images.githubusercontent.com/36031213/162938605-e061bed9-43be-4a72-ab16-30d0617419cb.png)
+
+Selanjutnya,
+
+fungsi lembur pada objek senja sebagai bagian dari class IlmuwanData akan menambahkan total_pendapatan milik objek sebesar 500000 dikarenakan class IlmuwanData telah mendefinisikan kembali nilai insentif lembur menjadi 500000
+
+> ![image](https://user-images.githubusercontent.com/36031213/162938677-72956c1e-7c80-4bd1-a6e2-8b318cdc2bc9.png)
 
 
 ## Quiz
