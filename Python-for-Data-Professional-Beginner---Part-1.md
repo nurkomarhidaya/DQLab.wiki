@@ -94,8 +94,32 @@ Adapun operator yang lain selain operator + adalah sebagai berikut.
 2. Operator * yang berfungsi sebagai operator perkalian, dan
 3. Operator ** untuk pemangkatan
 
-
 ## Tugas Peraktek
+
+Aku diminta untuk mencoba mempraktekkan tutorial yang diajarkan untuk memahami struktur bahasa pemrograman Python.
+Ketik Syntax berikut pada Live Code Editor:
+
+`# Statement`
+
+`print("Belajar Python menyenangkan") `
+
+`print("Halo Dunia")`
+
+`print("Hello World!")`
+
+`# Variables & Literals`
+
+`bilangan1 = 5`
+
+`bilangan2 = 10`
+
+`kalimat1 = "Belajar Bahasa Python"`
+
+`# Operators`
+
+`print (bilangan1+bilangan2)`
+
+
 ## Tugas Peraktek
 ## Struktur Program Python - Part2
 ## Quiz
