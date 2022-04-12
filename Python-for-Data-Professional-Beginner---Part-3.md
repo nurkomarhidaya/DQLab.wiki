@@ -88,9 +88,23 @@ Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep
 
 > ![image](https://user-images.githubusercontent.com/36031213/162930688-63a8b135-ec4c-4765-829b-875c35c6d76a.png)
 
-
-
 ## Class dan Objek dalam Python - Part 4
+Pada bagian sebelumnya aku telah mempelajari contoh deklarasi class Karyawan; nama, usia dan pendapatan karyawan adalah contoh dari konsep instance attribute. Hal ini dikarenakan setiap karyawan tentunya dapat memiliki nama, usia dan pendapatan yang berbeda.
+
+Tugas: 
+Untuk merepresentasikan instance attribute milik Aksara, aku mengetik potongan kode berikut pada live code editor:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162930994-19c68dcc-52ed-4fc3-9831-db19d9ec1266.png)
+
+Selanjutnya, untuk merepresentasikan instance attribute milik Senja, aku mengetik potongan kode berikut pada live code editor:
+
+> ![image](https://user-images.githubusercontent.com/36031213/162931069-95766866-df87-4cd4-a6ca-a6237a45666d.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162931143-8e793384-1151-4184-a502-bf5be729c6f0.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162931267-0da7c336-2950-4609-a791-6bba8fc612fb.png)
+
+
 ## Quiz
 ## Quiz
 ## Behavior pada Class
