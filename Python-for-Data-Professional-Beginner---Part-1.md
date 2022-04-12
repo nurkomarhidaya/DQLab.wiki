@@ -119,8 +119,20 @@ Ketik Syntax berikut pada Live Code Editor:
 
 `10. print (bilangan1+bilangan2)`
 
+## Tugas Peraktek
+Tantangan belum berakhir. Aku diminta untuk membuat program pengurangan sederhana dengan Python.
+Deklarasi variable bilangan1 dengan 20, dan bilangan2 dengan 10 dan tampilkan hasil pengurangan bilangan1 & bilangan 2
+
+`bilangan1 = 20`
+
+`bilangan2 = 10`
+
+`print(bilangan1 - bilangan2)`
 
 ## Tugas Peraktek
+1. Aku diminta menghitung **harga_setelah_potongan** dan **harga_final. harga_final** diperoleh dengan mengalikan **harga_setelah_potongan** dengan angka 1.1 karena PPN sebesar 10% (100% + 10% = 110% atau 1.1)
+2. Aku menggunakan **variabel harga_asli dengan nilai 20000** dan **variabel potongan dengan nilai 2000**.
+
 ## Struktur Program Python - Part2
 ## Quiz
 ## Quiz
