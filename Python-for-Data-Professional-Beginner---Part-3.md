@@ -162,9 +162,23 @@ Lengkapi class Karyawan dan class Perusahaan menggunakan potongan kode pada Live
 
 https://codeshare.io/xvdrej
 
-
 # 3. Encapsulation & Inheritance
 ## Encapsulation pada Python - Part 1
+Praktik tadi yang dibantu Senja, membuatku lebih percaya diri untuk lanjut ke materi selanjutnya mengenai “Encapsulation & Inheritance”. Ini apa lagi yah? Aku membolak-balik halaman modul materi ini. Aku bersemangat untuk memulai!
+
+**Enkapsulasi (Encapsulation)** adalah sebuah teknik dalam OOP yang mengizinkan aku untuk menyembunyikan detil dari sebuah atribut dalam sebuah class. Pada contoh-contoh sebelumnya, setiap atribut dan fungsi yang telah aku definisikan belum menggunakan konsep enkapsulasi, yang mengartikan bahwa setiap atribut dan fungsi dapat diakses di luar class.
+
+Pada potongan kode yang sebelumnya aku tuliskan,
+> ![image](https://user-images.githubusercontent.com/36031213/162933505-cb8af630-1ebb-46e0-afb1-f55f18ccb6a2.png)
+
+Aku dapat mengakses setiap atribut milik class Karyawan secara langsung di luar scope milik class Karyawan. Sebagai contoh,
+
+> ![image](https://user-images.githubusercontent.com/36031213/162933615-86cff598-0bb4-40e1-addf-1032cff324c1.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162933658-1d88cdc2-1eec-428e-8958-ff9c1c23dacb.png)
+
+
+
 ## Encapsulation pada Python - Part 2
 ## Quiz
 ## Quiz
