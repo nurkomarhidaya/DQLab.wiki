@@ -23,6 +23,8 @@ Kemudian, untuk mengakses elemen dari belakang pada suatu list/tuple, aku juga d
 
 > ![image](https://user-images.githubusercontent.com/36031213/162901232-dcb44a97-7a5f-4cc9-88a8-b45b284f4e39.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162901378-1f85e99f-ae46-4589-b3c8-41d7f91e2252.png)
+
 
 ## Mengakses List dan Tuple - Part 2
 ## Menggabungan Dua atau lebig List atau Tuple
