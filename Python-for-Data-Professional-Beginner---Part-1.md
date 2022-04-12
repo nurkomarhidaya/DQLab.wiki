@@ -15,5 +15,20 @@
 ## Quiz
 
 # 2. Python Variables & Data Types
+## Python Variabel
+## Aturan Penamaan Python Variabel
+## Quiz
+## Quiz
+## Tipe Data Dasar : Null, Boolean, Numeric dan Text
+## Quiz
+## Quiz
+## Sequence Type - Part 1
+## Sequence Type - Part 2
+## Set Type
+## Mapping Type
+## Tugas Praktek
+## Tugas Praktek
+## Tugas Praktek
+
 # 3. Python Operators
 # 4. Mini Quiz
