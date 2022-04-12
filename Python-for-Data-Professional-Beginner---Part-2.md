@@ -62,6 +62,8 @@ Ketikkanlah kode yang diberikan pada contoh penggunaan di live code editor.
 > ![image](https://user-images.githubusercontent.com/36031213/162903760-4529ada7-657b-406c-9f8e-71955a0dc2cd.png)
 > ![image](https://user-images.githubusercontent.com/36031213/162903822-cc888e42-983f-4a79-ad92-b3acd744458d.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162903952-9b705429-6b0b-49e1-8e58-f4c38c291d66.png)
+
 
 
 ## Tuple Manipulation
