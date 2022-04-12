@@ -388,8 +388,13 @@ Untuk menuliskan isi dari suatu berkas, aku dapat menggunakan fungsi _write()_ a
 
 > ![image](https://user-images.githubusercontent.com/36031213/162920640-cc58a1ba-15e4-42e4-8d74-753b85d076c7.png)
 
-
 ## Menulis Berkas Teks - Part 2
+
+> ![image](https://user-images.githubusercontent.com/36031213/162920798-7f2acf8d-deab-4d97-ae22-05b2cee2748f.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162920868-c5301775-66fc-41f0-8912-f4442e69f7ea.png)
+
+
 ## Quiz
 ## Quiz
 ## Library Matematika pada Python
