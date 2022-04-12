@@ -401,9 +401,23 @@ Untuk menuliskan isi dari suatu berkas, aku dapat menggunakan fungsi _write()_ a
 ## Quiz
 ![image](https://user-images.githubusercontent.com/36031213/162921182-2d1841b7-0e64-4b97-b30f-09a30dbaac0e.png)
 
-
-
 ## Library Matematika pada Python
+Salah satu keunikan Python adalah library yang dimilikinya karena dapat di-extend dengan library yang didefinisikan oleh pengguna Python, selain dari _library_ bawaan _(built-in)_ yang dimilikinya. Untuk membuat _library_ yang didefinisikan oleh pengguna umumnya dilakukan dengan menggunakan teknik pemrograman berorientasi obyek _(object oriented programming)_.
+
+Tentunya secara dasar, Python tidak dapat digunakan untuk pengolahan data, komputasi saintifik, _machine learning_ dan bahkan sistem cerdas. Melalui pengembang _library_ tentunya aku memiliki akses ke keperluan atau bidang tersebut. Library ini dapat diinstal melalui command pip yang bersumber dari web _python package index_.
+
+Bagi yang pernah menggunakan Matlab pasti tahu ada toolbox tertentu misal untuk optimasi, pengolahan sinyal, dll. Jadi, toolbox di Matlab itu ekuivalen dengan library pada Python. Bahasa pemrograman lain seperti R, PHP, GO, Java, dsb tentu juga memiliki hal yang serupa.
+
+Untuk memanggil library pada python, aku dapat menggunakan _syntax_:
+
+> `import`
+
+adalah nama library yang akan diimport untuk dapat digunakan dalam kode program yang disusun, baik _library_ bawaan (built-in), _library_ yang tersedia ada di web _python package index_ atau dikembangkan sendiri.
+
+Python adalah salah satu bahasa yang paling diminati untuk pengolahan data secara matematis. Untuk menggunakan fungsi-fungsi matematis yang telah disediakan oleh bahasa Python, aku dapat melakukan proses import library math seperti pada potongan kode berikut:
+
+> `import math`
+
 ## Fungsi dalam Library Matematika Part 1
 ## Fungsi dalam Library Matematika Part 2
 ## Quiz
