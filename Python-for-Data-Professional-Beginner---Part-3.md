@@ -1,7 +1,31 @@
 # 1. Pengantar Object Oriented Programming
 ## Pengantar Object Oriented Programing
+Aku sudah sampai di modul ketiga pembelajaran Python. Kalau modul pertama aku masih bisa bilang lancar-lancar saja dan modul dua kian menantang, di modul ketiga ini aku masih belum punya gambaran.
+
+Kuintip judul pertama pembelajaran modul ketiga berisi “Pengantar Object Oriented Programming”, “Classes & Objects”, “Encapsulation”, hingga “Polymorphism”. Waduh! Nama makhluk apa semua itu?
+“Kok diintip aja? Lanjut dong,” celetuk Senja di sebelahku.
+“Hehehe, siap. Kalau enggak paham, nanya-nanya boleh dong?”
+“Silakan.”
+Nah, kalau ada yang siap membimbing bakal semangat nih. Aku mulai membuka isi modul ketiga ini.
+
 ## Apa itu Object Oriented Programing?
+Pemrograman Berbasis Objek (**Object Oriented Programming - OOP**) merupakan salah satu paradigma pemrograman yang cukup populer di antara paradigma-paradigma lainnya.
+
+Pada paradigma OOP, struktur dari sebuah program dikemas ke dalam sebuah objek yang memiliki serangkaian **properti (properties)** dan **fungsi (behaviours)**. Sebagai contoh, aku dapat merepresentasikan seorang karyawan ke dalam sebuah program melalui konsep OOP.
+
+Seorang karyawan dapat memiliki serangkaian properti seperti nama, usia, keahlian, dll. Kemudian, seorang karyawan juga dapat memiliki fungsi-fungsi seperti hadir ke kantor, absen, lembur, tugas dinas, dll.
+
 ## Konsep dalam Object Oriented Programing
+Sebagai salah satu bahasa pemrograman yang bersifat multi-purposive, Python juga mendukung paradigma **Object Oriented (OO)**.
+
+Konsep OO pada Python memiliki tujuan untuk menciptakan potongan-potongan kode yang bersifat reusable dan tidak redundan. Konsep ini dikenal dengan istilah konsep **DRY - Don’t Repeat Yourself** (berlawanan dengan konsep WET - Write Everything Twice).
+
+Dalam bahasa pemrograman Python, terdapat 3 konsep utama OO yaitu.
+
+1. **Encapsulation**: Menyembunyikan sebagian detail yang dimiliki oleh sebuah objek terhadap objek-objek lainnya.
+1. **Inheritance**: Menurunkan serangkaian fungsi-fungsi yang dimiliki oleh sebuah objek ke sebuah objek baru tanpa mengubah makna dari objek acuan yang digunakan.
+1. **Polymorphism**: Konsep untuk menggunakan fungsi-fungsi dengan nama/tujuan yang sama dengan cara yang berbeda.
+
 ## Quiz
 ## Quiz
 ## Quiz
