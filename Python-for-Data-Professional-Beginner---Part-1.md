@@ -403,6 +403,9 @@ Operator assignment digunakan untuk mendeklarasikan nilai secara langsung ke sua
 > ![image](https://user-images.githubusercontent.com/36031213/162888501-2834d9e3-6280-4248-aaa2-71d6d99dc96f.png)
 
 ## Comparison Operator
+**Operator comparison** dapat digunakan untuk membandingkan dua buah nilai, berikut merupakan contoh-contoh operator komparasi.
+> ![image](https://user-images.githubusercontent.com/36031213/162888651-0080051e-8c15-4e00-9ce1-f7bee1053ec0.png)
+
 ## Logical Operator
 ## Quiz
 ## Quiz
