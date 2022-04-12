@@ -189,6 +189,15 @@ Dalam mendeklarasikan sebuah variabel, berilah nama yang mewakili isi dari varia
 ![image](https://user-images.githubusercontent.com/36031213/162882993-10c650be-d0e0-4e1c-9c51-9774430b873b.png)
 
 ## Aturan Penamaan Python Variabel
+
+Penamaan suatu variabel pada python dapat dikatakan valid selama memenuhi aturan-aturan berikut:
+1. Nama dari sebuah variabel harus dimulai dengan huruf (a-z, A-Z) atau karakter garis bawah underscore (_) dan tidak dapat dimulai dengan angka (0-9).
+2. Variabel hanya boleh mengandung karakter alfabet, bilangan dan underscore (a-z, A-Z, 0-9, _)
+3. Variabel bersifat case-sensitive yang mengartikan bahwa variabel TINGGI, tinggi, dan Tinggi merujuk pada tiga variabel berbeda.
+
+Selain dapat mendeklarasikan nilai dari suatu variabel secara baris per baris, aku juga dapat mendeklarasikan beberapa variabel dalam satu baris dengan menggunakan ekspresi seperti:
+![image](https://user-images.githubusercontent.com/36031213/162883310-400e8848-644b-4280-9eab-acb29f6db177.png)
+
 ## Quiz
 ## Quiz
 ## Tipe Data Dasar : Null, Boolean, Numeric dan Text
