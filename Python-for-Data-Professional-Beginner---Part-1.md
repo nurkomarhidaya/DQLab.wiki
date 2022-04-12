@@ -455,6 +455,12 @@ Dalam bahasa pemrograman Python, tabel berikut mencakup nilai prioritas dan arah
 Dari tabel di atas, dapat terlihat bahwa tanda () memiliki nilai prioritas yang paling tinggi. Hal itu menandakan jika di dalam suatu statemen yang melibatkan beberapa operator secara sekaligus, setiap operasi yang berada di dalam tanda () akan dikerjakan terlebih dahulu.
 Kemudian, jika terdapat beberapa operasi dalam tanda (), tanda kurung yang berada di sebelah paling kiri akan dikerjakan terlebih dahulu dikarenakan arah pengerjaan dari tanda () adalah dari kiri ke kanan.
 
+Sebagai contoh, pada proses deklarasi variabel nilai di bawah ini.
+> ![image](https://user-images.githubusercontent.com/36031213/162890316-4ccb3635-7409-477f-b8cd-70ceb18b8df3.png)
+
+Dari contoh di atas, meskipun operator perkalian (*) memiliki nilai prioritas yang lebih tinggi dari operator pengurangan (-), tanda () akan membuat Python mengerjakan bagian pengurangan terlebih dahulu, sebelum akhirnya mengalikan hasil pengurangan dengan bilangan 100.
+> ![image](https://user-images.githubusercontent.com/36031213/162890357-b6c6f26c-8ff8-4a5c-a0cd-1b63a3dae97d.png)
+
 
 ## Quiz
 ## Tugas Praktek
