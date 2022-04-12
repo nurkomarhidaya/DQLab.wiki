@@ -363,8 +363,10 @@ Aku pun mulai mendeklarasikan variabel sepatu, baju, dan celana untuk menampung 
 
 > ![image](https://user-images.githubusercontent.com/36031213/162887244-1838c2fb-618d-48a3-ac8e-32c1baee1f1c.png)
 
-
 ## Tugas Praktek
+Setelah berhasil merepresentasikan setiap barang ke dalam tipe data dictionary dengan variabel _nama, harga_, dan _diskon_, langkahku selanjutnya adalah: mendeklarasikan list dengan nama _daftar_belanja _yang berisi data _sepatu_, _baju_, dan _celana_.
+> ![image](https://user-images.githubusercontent.com/36031213/162887402-c4a4a2cc-1d3c-4e25-8a3b-ea30461f6c84.png)
+
 ## Tugas Praktek
 
 # 3. Python Operators
