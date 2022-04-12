@@ -484,6 +484,7 @@ Dalam menuliskan serangkaian aksi (<**do_action_1**>, ... , <**do_action_n**>) d
 ## Python Conditioning for Decision - Part 2
 Aku mempelajari kode yang diberikan Senja dan coba mempraktekkannya ke dalam live code editor:
 > ![image](https://user-images.githubusercontent.com/36031213/162891193-fb5a3312-0c49-4a6d-9915-d4aeeb3234c3.png)
+
 Kemudian, untuk melengkapi sebuah statement if, aku bisa menambahkan satu ataupun lebih statemen desisi elif, untuk melakukan pengecekan kondisi lainnya, saat kondisi dalam statement if atau elif di atasnya tidak terpenuhi.
 
 ### Tugas:
