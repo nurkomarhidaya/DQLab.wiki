@@ -206,11 +206,12 @@ akan menyebabkan error yang menyatakan bahwa objek Karyawan tidak memiliki atrib
 
 > ![image](https://user-images.githubusercontent.com/36031213/162934688-ec2ff509-e017-41c8-8b38-79afbd7abf5a.png)
 
-
-
+## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162935106-895e739c-b74d-4a91-8111-bc4638f80164.png)
 
 ## Quiz
-## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162935328-dfd2cf80-7cb6-4e66-8752-e342d638b6ee.png)
+
 ## Inheritance pada Python - Part 1
 ## Inheritance pada Python - Part 2
 ## Quiz
