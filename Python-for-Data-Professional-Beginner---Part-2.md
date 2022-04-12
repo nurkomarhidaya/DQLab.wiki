@@ -51,6 +51,8 @@ Untuk memanipulasi tipe data list, aku dapat menggunakan sekumpulan fitur yang t
 > ![image](https://user-images.githubusercontent.com/36031213/162903169-368ac55b-f511-4849-b784-f71d1160c02a.png)
 > ![image](https://user-images.githubusercontent.com/36031213/162903208-32978e61-9613-4a2a-9f60-434886133076.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162903445-e8c86fbb-e9b4-4325-93a4-4a5141d5782e.png)
+
 
 
 ## List Manipulation - Part 2
