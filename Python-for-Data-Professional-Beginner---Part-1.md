@@ -99,25 +99,25 @@ Adapun operator yang lain selain operator + adalah sebagai berikut.
 Aku diminta untuk mencoba mempraktekkan tutorial yang diajarkan untuk memahami struktur bahasa pemrograman Python.
 Ketik Syntax berikut pada Live Code Editor:
 
-`# Statement`
+`1. # Statement`
 
-`print("Belajar Python menyenangkan") `
+`2. print("Belajar Python menyenangkan") `
 
-`print("Halo Dunia")`
+`3. print("Halo Dunia")`
 
-`print("Hello World!")`
+`4. print("Hello World!")`
 
-`# Variables & Literals`
+`5. # Variables & Literals`
 
-`bilangan1 = 5`
+`6. bilangan1 = 5`
 
-`bilangan2 = 10`
+`7. bilangan2 = 10`
 
-`kalimat1 = "Belajar Bahasa Python"`
+`8. kalimat1 = "Belajar Bahasa Python"`
 
-`# Operators`
+`9. # Operators`
 
-`print (bilangan1+bilangan2)`
+`10. print (bilangan1+bilangan2)`
 
 
 ## Tugas Peraktek
