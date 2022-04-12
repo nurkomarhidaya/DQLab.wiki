@@ -167,6 +167,15 @@ Aku mengikuti contoh yang diberikan dengan mengetik syntax pada live code editor
 > ![image](https://user-images.githubusercontent.com/36031213/162911042-ba6b2264-8f9e-4586-a4e4-1f7dd54163d5.png)
 
 ## Operator "+" untuk Tipe Data String
+Setelah aku mempelajari String Manipulation, sekarang aku beralih ke Operator +. Operator + pada dua string akan secara otomatis menggabungkan kedua string tersebut. Operator + juga dapat digunakan untuk menambahkan beberapa string secara bersamaan.
+
+Aku mengikuti contoh yang diberikan dengan mengetik syntax pada **live code editor** untuk memahami bagaimana Operation + bekerja pada Python.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162911248-98ac288c-73d2-4081-b9a8-029eae6789c3.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162911311-4dd6552e-c631-4120-98ea-2d1af76d4ae0.png)
+
+
 ## Menghilangkan Spasi di Awal dan/atau di Akhir
 ## Merubah Caps pada String
 ## Pemecahan, Penggabungan, dan Penggantian String
