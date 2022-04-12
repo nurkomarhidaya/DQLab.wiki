@@ -282,6 +282,24 @@ https://codeshare.io/Rby9OV
 
 # 4. Polymorphism & Overloading
 ## Polymorphism pada Python - Part 1
+Selain dapat mendefinisikan ulang nilai dari atribut yang diwarisi oleh parent class seperti pada contoh di atas, aku juga dapat juga dapat mendefinisikan ulang fungsi yang telah diwarisi oleh parent class.
+
+Saat aku mendefinisikan kembali fungsi yang telah diwarisi oleh parent class, secara tidak langsung aku telah menerapkan salah satu mekanisme yang secara khusus pada paradigma OO disebut dengan istilah **polymorphism**.
+
+Tugas:
+Aku menerapkan Polymorphism dengan mengetik potongan kode berikut pada Live Code Edito
+
+> ![image](https://user-images.githubusercontent.com/36031213/162939744-79749030-b019-4464-8176-7cdeb58daeba.png)
+
+Aku melakukan pemanggilan konstruktur class Karyawan, menerapkan polymorphism dengan mendefinisikan kembali fungsi lembur() pada AnalisData, dan menambahkan 10% tambahan pendapatan pada class AnalisData
+
+> ![image](https://user-images.githubusercontent.com/36031213/162939823-ca726535-c55e-434d-9fd9-f949b854d54b.png)
+
+fungsi **lembur()** pada objek **aksara **sebagai bagian dari **class AnalisData** akan menambahkan **total_pendapatan** milik objek sebesar 850000 (10% dari pendapatannya) mengikuti definisi dari fungsi **lembur()** pada class AnalisData
+
+> ![image](https://user-images.githubusercontent.com/36031213/162940050-7517e24d-7c1d-46df-8183-9802f8d7855e.png)
+
+
 ## Polymorphism pada Python - Part 2
 ## Tugas Praktek
 ## Tugas Praktek
