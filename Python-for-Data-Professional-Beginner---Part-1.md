@@ -47,4 +47,19 @@
 ## Quiz
 ## Tugas Praktek
 
-# 4. Mini Quiz
+# 4. Pythons Conditioning & Looping
+## Python Conditioning for Decision - Part 1
+## Python Conditioning for Decision - Part 2
+## Python Conditioning for Decision - Part 3
+## Tugas Praktek
+## Tugas Praktek
+## Python Primitive Loop Control
+## Python while loops - part1
+## Python while loops - part2
+## Python while loops - part3
+## Python for loops - Part1
+## Python for loops - Part2
+## Python for loops - Part3
+## Tugas Praktek
+
+# 5. Mini Quiz
