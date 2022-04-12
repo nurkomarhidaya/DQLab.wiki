@@ -349,6 +349,11 @@ Potongan kode di atas adalah contoh pendeklarasian dari tipe data dictionary. Ke
 Dengan mencoba potongan code ini pada live code editor, maka aku akan mendapatkan output: 
 > ![image](https://user-images.githubusercontent.com/36031213/162886940-c78aedbf-dd08-43a7-9c09-0ccc96b3890e.png)
 
+Untuk mengakses elemen dari sebuah dictionary, aku hanya perlu menspesifikasikan kata kunci yang terdapat dalam dictionary tersebut.
+Tugas:
+Menggunakan tipe data mapping, aku diminta Senja untuk menampilkan nama & pekerjaan John Doe, seorang Programmer.
+> ![image](https://user-images.githubusercontent.com/36031213/162887062-1c4f8314-22ae-4643-aff3-9ba43050094a.png)
+
 
 ## Tugas Praktek
 ## Tugas Praktek
