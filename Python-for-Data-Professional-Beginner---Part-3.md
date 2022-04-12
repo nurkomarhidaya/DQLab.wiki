@@ -18,5 +18,14 @@
 ## Tugas Praktek
 
 # 3. Encapsulation & Inheritance
+## Encapsulation pada Python - Part 1
+## Encapsulation pada Python - Part 2
+## Quiz
+## Quiz
+## Inheritance pada Python - Part 1
+## Inheritance pada Python - Part 2
+## Quiz
+## Quiz
+
 # 4. Polymorphism & Overloading
 # 5. Mini Quiz
