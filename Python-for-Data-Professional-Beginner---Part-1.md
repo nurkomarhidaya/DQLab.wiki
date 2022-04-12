@@ -199,7 +199,23 @@ Selain dapat mendeklarasikan nilai dari suatu variabel secara baris per baris, a
 ![image](https://user-images.githubusercontent.com/36031213/162883310-400e8848-644b-4280-9eab-acb29f6db177.png)
 
 ## Quiz
+Temukan satu contoh pendeklarasian variabel yang tidak valid dari lima pilihan berikut. JAWABAN
+
+* x = 10
+* x, y, z = True, 1, 4.0
+* x, y, z = 3, 3.0, True
+* **2x = 80**
+* x, y, z = False, True, True
+
 ## Quiz
+Temukan salah satu nama variabel yang tidak valid dari lima pilihan berikut : JAWABAN
+
+* _TinggiBadan
+* _1unit_
+* tinggi_badan
+* tinggi__badan
+* **Tinggi-badan**
+
 ## Tipe Data Dasar : Null, Boolean, Numeric dan Text
 ## Quiz
 ## Quiz
