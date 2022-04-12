@@ -397,7 +397,11 @@ Operator assignment digunakan untuk mendeklarasikan nilai secara langsung ke sua
 ![image](https://user-images.githubusercontent.com/36031213/162888311-1674ec62-95e6-4745-924b-0df59a6b28a4.png)
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162888440-c9e86976-bf1f-41f8-859d-10463eb70317.png)
+
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162888501-2834d9e3-6280-4248-aaa2-71d6d99dc96f.png)
+
 ## Comparison Operator
 ## Logical Operator
 ## Quiz
