@@ -104,10 +104,43 @@ Selanjutnya, untuk merepresentasikan instance attribute milik Senja, aku mengeti
 
 > ![image](https://user-images.githubusercontent.com/36031213/162931267-0da7c336-2950-4609-a791-6bba8fc612fb.png)
 
+## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162931554-387cd84b-b619-45fc-88f1-a7b6c4b32ddb.png)
 
 ## Quiz
-## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162931643-2d6d83fe-1e26-4c5d-a334-2ffe134b1d50.png)
+
 ## Behavior pada Class
+Selain dapat mendefinisikan atribut, dalam sebuah class, aku diperbolehkan untuk mendefinisikan fungsi-fungsi (behavior) dari sebuah class.
+
+Dari potongan kode yang telah aku gunakan, aku dapat menambahkan fungsi-fungsi berkaitan dengan class Karyawan. Sebagai contoh, seorang karyawan tentunya mungkin saja memiliki pendapatan tambahan berdasarkan banyaknya kerja lembur dan jumlah proyek yang telah diselesaikan.
+
+Tugas:
+Untuk menghitung pendapatan tambahan dari jumlah kerja lembur  dan jumlah proyek yang diselesaikan oleh seorang karyawan dan mengakses pendapatan total dari seorang karyawan, aku dapat menuliskan potongan kode berikut
+
+![image](https://user-images.githubusercontent.com/36031213/162931836-768f9d63-8bb6-4c01-a7a1-68a2a9d3e616.png)
+
+untuk menambahkan pendapatan lembur diriku, aku dapat menggunakan fungsi lembur() pada objek aksara.
+
+![image](https://user-images.githubusercontent.com/36031213/162931906-54f14f7e-8d64-4c8b-a61a-572eef39d1b3.png)
+
+untuk menambahkan pendapatan tambahan proyek pada senja, aku dapat mengakses fungsi tambahan_proyek() pada objek senja
+
+![image](https://user-images.githubusercontent.com/36031213/162932023-c87f1463-ddd6-46b2-9c23-bb62ace6257c.png)
+
+Selanjutnya, aku dapat menghitung total pendapatanku dan Senja
+
+![image](https://user-images.githubusercontent.com/36031213/162932101-b80b9348-3e61-462d-bff0-a825cd12e745.png)
+
+Layaknya proses pendefinisian fungsi pada Python, fungsi-fungsi dalam sebuah class juga dapat memiliki parameter (seperti fungsi tambahan_proyek dalam contoh) ataupun mengembalikan sebuah nilai (seperti fungsi total_pendapatan dalam contoh)
+
+
+
+
+
+
+
+
 ## Tugas Praktek
 ## Tugas Praktek
 
