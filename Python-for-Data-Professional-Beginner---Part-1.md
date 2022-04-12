@@ -535,9 +535,19 @@ Tolong masukkan variabel keterangan waktu tersebut di kodemu. Lalu, diatur denga
 “Oh, oke. Paham,” sahutku sembari merevisi. Saran yang bagus, kedepannya aku harus berpikir kritis.
 > ![image](https://user-images.githubusercontent.com/36031213/162892520-31153318-a51d-4770-aab6-137c188e5033.png)
 
-
 ## Python Primitive Loop Control
+Loop Control merupakan salah satu fitur yang mengizinkan penggunanya untuk melakukan serangkaian aksi, selama suatu kondisi yang telah ditetapkan bernilai benar. Dalam Python, terdapat dua bentuk primitif dari loop kontrol (struktur pengulangan), yaitu
+* **while**loops
+* **for**loops
+ 
 ## Python while loops - part1
+Pertama-tama aku mempelajari struktur kontrol **while loops** menggunakan contoh berikut:
+> ![image](https://user-images.githubusercontent.com/36031213/162892777-7be0363f-0146-4773-8763-05de0cc2bb58.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162892878-9c0743ea-b679-464f-8dc4-e2e9bea17a95.png)
+
+Dari tugas di atas, aku belajar bahwa statemen **while** akan terus menjalankan aksi di dalamnya, selama kondisi yang dituliskan di samping kanan statemen **while** terus terpenuhi. Melalui penambahan nilai i sebagai salah satu aksi dalam statemen **while**, saat nilai i = 4, kondisi dari statemen **while** tidak akan terpenuhi dan eksekusi program akan dilanjutkan ke perintah print(total_tagihan).
+
 ## Python while loops - part2
 ## Python while loops - part3
 ## Python for loops - Part1
