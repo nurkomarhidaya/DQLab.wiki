@@ -299,6 +299,9 @@ fungsi **lembur()** pada objek **aksara **sebagai bagian dari **class AnalisData
 
 > ![image](https://user-images.githubusercontent.com/36031213/162940050-7517e24d-7c1d-46df-8183-9802f8d7855e.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162940133-f9099090-dd73-4c04-9335-ee4e6e59da74.png)
+
+https://codeshare.io/MNy8nq
 
 ## Polymorphism pada Python - Part 2
 ## Tugas Praktek
