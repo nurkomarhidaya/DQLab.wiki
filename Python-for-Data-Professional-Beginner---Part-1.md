@@ -77,12 +77,15 @@ Setelah berhasil membuat program sederhana menggunakan Python, aku diminta Senja
 Dari situ aku paham sebuah program Python pada umumnya terdiri dari:
 
 1. Statements: Instruksi yang diberikan secara baris per baris untuk dijalankan oleh mesin. Contoh:
-![image](https://user-images.githubusercontent.com/36031213/162880504-c072c3f4-5132-4932-9aef-bd2a808ab684.png)
+![image](https://user-images.githubusercontent.com/36031213/162880609-60f1778f-d4a8-4b96-8dc8-b7fedf710f85.png)
 
 2. Variables: Lokasi penyimpanan yang dapat digunakan untuk menampung sebuah data atau informasi. Contoh: aku mempunyai variabel yang bernama bilangan1, bilangan2, dan kalimat1
+![image](https://user-images.githubusercontent.com/36031213/162880630-9c292f54-6968-4028-8fb6-66a059e6e988.png)
 
 3. Literals: Simbol-simbol yang dapat kita gunakan untuk mengisi suatu variabel. Pada kode yang telah dicontohkan di atas, angka 5 dan 10 serta 'Belajar Bahasa Python' disebut sebagai literal.
+
 4. Operators: Simbol-simbol yang dapat digunakan untuk mengubah nilai dari satu variabel dengan melibatkan satu atau lebih variabel dan literal. Contoh: Tanda + merupakan salah satu contoh operator. Dengan menggunakan tanda +, aku berhasil menambahkan isi dari bilangan1 dan bilangan2!
+![image](https://user-images.githubusercontent.com/36031213/162880653-6912b57e-0c56-4ffc-b81c-821d3e4fa699.png)
 
 Adapun operator yang lain selain operator + adalah sebagai berikut.
 1. Operator - yang berfungsi sebagai operator pengurangan,
