@@ -316,8 +316,10 @@ Bahasa Python mengizinkan aku untuk memberikan suatu nilai default terkait denga
 
 > ![image](https://user-images.githubusercontent.com/36031213/162917458-31bf016a-0dd6-49b4-93c1-43e63b8ef7ef.png)
 
-
 ## Tugas Praktek
+> ![image](https://user-images.githubusercontent.com/36031213/162917592-59640223-1bc3-4091-9c16-12cdf49e1f2c.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162917635-a70e5abc-3b8e-4ca5-9d33-78a9290e5b15.png)
 
 
 # 4. Manipulasi Berkas Teks dan Library Matematika pada Python
