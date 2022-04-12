@@ -87,6 +87,7 @@ Dari situ aku paham sebuah program Python pada umumnya terdiri dari:
 4. **Operators**: Simbol-simbol yang dapat digunakan untuk mengubah nilai dari satu variabel dengan melibatkan satu atau lebih variabel dan literal. Contoh: Tanda + merupakan salah satu contoh operator. Dengan menggunakan tanda +, aku berhasil menambahkan isi dari bilangan1 dan bilangan2!
 ![image](https://user-images.githubusercontent.com/36031213/162880653-6912b57e-0c56-4ffc-b81c-821d3e4fa699.png)
 
+
 Adapun operator yang lain selain operator + adalah sebagai berikut.
 1. Operator - yang berfungsi sebagai operator pengurangan,
 2. Operator * yang berfungsi sebagai operator perkalian, dan
