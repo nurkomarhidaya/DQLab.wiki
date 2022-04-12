@@ -220,21 +220,21 @@ Melalui konsep inheritance, sebuah class baru dapat memiliki atribut dan fungsi 
 Tugas:
 Definisikan class Karyawan pada Live Code Editor:
 
-![image](https://user-images.githubusercontent.com/36031213/162936852-73f6b1fa-416a-4955-bdbb-5491ce606bbe.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162936852-73f6b1fa-416a-4955-bdbb-5491ce606bbe.png)
 
 melakukan inheritance (menurunkan seluruh atribut dan fungsi dari class Karyawan) ke **class AnalisData**
 
-![image](https://user-images.githubusercontent.com/36031213/162937088-4f8bd90f-f8be-46fe-a140-8b2c132acc5d.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162937088-4f8bd90f-f8be-46fe-a140-8b2c132acc5d.png)
 
 objek AnalisData dapat mengakses fungsi lembur milik class Karyawan
 
-![image](https://user-images.githubusercontent.com/36031213/162937328-c3b90a36-ac1a-4793-9df0-3a0e3666dfde.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162937328-c3b90a36-ac1a-4793-9df0-3a0e3666dfde.png)
 
 Selanjutnya,
 
 objek IlmuwanData dapat mengakses fungsi tambahan_proyek milik class Karyawan
 
-![image](https://user-images.githubusercontent.com/36031213/162937522-2761224f-e7ad-4790-a661-3246fab22bd6.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162937522-2761224f-e7ad-4790-a661-3246fab22bd6.png)
 
 ### Penjelasan:
 Melalui potongan kode di atas, aku telah menerapkan konsep inheritance. Melalui konsep inheritance class AnalisData dan IlmuwanData akan memiliki setiap atribut dan fungsi yang dimiliki oleh class Karyawan (Hal ini dikarenakan seluruh atribut dan fungsi dari class Karyawan bersifat public).
@@ -244,6 +244,8 @@ Pada konsep inheritance, class AnalisData dan class IlmuwanData disebut sebagai 
 Suatu child class dapat mengakses atribut ataupun fungsi yang dimiliki oleh parent class dengan menggunakan fungsi super(). Pada contoh di atas, fungsi super() digunakan oleh child class (AnalisData dan IlmuwanData) untuk mengakses constructor yang dimiliki oleh parent class (Karyawan).
 
 **Catatan**: Sebenarnya, aku tidak perlu mendefinisikan kembali fungsi (termasuk constructor) ataupun properti yang memiliki public access modifier di sebuah child class. Python akan secara otomatis mewariskan seluruh fungsi dan properti dengan public access modifier ke sebuah child class. Contoh potongan kode di atas hanya diperkenankan untuk mencontohkan penggunaan fungsi super().
+
+> ![image](https://user-images.githubusercontent.com/36031213/162937853-1a3ffeef-ff8b-4918-b3a2-523ddba61da6.png)
 
 
 
