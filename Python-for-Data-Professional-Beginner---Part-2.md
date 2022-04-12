@@ -95,6 +95,8 @@ Ketikkan potongan kode yang diberikan pada Contoh Penggunaan pada live code edit
 > ![image](https://user-images.githubusercontent.com/36031213/162905238-8c040dbd-f4fc-420a-8475-35d50ade591e.png)
 > ![image](https://user-images.githubusercontent.com/36031213/162905295-4fb91517-3bea-4eb4-b2b9-e068792e917f.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162905526-0b84e95f-cbef-45c0-919d-c8168df8fdcd.png)
+
 
 
 ## Quiz
