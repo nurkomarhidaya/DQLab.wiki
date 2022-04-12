@@ -19,6 +19,10 @@ Seperti yang telah aku pelajari pada modul Python for Data Professional Beginner
 
 > ![image](https://user-images.githubusercontent.com/36031213/162901027-33bc3472-b1c8-4307-be06-ddd45f9bafcc.png)
 
+Kemudian, untuk mengakses elemen dari belakang pada suatu list/tuple, aku juga dapat menggunakan indeks negatif pada list/tuple
+
+> ![image](https://user-images.githubusercontent.com/36031213/162901232-dcb44a97-7a5f-4cc9-88a8-b45b284f4e39.png)
+
 
 ## Mengakses List dan Tuple - Part 2
 ## Menggabungan Dua atau lebig List atau Tuple
