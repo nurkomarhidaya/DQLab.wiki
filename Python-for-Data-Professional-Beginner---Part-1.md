@@ -45,6 +45,15 @@ Bahasa pemrograman Python, termasuk salah satu bahasa pemrograman yang mudah dim
 * Functional programming language
 
 ## Quiz
+Python diciptakan oleh … pada tahun …
+JAWABAN
+
+* Robert Kowalski, 1972
+* Dennis Ritchie, 1993
+* Rasmus Lerdof, 1994
+* **Guido van Rossum, 1991**
+* James Gosling, 1995
+
 ## Program Pertama "Hello Word"
 ## Program Pertamaku
 ## Struktur Program Python - Part1
