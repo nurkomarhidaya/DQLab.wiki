@@ -489,7 +489,10 @@ Kemudian, untuk melengkapi sebuah statement if, aku bisa menambahkan satu ataupu
 ### Tugas:
 Praktekkan kode berikut di live code editor pada baris setelah kode sebelumnya yang telah dibuat.
 > ![image](https://user-images.githubusercontent.com/36031213/162891307-18d59879-f992-44a2-a9aa-853f812ec511.png)
+
 ps: Aku juga bisa mengubah nilai x sehingga lebih mudah memahami statemen desisi mana yang akan dieksekusi oleh potongan kode yang telah aku jalankan.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162891439-60c94657-2095-4bee-83ff-68762d44ab31.png)
 
 ## Python Conditioning for Decision - Part 3
 ## Tugas Praktek
