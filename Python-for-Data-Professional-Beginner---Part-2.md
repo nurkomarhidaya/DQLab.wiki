@@ -32,6 +32,8 @@ Cara collections manipulation pertama yang akan aku pelajari adalah memotong (sl
 
 > ![image](https://user-images.githubusercontent.com/36031213/162901575-975ab2bb-daa4-40b8-a0af-28e598b8a10e.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/162901751-aa5d0bb5-9011-4fda-a88f-349edcabb7d2.png)
+
 
 ## Menggabungan Dua atau lebig List atau Tuple
 ## Quiz
