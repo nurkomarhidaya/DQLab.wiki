@@ -73,6 +73,23 @@ Sekarang aku diberikan tugas dari Senja untuk menampilkan kalimat â€œHalo Duniaâ
 `print("Riset Bahasa Python")`
 
 ## Struktur Program Python - Part1
+Setelah berhasil membuat program sederhana menggunakan Python, aku diminta Senja untuk belajar struktur dari sebuah program Python.
+Dari situ aku paham sebuah program Python pada umumnya terdiri dari:
+
+1. Statements: Instruksi yang diberikan secara baris per baris untuk dijalankan oleh mesin. Contoh:
+![image](https://user-images.githubusercontent.com/36031213/162880504-c072c3f4-5132-4932-9aef-bd2a808ab684.png)
+
+2. Variables: Lokasi penyimpanan yang dapat digunakan untuk menampung sebuah data atau informasi. Contoh: aku mempunyai variabel yang bernama bilangan1, bilangan2, dan kalimat1
+
+3. Literals: Simbol-simbol yang dapat kita gunakan untuk mengisi suatu variabel. Pada kode yang telah dicontohkan di atas, angka 5 dan 10 serta 'Belajar Bahasa Python' disebut sebagai literal.
+4. Operators: Simbol-simbol yang dapat digunakan untuk mengubah nilai dari satu variabel dengan melibatkan satu atau lebih variabel dan literal. Contoh: Tanda + merupakan salah satu contoh operator. Dengan menggunakan tanda +, aku berhasil menambahkan isi dari bilangan1 dan bilangan2!
+
+Adapun operator yang lain selain operator + adalah sebagai berikut.
+1. Operator - yang berfungsi sebagai operator pengurangan,
+2. Operator * yang berfungsi sebagai operator perkalian, dan
+3. Operator ** untuk pemangkatan
+
+
 ## Tugas Peraktek
 ## Tugas Peraktek
 ## Struktur Program Python - Part2
