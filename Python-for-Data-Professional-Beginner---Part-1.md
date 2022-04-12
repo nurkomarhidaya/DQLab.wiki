@@ -551,6 +551,11 @@ Dari tugas di atas, aku belajar bahwa statemen **while** akan terus menjalankan 
 > ![image](https://user-images.githubusercontent.com/36031213/162893090-62af4a07-25d8-4c21-bcaf-90ddfdbc3e18.png)
 
 ## Python while loops - part2
+Dalam sebuah struktur kontrol pengulangan, aku dapat menggunakan perintah _break_ untuk keluar dari struktur pengulangan dan perintah continue untuk melanjutkan proses pengulangan berikutnya
+
+> ![image](https://user-images.githubusercontent.com/36031213/162893247-f25d47db-0af0-4c3c-9875-045ab3d9b343.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162893298-a8cd66c7-6e76-4158-8876-76c7b4f79ce8.png)
+
 ## Python while loops - part3
 ## Python for loops - Part1
 ## Python for loops - Part2
