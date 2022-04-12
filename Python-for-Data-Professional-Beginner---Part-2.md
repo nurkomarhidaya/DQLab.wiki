@@ -200,7 +200,11 @@ Pada bagian ini, aku akan mempelajari bagaimana cara memecah suatu string dengan
 
 Tugas:
 Agar lebih memahami bagaimana penerapannya pada Python, aku akan mengikuti contoh penggunaan yang diberikan dari tabel berikut dengan mengetik syntax pada live code editor.
-![image](https://user-images.githubusercontent.com/36031213/162912620-a8c5ef2e-7125-4b92-a5c8-e3ab037a8adb.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162912620-a8c5ef2e-7125-4b92-a5c8-e3ab037a8adb.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162913094-222fe960-c18d-46ec-8e3f-d2ee2c8f4c30.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/162913149-776d7fa8-f0a5-4793-9ef1-922d5d2c9431.png)
 
 
 ## Menentukan Posisi dan Jumlah Sub-string pada String
