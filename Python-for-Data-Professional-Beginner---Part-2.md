@@ -341,6 +341,12 @@ Aku juga belajar bahwa selain mode "r" yang hanya digunakan untuk membaca file, 
 1. **w+:** write+, mode ini dapat aku gunakan untuk membaca ataupun menuliskan isi dari sebuah berkas teks.
 1. **a+:** append+, mode ini dapat aku gunakan untuk membaca ataupun menambahkan isi dari sebuah berkas teks.
 
+### 2. Membaca file dari url
+Berkas teks yang berada di suatu alamat di internet dapat dibaca berdasarkan url-nya. Untuk membacanya aku perlu menggunakan library requests. File hello.txt yang aku temui di local komputer ku juga ada di url berikut https://storage.googleapis.com/dqlab-dataset/hello.txt. 
+
+Akhirnya, aku dapat menggunakan kode berikut
+> ![image](https://user-images.githubusercontent.com/36031213/162918548-73d4eba5-f5c9-42e2-aa0c-aa5d17b5c828.png)
+
 
 ## Membaca Berkas Teks - Part 1
 ## Membaca Berkas Teks - Part 2
