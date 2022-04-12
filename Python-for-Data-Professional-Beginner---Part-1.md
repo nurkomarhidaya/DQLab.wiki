@@ -585,6 +585,19 @@ Ternyata, aku belajar bahwa ada istilah **nested loops**, yaitu pengulangan bers
 
 ## Tugas Praktek
 
+Aku diberi informasi oleh Senja bahwa manajemen cukup puas dengan hasil kalkulator potongan harga dan pajak yang aku kembangkan. Setelahnya, aku diberikan kepercayaan lebih untuk membuat program baru.
+Dalam program kali ini, aku diminta untuk menghitung total pengeluaran dan pemasukan perusahaan.
+Senja pun mengingatkan akan ada penghitungan cash flow.
+Melihat Senja dan tim manajemen memberikan kepercayaan yang besar kepadaku, akupun bersemangat!
+
+### Tugas:
+Program yang akan aku bangun akan mengolah sebuah list yang bernama list_cash_flow. Setiap elemen dari list_cash_flow berisikan pengeluaran (bilangan negatif) dan pemasukan (bilangan positif) pada perusahaan
+
+Dari _list_cash_flow_ ini, aku akan menghitung _total_pengeluaran_ dan _total_pemasukan_ perusahaan. 
+
+> ![image](https://user-images.githubusercontent.com/36031213/162896581-5475d952-4c74-40e2-ac88-e8bdf398c578.png)
+
+
 # 5. Mini Quiz
 ## Pendahuluan
 ## Ekspedisi Pamanku
