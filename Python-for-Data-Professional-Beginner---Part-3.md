@@ -66,17 +66,17 @@ Berkaitan dengan kedua jenis atribut yang telah aku pelajari, aku menggunakan co
 
 Class Karyawan pada umumnya memiliki beberapa atribut seperti nama, usia, pendapatan serta nama perusahaan di mana karyawan tersebut bekerja. Untuk merepresentasikan diriku dan Senja sebagai karyawan yang bekerja di sebuah perusahaan yang sama (anggap saja perusahan ABC), aku dapat merepresentasikan dengan menggunakan konsep class attribute
 
-![image](https://user-images.githubusercontent.com/36031213/162930272-67b81482-d4c8-49a6-ba8b-99dfbb7e320d.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162930272-67b81482-d4c8-49a6-ba8b-99dfbb7e320d.png)
 
 Menggunakan potongan kode di atas, nama_perusahaan sebagai class attribute dapat kita akses dengan menggunakan syntax:
 
-![image](https://user-images.githubusercontent.com/36031213/162930350-b859f124-c0e8-44d8-a5fa-a0f44bfee529.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162930350-b859f124-c0e8-44d8-a5fa-a0f44bfee529.png)
 
 Kemudian, sesuai dengan konsep yang telah aku pelajari sebelumnya, saat aku mengubah nilai atribut yang merupakan sebuah class attribute, nilai dari atribut akan berubah untuk seluruh objek.
 
 Saat perusahaan berubah nama, misalkan nama perusahaan berubah dari 'ABC' ke 'DEF', dikarenakan atribut nama_perusahaan merupakan sebuah class attribute, aku hanya cukup mengganti nama_perusahaan pada salah satu objek saja (tidak perlu mengganti nama_perusahaan milik seluruh objek). Contohnya:
 
-![image](https://user-images.githubusercontent.com/36031213/162930443-034b6c71-8b59-4021-9c96-d28d52767e73.png)
+> ![image](https://user-images.githubusercontent.com/36031213/162930443-034b6c71-8b59-4021-9c96-d28d52767e73.png)
 
 Tugas:
 Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep OOP:
@@ -85,7 +85,9 @@ Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep
 1. Inisiasi object yang dinyatakan dalam variabel Aksara dan Senja
 1. Cetak Nama Perusahaan melalui penggunaan keyword __class__
 1. Ubah Nama Perusahaan menjadi 'DEF' 
- 
+
+> ![image](https://user-images.githubusercontent.com/36031213/162930688-63a8b135-ec4c-4765-829b-875c35c6d76a.png)
+
 
 
 ## Class dan Objek dalam Python - Part 4
