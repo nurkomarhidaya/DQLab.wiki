@@ -38,6 +38,20 @@ Dalam bahasa pemrograman Python, terdapat 3 konsep utama OO yaitu.
 
 # 2. Classes & Objects
 ## Class dan Objek dalam Python - Part 1
+Setiap objek yang aku representasikan dalam program berbasis OOP merupakan instansi/ bentuk nyata dari sebuah konsep yang disebut dengan class. Oleh karena itu, class dapat juga aku sebutkan sebagai kerangka utama (blueprint) dari objek. Untuk mempermudah pemahaman konsep OO, aku menggunakan contoh berikut:
+
+Asumsikan aku ingin merepresentasikan Diriku dan Senja sebagai karyawan di suatu perusahaan X. Untuk merepresentasikan Diriku dan Senja, aku dapat membuat sebuah class yang nantinya akan mencakup properti-properti yang umumnya dimiliki oleh sebuah karyawan.
+
+Pada bahasa Python aku dapat membuat sebuah class dengan menggunakan syntax berikut.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162929785-887044dd-2175-4a7d-b0fe-713600948300.png)
+
+Kemudian, dari class yang telah aku definisikan, aku dapat menciptakan objek (Diriku dan Senja) dari sebuah class dengan menggunakan syntax berikut.
+
+> ![image](https://user-images.githubusercontent.com/36031213/162929858-6f20b8ca-9398-4ccd-808e-22987da7f6b3.png)
+
+Pada contoh di atas, Aku dan senja merupakan realisasi (objek) dari class Karyawan yang sebelumnya telah aku buat. Dari potongan kode ini, aksara dan senja adalah dua objek yang berbeda.
+
 ## Class dan Objek dalam Python - Part 2
 ## Class dan Objek dalam Python - Part 3
 ## Class dan Objek dalam Python - Part 4
