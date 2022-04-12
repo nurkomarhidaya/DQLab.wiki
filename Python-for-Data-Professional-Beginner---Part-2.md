@@ -97,9 +97,9 @@ Ketikkan potongan kode yang diberikan pada Contoh Penggunaan pada live code edit
 
 > ![image](https://user-images.githubusercontent.com/36031213/162905526-0b84e95f-cbef-45c0-919d-c8168df8fdcd.png)
 
-
-
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/162905733-a2c33879-a820-4d5b-9078-c902179a6990.png)
+
 ## Dictionary Manipulation
 ## Useful Tips and Tricks
 ## Tugas Praktek
