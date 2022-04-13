@@ -476,6 +476,31 @@ Wah, semakin seru saja nih belajar SQL! Sebelum aku lupa, aku mencatat apa yang 
 2. Kondisi logis ini memiliki format nama kolom diikuti dengan nilai yang akan difilter. Untuk teks sederhana bisa menggunakan tanda sama dengan, sedangkan untuk nilai angka bisa menggunakan operator perbandingan matematika.
 3. Aku juga bisa menggunakan operand OR dan AND untuk menggabungkan beberapa kondisi menjadi satu kondisi baru yang harus terpenuhi untuk pengambilan data.
 
+# Mini Project
+## Pendahuluan
+“Oke, selamat Aksara! Materi SQL untuk hari ini sudah selesai dan saya lihat kamu bisa mengikutinya dengan baik,” puji Senja.
+“Ini juga berkat penjelasan dan bimbinganmu, Nja.” Dalam hati aku kembali menobatkan Senja sebagai mentor terbaik!
+“Agar kemampuan di SQL lebih teruji lagi, bagaimana kalau kamu membantu saya menangani proyek baru dari cabang A ini?”
+Aku menggeser bangku ke sebelah Senja untuk melihat tabel yang ditunjukkannya.
+
+## Proyek dari Cabang A
+“Jadi, apakah kamu bisa menyiapkan data transaksi penjualan dengan total revenue >= IDR 100.000? 
+
+Format datanya yang akan kamu tampilkan adalah: **kode_pelanggan, nama_produk, qty, harga, dan total**, serta diurutkan mulai dari total revenue terbesar,” pinta Senja padaku.
+
+Kalau kasusnya seperti ini, berarti aku perlu meng-query data tersebut dari tabel **tr_penjualan** yang terdapat di database perusahaan.
+
+Aku dapat melakukan
+* perkalian antara kolom qty dan harga untuk memperoleh total revenue setiap kode pelanggan yang dinyatakan ke dalam kolom total, dan
+* menggunakan “ORDER BY total DESC” pada akhir query untuk mengurutkan data.
+ 
+Aku pun menerima tantangan proyek ini! Senja pun segera mengirim detailnya melalui email yang berisi contoh tabel sebagai berikut untuk segera kukerjakan.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163095223-506f60ee-2152-42e6-987c-9bf76df939a3.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163095251-0bb26003-6c0d-40c4-bfe2-943a7513d5ea.png)
+
+
 
 
 
@@ -484,64 +509,6 @@ Wah, semakin seru saja nih belajar SQL! Sebelum aku lupa, aku mencatat apa yang 
 
 NURKOMAR HIDKXCHCHXKHKV
 
-
-# Mini Project
-## Pendahuluan
-“Oke, selamat Aksara! Materi SQL untuk hari ini sudah selesai dan saya lihat kamu bisa mengikutinya dengan baik,” puji Senja.
-
-“Ini juga berkat penjelasan dan bimbinganmu, Nja.” Dalam hati aku kembali menobatkan Senja sebagai mentor terbaik!
-
-“Agar kemampuan di SQL lebih teruji lagi, bagaimana kalau kamu membantu saya menangani proyek baru dari cabang A ini?”
-
-Aku menggeser bangku ke sebelah Senja untuk melihat tabel yang ditunjukkannya.
-
-## Proyek dari Cabang A
-“Jadi, apakah kamu bisa menyiapkan data transaksi penjualan dengan total revenue >= IDR 100.000? 
-
-Format datanya yang akan kamu tampilkan adalah: kode_pelanggan, nama_produk, qty, harga, dan total, serta diurutkan mulai dari total revenue terbesar,” pinta Senja padaku.
-
-Kalau kasusnya seperti ini, berarti aku perlu meng-query data tersebut dari tabel tr_penjualan yang terdapat di database perusahaan.
-
-Aku dapat melakukan
-
-* perkalian antara kolom qty dan harga untuk memperoleh total revenue setiap kode pelanggan yang dinyatakan ke dalam kolom total, dan
-* menggunakan “ORDER BY total DESC” pada akhir query untuk mengurutkan data.
- 
-Aku pun menerima tantangan proyek ini! Senja pun segera mengirim detailnya melalui email yang berisi contoh tabel sebagai berikut untuk segera kukerjakan.
-
-CODE Editor -
-
-`select kode_pelanggan, nama_produk, qty,harga, qty*harga total from tr_penjualan where qty*harga >= 100000 order by total DESC`
-
-+----------------+-------------------------------+------+--------+---------+
-
-| kode_pelanggan | nama_produk                   | qty  | harga  | total   |
-
-+----------------+-------------------------------+------+--------+---------+
-
-| dqlabcust02    | Gift Voucher DQLab 250rb      |    4 | 250000 | 1000000 |
-
-| dqlabcust07    | Kotak Pensil DQLab            |    5 |  62500 |  312500 |
-
-| dqlabcust07    | Buku Planner Agenda DQLab     |    3 |  92000 |  276000 |
-
-| dqlabcust05    | Buku Planner Agenda DQLab     |    3 |  92000 |  276000 |
-
-| dqlabcust03    | Sticky Notes DQLab 500 sheets |    5 |  55000 |  275000 |
-
-| dqlabcust01    | Sticky Notes DQLab 500 sheets |    4 |  55000 |  220000 |
-
-| dqlabcust01    | Gift Voucher DQLab 100rb      |    2 | 100000 |  200000 |
-
-| dqlabcust03    | Flashdisk DQLab 32 GB         |    4 |  40000 |  160000 |
-
-| dqlabcust07    | Flashdisk DQLab 32 GB         |    3 |  40000 |  120000 |
-
-| dqlabcust03    | Flashdisk DQLab 64 GB         |    2 |  55000 |  110000 |
-
-| dqlabcust07    | Flash disk DQLab 32 GB        |    1 | 100000 |  100000 |
-
-+----------------+-------------------------------+------+--------+---------+
 
 ## Hasil Belajarku
 Wah seru sekali bagian pertama dari Module SQL ini! Dari materi yang telah aku pelajari dalam 'Fundemental SQL using SELECT Statement', aku telah memahami dan mampu mempraktekkan:
