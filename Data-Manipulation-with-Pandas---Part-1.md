@@ -153,8 +153,14 @@ Index dengan multiple kolom ini terjadi karena _unique identifier_ tidak dapat d
 
 > ![image](https://user-images.githubusercontent.com/36031213/163137418-e1a1993a-ac4e-45a8-a1c1-bf26368f4068.png)
 
-
 ## Indexing - Part4
+![image](https://user-images.githubusercontent.com/36031213/163137536-009ebf3d-9e11-4974-9598-8716d468e90a.png)
+![image](https://user-images.githubusercontent.com/36031213/163137601-0ad76bb6-e937-4ac3-bc27-3f760dc8b884.png)
+
+![image](https://user-images.githubusercontent.com/36031213/163137653-fece25ef-7c06-48dc-b26e-c2522afec443.png)
+
+**Dataset : https://storage.googleapis.com/dqlab-dataset/sample_tsv.tsv**
+
 ## Indexing - Part5
 ## QUIZ
 ## Slicing - Part1
