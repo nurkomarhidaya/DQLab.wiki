@@ -60,7 +60,28 @@ Seperti yang bisa kutebak, aku harus memahami modul dan pembelajaran baru ini se
 
 # 2. Dataset I/O
 ## Pendahuluan
+Aku berhenti sejenak dari bacaan modul dan latihan kuis. Timbul satu pertanyaan yang menggelitikku. Dan, pas sekali aku melihat Andra sedang mampir ke meja di seberangku. Waktu yang tepat untuk memanggilnya dan bertanya.
+
+“Ndra, memangnya file apa saja sih yang bisa dibaca oleh Pandas? Aku penasaran.”
+
+“Saya kirim saja yah lengkapnya ada di link. Coba kamu cek di email,” jawab Andra singkat, padat, jelas.
+
+Sesaat setelah aku bertanya, aku melihat Andra mengutak-atik ponselnya. Semenit kemudian, aku sudah menemukan link di kotak masuk email-ku yang berisi file-file yang bisa diakses Pandas. Aku pun membukanya dan menyimaknya satu per satu:
+
+Pandas menyediakan berbagai method untuk membaca file tersebut hanya dengan dipanggil method itu, code yang lebih simple dan loading yang lebih, tentu saja output nya dapat berupa Series atau Dataframe.
+
+Terdapat sangat banyak file yang dapat dibaca/dapat disimpan oleh Pandas, tapi ada beberapa file yang paling umum dan sering digunakan oleh praktisi data seperti berikut ini:
+1. _CSV _(Comma Separated Values), antar data dalam satu baris dipisahkan oleh comma, ",".
+2. _TSV _(Tab Separated Values), antar data dalam satu baris dipisahkan oleh "Tab".
+3. _Excel_
+4. _Google BigQuery_
+5. _SQL Query_
+6. _JSON _(Java Script Object Notation)
+
 ## Read Dataset -CSV dan TSV
+> ![image](https://user-images.githubusercontent.com/36031213/163133608-ff4cce8c-26eb-4316-a574-ef7f628ac86b.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163133696-4d2dbd0e-e5e4-49f6-889d-b7a102947faa.png)
+
 ## Read Dataset - Excel
 ## Read Dataset - JSON
 ## Read Dataset - SQL
