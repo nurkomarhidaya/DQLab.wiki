@@ -377,5 +377,17 @@ Di perusahaan ini, seorang analis data yang masuk umumnya berusia 21, memiliki p
 
 > ![image](https://user-images.githubusercontent.com/36031213/163082189-2c14a63e-37d9-4ca5-8e92-9163e8d98b97.png)
 
+https://codeshare.io/oQDnDM
+
 ## Hasil Belajarku
+Wah senangnya! Aku telah berhasil menyelesaikan rangkaian pelajaran Python for Data Professional Beginner.
+Dari materi yang telah aku pelajari dan praktekkan, aku telah mempelajari:
+
+* Konsep Object Oriented Programming (OOP) pada Python.
+* Teknik Class dan Objects, serta Class Behavior pada Python.
+* Teknik Encapsulation dan Inheritance dalam pemograman OOP dengan Python.
+* Teknik Polymorphism dan teknik Overloading dalam pemograman OOP pada Python.
+* Teknik membuat program OOP pada Python untuk kasus bisnis sederhana
+
 ## Journey Belajar
+> ![image](https://user-images.githubusercontent.com/36031213/163082412-1e8b744a-c36b-40e2-bd40-48543a27bd1a.png)
