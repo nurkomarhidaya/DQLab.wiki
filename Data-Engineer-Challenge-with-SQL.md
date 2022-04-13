@@ -48,5 +48,8 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163120551-4286aea2-9d5b-4322-97f6-310a88dc26cb.png)
 
 ## Pelanggan Paling Tinggi Nilai Belanjanya
+> ![image](https://user-images.githubusercontent.com/36031213/163120634-ba3c2b8f-63e7-423a-943a-d5c5774fb3b1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163120672-dad9e4b2-233d-4bab-82bc-ac22265397a2.png)
+
 ## Pelanggan yang belum Pernah Berbelanja
 ## Transaksi Belanja dengan Daftar Belanja lebih dari1
