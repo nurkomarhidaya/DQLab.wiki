@@ -140,7 +140,13 @@ Jika aku perhatikan, struktur tabel **ms_produk** terdiri dari empat kolom (colu
 Dan dalam tabel tersebut terdapat 10 baris data (row) dengan isi data yang bervariasi, contoh isi data untuk kolom **"nama_produk"** pada baris kelima adalah **"Gift Voucher DQLab 250rb"**.
 
 ## Quiz: Apa Nama Komponen Tabel Ini ?
+> ![image](https://user-images.githubusercontent.com/36031213/163085228-4a72533f-31ef-486f-971c-01dd460afc4b.png)
+
+
 ## Quiz: Mana yang sisebut Sebagai row ?
+> ![image](https://user-images.githubusercontent.com/36031213/163085324-77d2d514-1abb-42bb-8102-52119493a0b9.png)
+
+
 ## Kesimpulan
 Wah ternyata seru sekali belajar SQL! 
 
