@@ -192,6 +192,11 @@ Index dengan multiple kolom ini terjadi karena _unique identifier_ tidak dapat d
 > **Dataset : https://storage.googleapis.com/dqlab-dataset/sample_csv.csv**
 
 ## Transforming - Part2
+> ![image](https://user-images.githubusercontent.com/36031213/163140323-b8803c44-45dc-4eaa-9f2c-7a26a0a35943.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163140413-e30c439c-3f68-48c8-8185-04fae24f7263.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163140462-e34f07b2-a151-49a2-9f3b-9ba067b281fd.png)
+> **Dataset : https://storage.googleapis.com/dqlab-dataset/sample_csv.csv**
+
 ## Transforming - Part3
 ## Transforming - Part4
 ## Penutup dari Andra
