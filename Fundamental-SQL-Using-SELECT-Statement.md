@@ -151,12 +151,12 @@ Dan dalam tabel tersebut terdapat 10 baris data (row) dengan isi data yang berva
 Wah ternyata seru sekali belajar SQL! 
 Aku mulai membuka catataanku, mengambil pena, dan menuliskan apa yang aku pelajari:
 1. Sistem relasional database atau relational database management system (RDBMS) adalah sistem database paling populer di dunia saat ini dan menggunakan bahasa SQL untuk pengolahannya.
-1. Beberapa produk RDBMS yang terkenal antara lain adalah Microsoft SQL Server, Oracle, MySQL, PostgreSQL, IBM DB2, dan masih banyak lainnya.
-1. Struktur penyimpanan data di RDBMS menggunakan hirarki:
+2. Beberapa produk RDBMS yang terkenal antara lain adalah Microsoft SQL Server, Oracle, MySQL, PostgreSQL, IBM DB2, dan masih banyak lainnya.
+3. Struktur penyimpanan data di RDBMS menggunakan hirarki:
 * Database
 * Tabel (Table)
 * Kolom (Column)
-1. Data akan diisi ke dalam table dalam bentuk Baris (Row) data
+4. Data akan diisi ke dalam table dalam bentuk Baris (Row) data
  
 # Penggunaan Perintah SELECT… FROM…
 ## Pendahuluan
