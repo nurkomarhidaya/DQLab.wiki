@@ -29,8 +29,13 @@ Akan dibahas satu persatu dalam subbab berikutnya.
 > ![image](https://user-images.githubusercontent.com/36031213/163145763-fb7df6d9-ffb0-4fb7-9866-03411dd32751.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163145860-a7d28fd3-1991-42b5-aa77-a39b4f44fd28.png)
 
-
 ## Concat
+> ![image](https://user-images.githubusercontent.com/36031213/163146213-3b4dc98d-53ac-4c31-8180-e630939b802c.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163146252-509ec787-0bd4-4376-ae7e-35ae4bef4a70.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163146292-dfe945ba-d9f1-4f3f-956e-d2acd108d144.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163146331-dfbdaa0f-5b33-4a48-97da-726bf2239cfb.png)
+
+
 ## Merge - Part 1
 ## Merge - Part 2
 ## Join
