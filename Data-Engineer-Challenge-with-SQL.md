@@ -31,7 +31,14 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163118196-47eddb86-c5c9-4bdb-9c6b-75669614108e.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163118245-324fee81-78e9-49a0-bd5f-9253568960cf.png)
 
+## Mengurutkan Nama Pelanggan Tanpa Gelar
+> ![image](https://user-images.githubusercontent.com/36031213/163118369-9b5a75fd-a8a3-4d5e-9e02-18f29bcb1a3e.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163118408-4d0ccf45-1b68-436d-b86c-1ba5edee31ec.png)
+
 ## Nama Pelanggan yang Paling Panjang
+> ![image](https://user-images.githubusercontent.com/36031213/163120140-5ad14c2a-9491-49f8-9f7a-3ce9f0f3ba85.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163120199-bcac4397-d159-4502-8997-864027a1f810.png)
+
 ## Nama Pelanggan yang Paling Panjang dengan Gelar
 ## Kuatitas Produk yang Banyak Terjual
 ## Pelanggan Paling Tinggi Nilai Belanjanya
