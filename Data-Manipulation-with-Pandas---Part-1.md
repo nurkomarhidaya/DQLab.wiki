@@ -115,10 +115,29 @@ url = "https://storage.googleapis.com/dqlab-dataset/covid2019-api-herokuapp-v2.j
 ## Quiz
 > ![image](https://user-images.githubusercontent.com/36031213/163135675-2b808be3-468f-48fb-a9b3-2b04437dd6f2.png)
 
-
 # 3. Indexing, Slicing, dan Transforming
 ## Pendahuluan
+Aku masih fokus mengutak-atik dokumen yang bisa dibaca oleh Pandas ketika Andra menyahut dari belakangku. “Sudah dipelajari modulnya, Aksara? Apakah sudah cukup paham dasarnya penggunaan basic data of Pandas? Terutama cara bikin dataframe dan data source yang diolah dari Pandas?”
+
+Seperti biasa, Andra ingin memastikan proses belajarku berjalan lancar. Tapi, mumpung ia berada di sini dan aku punya pertanyaan, lebih baik kusampaikan.
+
+“Iya, Ndra. Tapi aku masih agak bingung soal manipulasi data, seperti membuat index, slicing, dan transform tipe data di series maupun dataframe,” ungkapku jujur. Apakah Andra akan membantuku? Aku menunggu responsnya sampai kemudian Andra menarik bangku ke sebelahku.
+
+“Oke, coba sini saya bantu jelaskan.”
+
+Mataku berbinar. Aku tak akan melewatkan kesempatan ini. Aku pun menggeser bangku agar lebih dekat dengan Andra yang siap menampilkan beberapa contoh manipulasi data, terutama membuat index, seperti yang dijelaskan selanjutnya.
+
 ## Indexing - Part1
+Index merupakan key _identifier_ dari tiap _row/column _untuk Series atau Dataframe (sifatnya tidak _mutable _untuk masing-masing _value _tapi bisa diganti untuk semua _value _sekaligus).
+
+Jika tidak disediakan, pandas akan membuat kolom index default secara otomatis sebagai bilangan bulat (integer) dari 0 sampai range jumlah baris data tersebut.
+
+Kolom index dapat terdiri dari:
+1. satu kolom (single index), atau
+2. multiple kolom (disebut dengan hierarchical indexing).
+
+Index dengan multiple kolom ini terjadi karena _unique identifier_ tidak dapat dicapai hanya dengan set _index_ di 1 kolom saja sehingga membutuhkan beberapa kolom yang menjadikan tiap _row_ menjadi _unique_.
+
 ## Indexing - Part2
 ## Indexing - Part3
 ## Indexing - Part4
