@@ -56,3 +56,7 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163120793-6fcc3b14-f0a2-44f1-928f-69381d4b9d0c.png)
 
 ## Transaksi Belanja dengan Daftar Belanja lebih dari1
+> ![image](https://user-images.githubusercontent.com/36031213/163120881-43470368-a1a9-4943-a8ec-e270f0f2730f.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163120932-89f23afa-a8bb-48f4-87f6-84ffbe182b8d.png)
+
+
