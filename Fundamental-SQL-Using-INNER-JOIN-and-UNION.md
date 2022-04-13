@@ -274,6 +274,19 @@ Bibir Senja melengkung. Aku bisa mendapati senyum puas Senja atas jawabanku. Sen
 
 > ![image](https://user-images.githubusercontent.com/36031213/163106723-17910ae3-f02c-4622-b173-5e5cd53fcb69.png)
 
+## Tugas Praktek: Menggunakan INNER JOIN (3/3)
+“Oke, semua dariku sudah. Sekarang silakan dipraktikkan pada code editor untuk menggabungkan tabel **tr_penjualan** dan **ms_produk** dengan kolom yang ditampilkan dari tabel **tr_penjualan** adalah **kode_transaksi, kode_pelanggan, kode_produk, qty**. Untuk tabel **ms_produk** tampilkan kolom **nama_produk** dan **harga**." 
+
+Aku mengangguk mantap. Senja sudah membekaliku sampai di sini. Ini saatnya aku mandiri.
+
+Kemudian aku membentuk kolom **total** yang merupakan hasil perkalian setiap baris pada kolom **harga** di tabel **ms_produk** dengan kolom **qty** di tabel **tr_penjualan**.
+ 
+"Tabel hasil penggabungan haruslah membentuk kolom-kolom dengan urutannya adalah **kode_transaksi**, **kode_pelanggan**, **kode_produk**, **nama_produk**, **harga, qty**, dan **total**," lanjut Senja lagi mengingatkan.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163107086-f04ff194-46c0-4e77-a684-c01b799f4e6d.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163107166-1b14259a-00a1-497c-82d3-03b3699a32a5.png)
+
 
 
 
@@ -285,22 +298,6 @@ Bibir Senja melengkung. Aku bisa mendapati senyum puas Senja atas jawabanku. Sen
 
 NURKOMAR dgdfd
 ------------------
-## Tugas Praktek: Menggunakan INNER JOIN (3/3)
-“Oke, semua dariku sudah. Sekarang silakan dipraktikkan pada code editor untuk menggabungkan tabel **tr_penjualan** dan **ms_produk** dengan kolom yang ditampilkan dari tabel **tr_penjualan** adalah **kode_transaksi, kode_pelanggan, kode_produk, qty**. Untuk tabel **ms_produk** tampilkan kolom **nama_produk** dan **harga**." 
-
-Aku mengangguk mantap. Senja sudah membekaliku sampai di sini. Ini saatnya aku mandiri.
-
-Kemudian aku membentuk kolom **total** yang merupakan hasil perkalian setiap baris pada kolom **harga** di tabel **ms_produk** dengan kolom **qty** di tabel **tr_penjualan**.
- 
-"Tabel hasil penggabungan haruslah membentuk kolom-kolom dengan urutannya adalah **kode_transaksi**, **kode_pelanggan**, **kode_produk**, **nama_produk**, **harga, qty**, dan **total**," lanjut Senja lagi mengingatkan.
-
-CODE Editor
-
-`SELECT tr_penjualan.kode_transaksi, tr_penjualan.kode_pelanggan, tr_penjualan.kode_produk, ms_produk.nama_produk, ms_produk.harga, tr_penjualan.qty, ms_produk.harga* tr_penjualan.qty as total`
-`FROM tr_penjualan `
-`INNER JOIN ms_produk `
-`ON tr_penjualan.kode_produk = ms_produk.kode_produk;`
-
 ## Kesimpulan
 Pada chapter **INNER JOIN** ini kita telah mempelajari bagaimana menggabungkan dua tabel berdasarkan key column-nya.
 
