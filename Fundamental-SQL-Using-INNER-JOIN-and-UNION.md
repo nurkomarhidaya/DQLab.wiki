@@ -362,11 +362,6 @@ Ketikkan syntax query di bawah pada Code Editor, untuk melihat hasil dari pengga
 > ![image](https://user-images.githubusercontent.com/36031213/163108538-122cf265-3011-4e53-aa34-35cf9e1749b7.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163108573-faeefb8e-d2c2-4a13-aade-b08c9b07bd7e.png)
 
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Perbedaan antara UNION dan JOIN
 Setelah mengerjakan tugas, aku jadi teringat materiku sebelumnya mengenai JOIN. Sebenarnya kalau dipikir-pikir fungsi keduanya tampak mirip. Jadi, kapan waktu yang tepat untuk memaki salah satu darinya? Aku memutuskan menanyakan hal ini pada Senja.
 
@@ -374,21 +369,21 @@ Setelah mengerjakan tugas, aku jadi teringat materiku sebelumnya mengenai JOIN. 
 
 “Memang benar UNION dan JOIN digunakan untuk menggabungkan data dari dua atau lebih tabel. Tapi yang membedakan adalah bagaimana tabel - tabel itu digabungkan. Kita menggunakan JOIN ketika akan menggabungkan tabel secara horizontal, sehingga hasil join akan memuat kolom - kolom dari kedua atau lebih tabel yang digabungkan. Berikut gambaran penggabungan tabel dengan metode JOIN,” Senja menampilkan contoh tabel di layar laptop
 
-`SELECT * FROM Tabel_A`
-`JOIN`
-`SELECT * FROM Tabel_B`
-`ON Tabel_A.A = Tabel_B.E`
+> ![image](https://user-images.githubusercontent.com/36031213/163108703-e8203c12-7b8c-476f-b756-6ed615c6deb9.png)
 
 Pada metode JOIN, penggabungan dilakukan berdasarkan key/kolom tertentu yang terdapat di tabel-tabel yang akan digabungkan dan key/kolom ini memiliki nilai yang saling terkait. Seperti yang terlihat pada gambar, Kolom A dan Kolom E merupakan key/kolom yang saling terkait sehingga kedua tabel dapat digabungkan dengan mencocokan nilai dari kedua kolom ini. Proses JOIN tidak dapat dilakukan jika tidak terdapat key/kolom yang saling terkait di kedua atau lebih tabel yang akan digabungkan.
 
 Untuk UNION seperti yang sudah dijelaskan, digunakan ketika ingin menggabungkan tabel secara secara vertikal yaitu menggabungkan baris/row dari dua atau lebih tabel. Tidak seperti JOIN, untuk penggabungan dengan UNION, tidak diperlukan key/kolom yang saling terkait tetapi UNION mensyaratkan bahwa jumlah kolom dari tabel - tabel yang akan digabungkankan adalah sama dan berada diposisi yang sama pula. Berikut ilustrasi penggabungan dengan UNION:
 
-`SELECT * FROM Tabel_A`
-`UNION`
-`SELECT * FROM Tabel_B`
+> ![image](https://user-images.githubusercontent.com/36031213/163108778-e3765c4f-e098-4a1c-800a-5ecfd1e81fdd.png)
 
 Pada proses penggabungan UNION, tidak terdapat penambahan kolom tetapi jumlah baris/rows yang akan bertambah
 
+
+
+
+NURKOMAR dgdfd
+------------------
 ## Quis
 ”Aksara, kamu kan sudah belajar JOIN dan UNION nih. Nah, untuk menguji pemahaman kamu tentang JOIN dan UNION, saya punya tantangan buat kamu. Kira - kira dari pernyataan berikut, manakah yang tidak menunjukkan perbedaan antara UNION dan JOIN?” tanya Senja mengetesku kecil-kecilan.
 
