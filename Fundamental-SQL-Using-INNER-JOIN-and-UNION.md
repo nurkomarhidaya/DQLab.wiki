@@ -174,15 +174,6 @@ Sedangkan **cross join** terjadi dari penggabungan tabel tanpa kondisi, dan meng
 
 Untuk bab ini, inner join maupun cross join dilakukan dengan cara menggunakan operator koma dan pengkondisian where. Pada bab selanjutnya, akan terlihat penggunaan inner join dengan menggunakan keyword **INNER JOIN … ON.**
 
-
-
-
-
-
-
-
-NURKOMAR dgdfd
-------------------
 # 2. INNER JOIN
 ## Pendahuluan
 Pagi ini ada yang membuatku menyunggingkan senyum: menemukan laptop dan beberapa berkas kerja Senja sudah rapi di sebelah mejaku. Ini artinya Senja akan mendampingiku lagi hari ini!
@@ -209,16 +200,25 @@ Aku menerima modul baru dari Senja. Saat kubuka, bab baru yang menyapaku adalah 
 “Memang JOIN itu sendiri ada berapa tipe sih, Nja?”“Untuk materi ini, kita akan ke tipe pertama, yaitu **INNER JOIN**. Namun demikian, pembahasan akan makin mendalam dengan memberikan konsep pengantar terlebih dahulu agar memudahkan dalam memahami tipe-tipe JOIN lainnya.”
 
 `Sintax INNER JOIN : `
-`SELECT * FROM tabel_1`
-`INNER JOIN tabel_2`
-`ON tabel_1.nama_kolom = tabel_2.nama_kolom;`
+
+> ![image](https://user-images.githubusercontent.com/36031213/163105558-cea7b4a5-88f4-4637-8a56-991f38672c45.png)
 
 Penggunaan prefix pada tabel_1.nama_kolom dan tabel_2.nama_kolom ditujukan agar terdapat kejelasan (_clarity_) kolom pada tabel mana yang dijadikan acuan dalam proses INNER JOIN. Tentunya, penggunaan prefix ini ini sangat bermanfaat jika ingin menggabungkan beberapa tabel. Untuk penjelasan lebih detail, coba ingat kembali penggunaan prefix dan alias, yang telah dipelajari pada modul "Fundamental SQL with SELECT statement chapter Prefix dan Alias".
 
 Jika masing-masing tabel tersebut dianalogikan sebagai dua himpunan maka proses INNER JOIN ekivalen dengan INTERSECTION (IRISAN) antara dua himpunan.
+> ![image](https://user-images.githubusercontent.com/36031213/163105614-79222a18-6af8-4a44-b256-82aef5a0ca1f.png)
 
 Proses INNER JOIN memiliki konsep penggabungan untuk records pada kedua tabel yang bernilai sama.
 
+
+
+
+
+
+
+
+NURKOMAR dgdfd
+------------------
 ## Tugas Praktek: Menggunakan INNER JOIN (1/3)
 Sejauh ini aku belum memiliki pertanyaan berarti dan semoga saja tidak ada. Dalam hati kuberdoa kelancaran pembelajaran ini juga sampai ke kuis dan tugasnya, hehehe.
 
