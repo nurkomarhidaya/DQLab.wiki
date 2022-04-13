@@ -396,13 +396,6 @@ Aku kembali mengambil catatanku dan menuliskan apa yang telah aku pelajari:
 
 Pemahaman mengenai prefix dan alias akan mendorong kemampuan identifikasi tabel maupun kolom yang terlibat untuk perintah SELECT yang lebih kompleks.
 
-
-
-
-NURKOMAR HIDKXCHCHXKHKV
-
-
-
 # Menggunakan Filter
 ## Pendahuluan
  “Nja, sampai sini aku sudah paham bagaimana menggunakan alias dan prefix. Tapi aku masih ada pertanyaan. Terkadang kita hanya ingin menampilkan data berdasarkan kondisi tertentu, jadi kita tidak butuh semua data dari tabel. Kalau seperti itu, berarti kita hanya ingin mengambil data produk dengan nama produk tertentu. Nah, di SQL caranya gimana ya?” tanyaku. Hal ini sedari tadi membuatku penasaran.
@@ -424,32 +417,20 @@ Klausul WHERE untuk:
 ## Menggunakan Where
 Klausul WHERE dari SELECT digunakan untuk memfilter data berdasarkan kondisi tertentu. Untuk syntax lengkapnya adalah sebagai berikut.
 
-`Select nama_kolom FROM nama_tabel WHERE kondisi;`
+> ![image](https://user-images.githubusercontent.com/36031213/163092863-e71ed1ed-b2ca-4301-bae7-60f0f5fe347a.png)
 
 Kondisi paling sederhana memiliki format sebagai berikut
-` [nama_kolom] = 'nilai_untuk_filter'`
+> ` [nama_kolom] = 'nilai_untuk_filter'`
 
 Biar lebih jelasnya, mari langsung contohkan dengan perintah berikut.
-`select * from ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab'`
+> ![image](https://user-images.githubusercontent.com/36031213/163092952-765417e9-e9d4-4519-b542-16a5ad5a5a78.png)
 
-Terlihat hanya satu baris data saja yang dikeluarkan dari total sepuluh, yaitu data dimana kolom nama_produk berisi nilai 'Gantungan Kunci DQLab'. 
 
-### Tugas:
-Cobalah ubah perintah SELECT pada code editor untuk mengeluarkan data dengan nama_produk bernilai 'Tas Travel Organizer DQLab'. Jika semua berjalan dengan lancar, maka hasilnya akan terlihat sebagai berikut.
 
-`select * from ms_produk WHERE nama_produk = 'Tas Travel Organizer DQLab'`
 
-Hasilnya -
+NURKOMAR HIDKXCHCHXKHKV
 
-+---------+-------------+----------------------------+-------+
 
-| no_urut | kode_produk | nama_produk                | harga |
-
-+---------+-------------+----------------------------+-------+
-
-|       7 | prod-07     | Tas Travel Organizer DQLab | 48000 |
-
-+---------+-------------+----------------------------+-------+
 
 ## Menggunakan Operator OR
 Pada subbab sebelumnya, aku telah menggunakan filter teks sederhana untuk mengeluarkan data masing-masing dengan nama_produk 'Gantungan Kunci DQLab' dan 'Tas Travel Organizer DQLab'.
