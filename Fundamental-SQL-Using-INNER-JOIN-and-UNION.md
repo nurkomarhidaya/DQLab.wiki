@@ -43,19 +43,15 @@ Aku mengangguk paham.
 
 Aku pun kembali mengambil alih laptop
 
+## Tugas Peraktek
+> ![image](https://user-images.githubusercontent.com/36031213/163103087-abfb8125-1946-4e63-8e45-89a3b4baf1a7.png)`
+> ![image](https://user-images.githubusercontent.com/36031213/163103155-7c6b8312-a7ec-46e4-9164-21d9f14bcde5.png)
+
 
 
 
 
 NURKOMAR dgdfd
-## Tugas Peraktek
-Cobalah ketik query pada code editor untuk melihat keseluruhan isi dari kolom tabel ms_item_kategori dan ms_item_warna.
-
-Jika berjalan dengan benar query-nya dan kemudian berjalan dengan lancar maka akan mendapatkan hasil berikut:
-
-`select * from ms_item_kategori;`
-`select * from ms_item_warna; `
-
 ## Quiz: Mana kolom dari kedua tabel yang memiliki kecocokan data ?
 ## Quiz: Mana data dari pasangan key column yang cocok ?
 
