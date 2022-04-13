@@ -304,6 +304,17 @@ fungsi **lembur()** pada objek **aksara **sebagai bagian dari **class AnalisData
 https://codeshare.io/MNy8nq
 
 ## Polymorphism pada Python - Part 2
+Pada konsep **inheritance**, melalui fungsi **super()**, selain dapat mengakses constructor milik **parent class, child class** juga dapat mengakses atribut/fungsi yang dimiliki oleh parent class.
+
+Tugas:
+Aku menggunakan potongan kode berikut dan mengetiknya pada Live Code Editor:
+
+> ![image](https://user-images.githubusercontent.com/36031213/163080779-0d70887e-9636-4321-bc0a-1fe03ba6bfad.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163080839-7f8d7182-2a17-423d-b337-0d79d4bcb1fd.png)
+
+
+
 ## Tugas Praktek
 ## Tugas Praktek
 ## Overloading
