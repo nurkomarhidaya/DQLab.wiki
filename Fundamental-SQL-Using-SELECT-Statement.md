@@ -384,10 +384,6 @@ Jika kolom dan tabel memiliki alias, dapat dilakukan dengan mengetikkan perintah
 
 
 
-
-
-
-
 NURKOMAR HIDKXCHCHXKHKV
 
 
