@@ -113,6 +113,8 @@ url = "https://storage.googleapis.com/dqlab-dataset/covid2019-api-herokuapp-v2.j
 > ![image](https://user-images.githubusercontent.com/36031213/163135342-73778990-a262-4322-b6fa-e49a93503118.png)
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/163135675-2b808be3-468f-48fb-a9b3-2b04437dd6f2.png)
+
 
 # 3. Indexing, Slicing, dan Transforming
 ## Pendahuluan
