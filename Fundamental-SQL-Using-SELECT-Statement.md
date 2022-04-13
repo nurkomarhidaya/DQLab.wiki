@@ -464,6 +464,13 @@ Berikut adalah contoh dimana kedua kondisi digunakan dengan penghubung AND.
 ### Tugas:
 > ![image](https://user-images.githubusercontent.com/36031213/163094767-58380cac-1292-4b76-abee-bcee775e369e.png)
 
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163094908-5b8ff5f4-fc3a-47f5-b1fe-f0e9d771c81e.png)
+
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163094980-a550bee1-488c-44d8-9248-cbfa62bb8d01.png)
+
+
 
 
 
@@ -471,26 +478,6 @@ Berikut adalah contoh dimana kedua kondisi digunakan dengan penghubung AND.
 
 NURKOMAR HIDKXCHCHXKHKV
 
-
-## Quiz: Mana Query Filter dengan OR yang benar ?
-Manakah query Filter berikut menggunakan OR yang benar?
-
-JAWABAN - SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR harga < 50000;
-
-* SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR harga = '50000';
-* SELECT * FROM ms_produk WHERE nama_produk OR harga 'Gantungan Kunci DQLab' , < 50000;
-* SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR harga < 50000;
-* SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR nama_produk < 'Gantungan Kunci DQLab' ;
-
-## Quiz: Mana FIlter yang akan mengeluarkan Hasil ?
-Manakah perintah SELECT dengan filter yang akan mengeluarkan hasil?
-
-JAWABAN - SELECT * FROM ms_produk WHERE harga > 50000 OR harga < 50000;
-
-* SELECT * FROM ms_produk WHERE harga = '50000' AND harga < 50000;
-* SELECT * FROM ms_produk WHERE harga > 50000 OR harga < 50000;
-* SELECT * FROM ms_produk WHERE nama_produk = 'Flashdisk DQLab 32 GB' AND nama_produk = 'Gantungan Kunci DQLab'
-* SELECT * FROM ms_produk WHERE nama_produk = 'Flashdisk DQLab 32 GB' AND harga= '50000'
 
 ## Kesimpulan
 Wah, semakin seru saja nih belajar SQL! Sebelum aku lupa, aku mencatat apa yang aku pelajari tadi. Siapa yang punya kebiasaan seperti aku? Dengan mencatat apa yang aku pelajari, aku merasa ilmu yang aku pelajari tadi lebih mudah untuk aku pahami.
