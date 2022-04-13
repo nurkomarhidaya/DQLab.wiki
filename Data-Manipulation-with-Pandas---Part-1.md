@@ -288,9 +288,10 @@ Aku mengangkat ibu jari, “Langsung aku cicil dari sekarang deh, Ndra.”
 “Baik, selamat bekerja Aksara!”
 
 ## Project dari Andra
-![image](https://user-images.githubusercontent.com/36031213/163144046-1d56da3a-8b6c-4c44-aa3c-f0abd7e1424f.png)
-![image](https://user-images.githubusercontent.com/36031213/163144099-135e936e-033e-4340-ae62-c22949459909.png)
-**Dataset :  https://storage.googleapis.com/dqlab-dataset/retail_raw_test.csv**
+> ![image](https://user-images.githubusercontent.com/36031213/163144046-1d56da3a-8b6c-4c44-aa3c-f0abd7e1424f.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163144099-135e936e-033e-4340-ae62-c22949459909.png)
+> **Dataset :  https://storage.googleapis.com/dqlab-dataset/retail_raw_test.csv**
+> https://codeshare.io/YLrZdQ
 
 ## Evaluasi Andra untuk project yang telah disubmit
 ## Hasil Belajarku 
