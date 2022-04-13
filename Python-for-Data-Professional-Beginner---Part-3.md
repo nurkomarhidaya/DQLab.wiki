@@ -375,5 +375,7 @@ Keesokan harinya, aku menerima kabar mengejutkan sekaligus membahagiakan dari Se
 ## Studi Kasus dari Senja
 Di perusahaan ini, seorang analis data yang masuk umumnya berusia 21, memiliki pendapatan senilai 6.500.000 dan insentif lembur senilai 100.000. Kemudian, untuk seorang ilmuwan data yang masuk umumnya berusia 25, memiliki pendapatan senilai 12.000.000, dan insentif lembur senilai 150.000. Di sisi lain, untuk tenaga lepas, hanya terdapat pendapatan umum senilai 4.000.000 untuk pembersih data dan 2.500.000 untuk dokumenter teknis. 
 
+> ![image](https://user-images.githubusercontent.com/36031213/163082189-2c14a63e-37d9-4ca5-8e92-9163e8d98b97.png)
+
 ## Hasil Belajarku
 ## Journey Belajar
