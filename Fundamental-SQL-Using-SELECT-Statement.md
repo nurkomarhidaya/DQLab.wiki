@@ -333,6 +333,10 @@ Berikut adalah contoh yang sama dari sub-chapter sebelumnya, dimana untuk mengub
 > ![image](https://user-images.githubusercontent.com/36031213/163090821-e297fda8-e38f-4e81-a945-f27c906ff2ad.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163090870-b8b15005-479f-4f50-99cb-c64442c528f9.png)
 
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163090963-31dbcdf0-d85b-4cfc-a023-e2e844ed81c3.png)
+
+
 
 
 
@@ -341,17 +345,6 @@ Berikut adalah contoh yang sama dari sub-chapter sebelumnya, dimana untuk mengub
 
 
 NURKOMAR HIDKXCHCHXKHKV
-
-## Quiz: Mana penggunaan Variasi Alias yang benar ?
-
-Mana penggunaan variasi alias yang benar untuk perintah SELECT berikut?
-
-JAWABAN - SELECT kode_produk as kode, nama_produk as nama FROM ms_produk;
-
-* SELECT * as kode FROM ms_produk;
-* SELECT * kode FROM ms_produk;
-* SELECT kode_produk as kode, nama_produk as nama FROM ms_produk;
-* SELECT * as * FROM ms_produk;
 
 ## Menggabungkan Prefik dan Alias
 
