@@ -86,6 +86,13 @@ Jika kita lihat kembali, ternyata nomor handphone yang ada pada data csv kita me
 > ![image](https://user-images.githubusercontent.com/36031213/163111374-4fbc3f9b-7c1d-41a5-a48e-0f3ff24e3e0a.png)
 
 ## Transform Bagian V - Nama Tim
+Dataset saat ini belum memuat nama tim, dan rupanya dari tim Data Analyst membutuhkan informasi terkait nama tim dari masing-masing peserta.
+
+Diketahui bahwa nama tim merupakan gabungan nilai dari kolom **first_name, last_name, country dan institute**.
+
+Tugas Anda yakni buatlah kolom baru dengan nama **team_name **yang memuat informasi nama tim dari peserta.
+> ![image](https://user-images.githubusercontent.com/36031213/163111536-8c3c8e7b-5357-42db-a37f-1edf29625ec5.png)
+
 ## Transform Bagian VI - Email
 ## Transform Bagian VII - Tanggal Lahir
 ## Transform Bagian VIII - Tanggal Daftar Kompetisi
