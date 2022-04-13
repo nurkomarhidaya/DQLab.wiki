@@ -379,23 +379,8 @@ Untuk UNION seperti yang sudah dijelaskan, digunakan ketika ingin menggabungkan 
 
 Pada proses penggabungan UNION, tidak terdapat penambahan kolom tetapi jumlah baris/rows yang akan bertambah
 
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Quis
-”Aksara, kamu kan sudah belajar JOIN dan UNION nih. Nah, untuk menguji pemahaman kamu tentang JOIN dan UNION, saya punya tantangan buat kamu. Kira - kira dari pernyataan berikut, manakah yang tidak menunjukkan perbedaan antara UNION dan JOIN?” tanya Senja mengetesku kecil-kecilan.
-
-Pilihlah pernyataan yang sesuai berikut ini:
-
-JAWABAN : JOIN secara horizontal tanpa relasi, dan UNION secara vertikal.
-
-* JOIN menggabungkan 2 tabel atau lebih berdasarkan baris yang saling berelasi/terkait sedangkan UNION menggabungkan 2 tabel secara vertikal.
-* JOIN menggabungkan kolom - kolom dari dua tabel atau lebih menjadi satu tabel sedangkan UNION menggabungkan baris dari dua tabel atau lebih menjadi satu tabel.
-* Untuk melakukan JOIN, jumlah kolom dari kedua tabel tidak harus sama tetapi paling tidak satu kolom dari kedua tabel memiliki relation/atribut yang sama; sedangkan untuk melakukan UNION, jumlah, posisi kolom, tipe data dan domain dari kedua tabel harus sama.
-* JOIN secara horizontal tanpa relasi, dan UNION secara vertikal.
-
+> ![image](https://user-images.githubusercontent.com/36031213/163108891-7adbf5a4-c23f-4c88-a72d-51971a527b83.png)
 
 ## Kesimpulan
 Pada chapter **UNION **ini telah dipelajari bagaimana menggabungkan dua tabel secara vertikal (bertambah barisnya). Tentunya ada syarat yang harus dipenuhi oleh kedua tabel yang digabungkan dengan UNION, yaitu:
@@ -408,7 +393,12 @@ Selain itu, mempelajari bagaimana penyelerasan kolom sehingga record/baris yang 
 
 Perbedaan mendasar dari JOIN dan UNION adalah JOIN menggabungkan 2 tabel atau lebih berdasarkan baris yang saling berelasi/terkait sedangkan UNION menggabungkan 2 tabel secara vertikal. 
 
-------------------------
+
+
+
+
+NURKOMAR dgdfd
+------------------
 # 4. Mini Project
 ## Pendahuluan
 “Sudah bisa menjawab kuis-kuisnya, Aksara?”
