@@ -69,6 +69,14 @@ Untuk menyediakan informasi tersebut, buatlah kolom baru bernama city yang didap
 > ![image](https://user-images.githubusercontent.com/36031213/163111001-2f49a251-dcab-45b6-a0e4-76a2dfa951f8.png)
 
 ## Transform Bagian III - Github
+Salah satu parameter untuk mengetahui proyek apa saja yang pernah dikerjakan oleh peserta yaitu dari _git repository_ mereka.
+
+Pada kasus ini kita menggunakan profil _github _sebagai parameternya. Tugas Anda yaitu membuat kolom baru bernama **github_profile** yang merupakan _link _profil _github _dari peserta.
+
+Diketahui bahwa profil github mereka merupakan gabungan dari **first_name **dan **last_name **yang sudah di-lowercase. 
+
+> ![image](https://user-images.githubusercontent.com/36031213/163111154-4485b641-ac68-423a-9d99-8116cc881c1f.png)
+
 ## Transform Bagian IV - Nomor Handphone
 ## Transform Bagian V - Nama Tim
 ## Transform Bagian VI - Email
