@@ -8,8 +8,9 @@
 ## Kesamaan 2 statement SQL
 > ![image](https://user-images.githubusercontent.com/36031213/163117345-7a49eb30-48fc-4a0d-b1fa-ebf4565b685e.png)
 
-
 ## Union
+> ![image](https://user-images.githubusercontent.com/36031213/163117494-1810fc87-8556-4ba2-bf32-d4c522c6a9a0.png)
+
 ## Inner Join
 ## Produk DQLab Mart
 ## Thumb drive di DQLab Mart
