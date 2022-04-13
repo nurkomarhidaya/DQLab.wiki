@@ -27,7 +27,10 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163117957-a26b4222-737b-47c2-a103-ff81bfac6a8d.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163117997-0c1c5fe7-3e93-44f9-bffe-5fd4b7f3badf.png)
 
-## Mengurutkan Nama Pelanggan Tanpa Gelar
+## Mengurutkan Nama Pelanggan 
+> ![image](https://user-images.githubusercontent.com/36031213/163118196-47eddb86-c5c9-4bdb-9c6b-75669614108e.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163118245-324fee81-78e9-49a0-bd5f-9253568960cf.png)
+
 ## Nama Pelanggan yang Paling Panjang
 ## Nama Pelanggan yang Paling Panjang dengan Gelar
 ## Kuatitas Produk yang Banyak Terjual
