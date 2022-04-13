@@ -144,6 +144,21 @@ Keterangan:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163099561-e210aa37-2ee8-49e4-85a2-299570375d83.png)
 
+## Fungsi Text - SUBSTR()
+Fungsi Text SUBSTR()
+
+Syntax: 
+> `SELECT SUBSTR(columnName, Start Index, Number of string to be extract)`
+> `FROM TableName; `
+
+Keterangan:
+* _columnName _--> nama kolom yang akan dicari substring-nya
+* _Start Index_ --> indeks dari text yang dimiliki (dimulai dari 1)
+* _Number of string to be extract_ --> jumlah karakter atau beberapa karakter yang akan diambil.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163099723-81e61b36-2566-4af4-a2df-d6bd8236fe78.png)
+
+
 
 
 
@@ -155,22 +170,6 @@ Keterangan:
 
 
 NURKOAMRJHJHJSHD
-
-## Fungsi Text - SUBSTR()
-Fungsi Text SUBSTR()
-
-Syntax: 
-
-`SELECT SUBSTR(columnName, Start Index, Number of string to be extract)`
-`FROM TableName; `
-
-Keterangan:
-* columnName --> nama kolom yang akan dicari substring-nya
-* Start Index --> indeks dari text yang dimiliki (dimulai dari 1)
-* Number of string to be extract --> jumlah karakter atau beberapa karakter yang akan diambil.
-
-Contoh : 
-`Select StudentID, SUBSTR(FirstName,2,3) as Initial from students`
 
 ## Fungsi Text - LENGTH()
 Syntax: 
