@@ -287,17 +287,6 @@ Kemudian aku membentuk kolom **total** yang merupakan hasil perkalian setiap bar
 
 > ![image](https://user-images.githubusercontent.com/36031213/163107166-1b14259a-00a1-497c-82d3-03b3699a32a5.png)
 
-
-
-
-
-
-
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Kesimpulan
 Pada chapter **INNER JOIN** ini kita telah mempelajari bagaimana menggabungkan dua tabel berdasarkan key column-nya.
 
@@ -306,7 +295,11 @@ Pada chapter **INNER JOIN** ini kita telah mempelajari bagaimana menggabungkan d
 
 Untuk chapter selanjutnya kita akan menggabungkan tabel dengan menggunakan **UNION**.
 
--------------------
+
+
+
+NURKOMAR dgdfd
+------------------
 # 3. UNION
 ## Pendahuluan
 Aku sedang mengerjakan kuis-kuis kecil ketika Senja datang membawa dua gelas minuman hangat. Dari aromanya bisa kutebak kalau itu kopi.
