@@ -325,20 +325,23 @@ Aku sedang mengerjakan kuis-kuis kecil ketika Senja datang membawa dua gelas min
 > ![image](https://user-images.githubusercontent.com/36031213/163107572-b8183a53-dd85-4bf5-af09-993126a29f9a.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163107597-ce9a0fef-77bf-4dd9-a776-08da44ee2d9b.png)
 
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Menggunakan UNION
 Kedua **tabel_A** dan **tabel_B** sudah memiliki jumlah kolom yang sama, dan juga urutan posisi kolom juga sama, jadi bisa langsung menggabungkan kedua kolom tersebut dengan menambahkan **UNION**. 
 
 Ketikkanlah kode berikut di code editor:
 
-`SELECT * FROM tabel_A`
-`UNION`
-`SELECT * FROM tabel_B;`
+> `SELECT * FROM tabel_A`
+> `UNION`
+> `SELECT * FROM tabel_B;`
 
+> ![image](https://user-images.githubusercontent.com/36031213/163107762-2bcd9410-f494-45f8-a3b6-288f23557716.png)
+
+
+
+
+
+NURKOMAR dgdfd
+------------------
 Tugas Praktek:
 
 Lakukanlah hal yang sama dengan yang dicontohkan, akan dipilih kode_pelanggan = 'dqlabcust03' sebagai kondisinya. 
