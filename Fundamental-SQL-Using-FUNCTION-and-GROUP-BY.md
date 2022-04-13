@@ -121,6 +121,15 @@ Aku segera mengecek kotak masuk emailku.
 “Untuk  bahan praktik, kita akan mencoba beberapa fungsi saja yang sering digunakan saja, Aksara, yang ini,” tambah Senja sembari menunjuk tabel fungsinya untukku:
 > ![image](https://user-images.githubusercontent.com/36031213/163099185-238a6a0d-b3d8-438e-b781-32b32aa203e0.png)
 
+## Fungsi Text - COUNCAT()
+Fungsi CONCAT()
+
+Syntax: 
+> `SELECT CONCAT(ColumnName1, ColumnName2, ColumnNameN)  `
+> `FROM TableName`; 
+
+> ![image](https://user-images.githubusercontent.com/36031213/163099381-c2ebd78b-a295-444d-b09f-fc045bbc1aa8.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163099414-51ceb597-721c-49ca-a208-9b515da484ee.png)
 
 
 
@@ -133,17 +142,6 @@ Aku segera mengecek kotak masuk emailku.
 
 
 NURKOAMRJHJHJSHD
-
-## Fungsi Text - COUNCAT()
-Fungsi CONCAT()
-
-Syntax: 
-
-`SELECT CONCAT(ColumnName1, ColumnName2, ColumnNameN)  `
-`FROM TableName`; 
-
-Contoh:
-`Select StudentID,CONCAT(FirstName, LastName) as Name, Semester1, Semester2, MarkGrowth from students`
 
 ## Fungsi Text - SUBSTRING_INDEX()
 Syntax: 
