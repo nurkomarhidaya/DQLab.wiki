@@ -244,22 +244,14 @@ Tak kusangka penggunaan INNER JOIN ini banyak sekali langkah per langkahnya. Unt
 
 > `SELECT * FROM tr_penjualan  INNER JOIN ms_produk  ON tr_penjualan.kode_produk = ms_produk.kode_produk`
 
-
-
-
-
-
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Memahami Proses dan Hasil Query dengan INNER JOIN
 “Lanjut ya, Aksara. Kita ngejar supaya materi ini bisa kamu kuasai hari ini juga,” ujar Senja.
 
 Aku pun kembali serius menekuri layar laptop dan isi modul.
 
 “Perhatikan tabel hasil query pada tugas praktek sebelumnya, apakah perbedaan antara tabel sebelum penggabungan dengan INNER JOIN dan setelah penggabungan?”
+> ![image](https://user-images.githubusercontent.com/36031213/163106523-2da6b3e3-0bc7-46f9-88c9-f4a3b6186fca.png)
+
 “Sekarang seluruh kolom dari kedua tabel berada di satu tabel dan berisi seluruh kolom - kolom dari kedua tabel. Jadi, Aku juga dapat dengan mudah mengidentifikasi nama produk dari setiap kode produk yang dibeli oleh customer.”
 
 “Iya, benar sekali, Aksara. Sekarang perhatikan lebih lanjut dan bandingkan antara kolom **kode_produk** pada hasil query dengan INNER JOIN di atas, dengan kolom **kode_produk** pada tabel **ms_produk**. Menurutmu apa yang berbeda?”
@@ -276,35 +268,23 @@ Bibir Senja melengkung. Aku bisa mendapati senyum puas Senja atas jawabanku. Sen
 
 ## Syntax INNER JOIN - Memilih Beberapa Kolom Untuk Ditampilkan
 “Satu lagi, Aksara. Sementara itu, jika kita ingin menampilkan beberapa kolom saja dari tabel hasil penggabungan, maka syntax SQL dari INNER JOIN dinyatakan sebagai berikut ini.”
+> ![image](https://user-images.githubusercontent.com/36031213/163106605-e8863e96-0217-46d1-9ddd-9b5cf1a08f06.png)
 
-`SELECT tabel1.nama_kolom1, tabel1.nama_kolom2, ...., tabel2.nama_kolom2, ....,`
-`FROM tabel1`
-`INNER JOIN tabel2`
-`ON tabel_1.nama_kolom1 = tabel2.nama_kolom1;`
+> ![image](https://user-images.githubusercontent.com/36031213/163106666-e13d3433-49a6-46f7-b6b8-2a229fd089e1.png)
 
-Bagian query
+> ![image](https://user-images.githubusercontent.com/36031213/163106723-17910ae3-f02c-4622-b173-5e5cd53fcb69.png)
 
-`SELECT tabel1.nama_kolom1, tabel1.nama_kolom2, ..., tabel2.nama_kolom2, .... `
-`FROM tabel1`
 
-menghendaki pemilihan kolom mana saja dari kedua tabel yang akan digabungkan. Disini diperlukan penggunaan prefix nama tabelnya.
 
-Selanjutnya, bagian query
 
-`INNER JOIN tabel2`
 
-digunakan untuk menggabungkan tabel1 dengan tabel2.
 
-Akhirnya, bagian query
 
-`ON tabel_1.nama_kolom1 = tabel2.nama_kolom1;`
 
-adalah acuan penggabungan **tabel1** dan **tabel2** berdasarkan kolom yang memiliki tingkat kecocokan yang tinggi. Kedua kolom dengan tingkat kecocokan yang tinggi pada masing-masing tabel disebut juga dengan **key column**. 
 
-Catatan:
 
-Perlu diperhatikan jika menampilkan kolom dengan nama yang sama di kedua tabel, maka pada bagian Select, tidak bisa hanya mengetikkan nama kolom saja, tetapi juga harus didahului oleh prefix nama tabel dimana kolom itu berasal untuk menghindari error karena ambiguitas," Senja mengingatkanku sekali lagi.
-
+NURKOMAR dgdfd
+------------------
 ## Tugas Praktek: Menggunakan INNER JOIN (3/3)
 “Oke, semua dariku sudah. Sekarang silakan dipraktikkan pada code editor untuk menggabungkan tabel **tr_penjualan** dan **ms_produk** dengan kolom yang ditampilkan dari tabel **tr_penjualan** adalah **kode_transaksi, kode_pelanggan, kode_produk, qty**. Untuk tabel **ms_produk** tampilkan kolom **nama_produk** dan **harga**." 
 
