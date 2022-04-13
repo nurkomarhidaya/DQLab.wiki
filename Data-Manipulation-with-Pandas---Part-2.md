@@ -152,6 +152,11 @@ Teknik agregasi diperlukan ketika mau melihat dataset dengan view yang berbeda, 
 
 
 ## Groupby dengan Custom Aggregations by dict
+> ![image](https://user-images.githubusercontent.com/36031213/163157896-e16a38ac-a2fa-404e-a173-bbf2cdc3635c.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163157939-42186885-2bc3-416a-8805-3f7c782f0720.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163157997-17d9f918-8f7d-41e4-90e0-ee6392211388.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163158076-128aadda-9202-4480-9a00-e6b337757948.png)
+
 ## Quiz
 
 # 4. Time Series in Pandas
