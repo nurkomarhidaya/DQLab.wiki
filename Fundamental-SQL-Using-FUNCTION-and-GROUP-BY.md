@@ -88,6 +88,18 @@ Syntax:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163098623-31e694da-ded3-43f5-a647-2e8f5b259597.png)
 
+## Fungsi Skalar Matematika - SQRT()
+Fungsi SQRT()
+
+Syntax: 
+
+> `SELECT SQRT(ColumnName) `
+> `FROM TableName; `
+
+> ![image](https://user-images.githubusercontent.com/36031213/163098868-7596c6c3-a669-4d72-9668-179b2d5998c5.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163098905-addf647a-2df5-4519-baba-8d01bab3f492.png)
+
+
 
 
 
@@ -97,22 +109,6 @@ Syntax:
 
 
 NURKOAMRJHJHJSHD
-## Fungsi Skalar Matematika - SQRT()
-Fungsi SQRT()
-
-Syntax: 
-
-`SELECT SQRT(ColumnName) `
-`FROM TableName; `
-
-Contoh: 
-`select StudentID, FirstName, LastName, SQRT(Semester1) as Semester1, Semester2, MarkGrowth from students`
-
-### Tugas:
-Ketiklah contoh yang diberikan pada baris di atas pada live code editor.
-`select StudentID, FirstName, LastName, SQRT(Semester1) as Semester1, Semester2, MarkGrowth from students`
-Output:
-
 ## Tugas Peraktek
 Tugas:
 Gunakan fungsi MOD() untuk menghitung nilai sisa jika nilai Semester1 dibagi 2 dan fungsi EXP() untuk menghitung nilai eksponensial dari nilai MarkGrowth. Gunakan kedua fungsi tersebut dalam satu SELECT-Statement. 
