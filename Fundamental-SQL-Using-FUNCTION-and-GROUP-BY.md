@@ -34,9 +34,12 @@ Aku mengangguk. “Oke, Nja. Sejauh ini paham. Aku coba pelajari lagi yah moduln
 
 “Untuk mengecek fungsi-fungsi apa saja yang bisa dilakukan di SQL, kita bisa membuka dokumentasi fungsi SQL di sini: https://www.postgresql.org/docs/9.5/functions-math.html, untuk postgresql database dan di sini: https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html, untuk mysql database. Nah, sebagai bahan praktik kamu agar lebih paham kamu bisa coba beberapa fungsi saja yang umumnya digunakan seperti ini,” ujar Senja sambil mengajakku menyimak isi tampilan layar laptopnya:
 
-Untuk memudahkan pemahaman, aku diberikan Senja tabel dummy berisi nilai siswa semester 1 dan 2 di suatu sekolah. Berikut contoh penggunaan fungsi skalar dengan menggunakan tabel dummy: 
+> ![image](https://user-images.githubusercontent.com/36031213/163096923-fe4d52bf-286b-4148-a417-e534e06c9170.png)
 
+Untuk memudahkan pemahaman, aku diberikan Senja tabel dummy berisi nilai siswa semester 1 dan 2 di suatu sekolah. Berikut contoh penggunaan fungsi skalar dengan menggunakan tabel dummy: 
 Tabel: **students**
+> ![image](https://user-images.githubusercontent.com/36031213/163096970-7fb21afd-63a3-4269-8d10-a34da57d7872.png)
+
 
 ## Fungsi Skalar Matematika - ABS()
 Fungsi **ABS( )**
