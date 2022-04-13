@@ -7,10 +7,14 @@
 
 Seperti yang bisa kutebak, aku harus memahami modul dan pembelajaran baru ini sendiri. Karena kulihat Andra sudah melengang pergi setelah memberi intruksi sederhana seperti itu. Tak apa, perlahan aku terbiasa juga belajar mandiri. Walau memang lebih nyaman kalau dibimbing, hehehe.
 
-
-
 ## Memanggil Library Pandas
+> ![image](https://user-images.githubusercontent.com/36031213/163130744-cede4072-2e4b-4034-a2de-8226dbf887ce.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163130787-71a92784-b6ed-4824-bfe0-8f33eb8c02b2.png)
+
 ## DataFrame & Series
+> ![image](https://user-images.githubusercontent.com/36031213/163130912-8992435f-8700-4f78-854f-045f6af41525.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163131082-d3f8ac3a-8319-4533-9172-c99b5f269c0f.png)
+
 ## Atribut DataFrame & Series -Part1
 ## Atribut DataFrame & Series -Part2
 ## Atribut DataFrame & Series -Part3
