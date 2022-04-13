@@ -106,8 +106,6 @@ https://codeshare.io/qPzmrk
 
 > ![image](https://user-images.githubusercontent.com/36031213/163113939-d5dc248d-8619-4b83-9ae4-2065c91d317d.png)
 
-> ![image](https://user-images.githubusercontent.com/36031213/163114194-6d7a3072-b69e-4e5c-8533-06ec4e6b2f8e.png)
-
 https://codeshare.io/yo80Ml
 
 ## Transform Bagian VIII - Tanggal Daftar Kompetisi
