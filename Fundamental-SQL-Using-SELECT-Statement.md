@@ -451,42 +451,26 @@ Jika dijalankan, maka aku akan mendapatkan tiga baris data sebagai berikut.
 ### Tugas:
 > ![image](https://user-images.githubusercontent.com/36031213/163094495-ed51ce25-2ee0-48dc-8202-9f7ecb76cb79.png)
 
+## Menggunakan Operator END
+
+Jika sebelumnya aku mempelajari Operand OR, aku juga bisa menggunakan operand AND agar dua atau lebih kondisi terpenuhi semuanya. Jika salah satu kondisi tidak terpenuhi, data tidak akan diambil. Secara umum syntaxnya diilustrasikan berikut ini
+
+> 
+
+Berikut adalah contoh dimana kedua kondisi digunakan dengan penghubung AND.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163094705-b604bb36-c12d-4574-9e92-b28d5b8db21c.png)
+
+### Tugas:
+> ![image](https://user-images.githubusercontent.com/36031213/163094767-58380cac-1292-4b76-abee-bcee775e369e.png)
+
+
 
 
 
 
 NURKOMAR HIDKXCHCHXKHKV
 
-
-## Menggunakan Operator END
-
-Jika sebelumnya aku mempelajari Operand OR, aku juga bisa menggunakan operand AND agar dua atau lebih kondisi terpenuhi semuanya. Jika salah satu kondisi tidak terpenuhi, data tidak akan diambil. Secara umum syntaxnya diilustrasikan berikut ini
-
-`Select nama_kolom FROM nama_tabel WHERE kondisi1 AND kondisi2`
-
-Berikut adalah contoh dimana kedua kondisi digunakan dengan penghubung AND.
-
-SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' AND harga > 50000
-
-Jika dijalankan dengan baik, maka akan menampilkan, Tidak ada hasil yang keluar! Loh? Bingung?
-Iya, karena tidak ada nama_produk yang mengandung “Gantungan Kunci DQLab” dan dengan harga di atas 50,000, sehingga tidak ada hasil yang keluar karena kedua kondisi tersebut tidak terpenuhi.
-
-### Tugas:
-Cobalah ganti kondisi contoh di atas dimana harga menjadi lebih kecil dari 50000, dengan nama_produk yang sama.
-
-Kali ini jika dijalankan maka akan memunculkan satu data sebagai berikut.
-
-`SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' AND harga < 50000`
-
-+---------+-------------+-----------------------+-------+
-
-| no_urut | kode_produk | nama_produk           | harga |
-
-+---------+-------------+-----------------------+-------+
-
-|       8 | prod-08     | Gantungan Kunci DQLab | 15800 |
-
-+---------+-------------+-----------------------+-------+ 
 
 ## Quiz: Mana Query Filter dengan OR yang benar ?
 Manakah query Filter berikut menggunakan OR yang benar?
