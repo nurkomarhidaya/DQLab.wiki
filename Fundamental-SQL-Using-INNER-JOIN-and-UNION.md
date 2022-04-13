@@ -353,26 +353,20 @@ Aku diam sebentar untuk menyimak. Tapi, masih ada pertanyaan yang mengganjal di 
 
 Jika terdapat perbedaan nama kolom antara SELECT-statement pertama dan SELECT-statement kedua, maka secara default akan digunakan nama kolom dari SELECT-statement yang pertama.
 
-
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Menggunakan UNION dan menyelaraskan Kolom-Kolomnya
 
 Senja menyerahkan tugas praktik sederhana untuk menguji materi ini. Sekilas kubaca pertanyaan dan perintahnya tidak sulit. Baiklah, mari langsung terapkan ilmunya!
 
 Ketikkan syntax query di bawah pada Code Editor, untuk melihat hasil dari penggabungan tabel (UNION) dengan menyelaraskan kolom. 
 
-Code Editor : 
+> ![image](https://user-images.githubusercontent.com/36031213/163108538-122cf265-3011-4e53-aa34-35cf9e1749b7.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163108573-faeefb8e-d2c2-4a13-aade-b08c9b07bd7e.png)
 
-`SELECT CustomerName, ContactName, City, PostalCode `
-`FROM Customers`
-`UNION`
-`SELECT SupplierName, ContactName, City, PostalCode`
-`FROM Suppliers;`
 
+
+
+NURKOMAR dgdfd
+------------------
 ## Perbedaan antara UNION dan JOIN
 Setelah mengerjakan tugas, aku jadi teringat materiku sebelumnya mengenai JOIN. Sebenarnya kalau dipikir-pikir fungsi keduanya tampak mirip. Jadi, kapan waktu yang tepat untuk memaki salah satu darinya? Aku memutuskan menanyakan hal ini pada Senja.
 
