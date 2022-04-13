@@ -65,6 +65,18 @@ Syntax:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163098404-132498f0-dbf7-4df2-8352-7f8f5c615b80.png)
 
+## Fungsi Skalar Matematika - FLOOR()
+Fungsi FLOOR()
+
+Syntax: 
+> `SELECT FLOOR(ColumnName)  `
+> `FROM TableName;`
+
+> ![image](https://user-images.githubusercontent.com/36031213/163098491-06b11e31-7181-4a79-9ae2-ada7b12bddbd.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163098519-4d3810a5-f6c6-490c-8274-8ab7d4bb65e7.png)
+
+
 
 
 
@@ -72,24 +84,6 @@ Syntax:
 
 
 NURKOAMRJHJHJSHD
-## Fungsi Skalar Matematika - FLOOR()
-Fungsi FLOOR()
-
-Syntax: 
-
-`SELECT FLOOR(ColumnName)  `
-`FROM TableName;`
-
-Contoh.
-`Select StudentID, Firstname, LastName, FLOOR(Semester1) as Semester1, FLOOR(Semester2) as Semester2, MarkGrowth from students`
-
-### Tugas:
-Ketiklah contoh yang diberikan pada baris di atas pada live code editor.
-
-`Select StudentID, Firstname, LastName, FLOOR(Semester1) as Semester1, FLOOR(Semester2) as Semester2, MarkGrowth from students`
-
-Output: 
-
 ## Fungsi Skalar Matematika - ROUND()
 Fungsi **ROUND()**
 
