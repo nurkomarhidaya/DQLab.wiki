@@ -6,7 +6,8 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163117072-425325ce-1772-4d76-bb67-f5b067ea231c.png)
 
 ## Kesamaan 2 statement SQL
-> ![image](https://user-images.githubusercontent.com/36031213/163117192-991faac9-2a5c-484b-8224-275ccc211d74.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163117345-7a49eb30-48fc-4a0d-b1fa-ebf4565b685e.png)
+
 
 ## Union
 ## Inner Join
