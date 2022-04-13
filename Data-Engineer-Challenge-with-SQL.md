@@ -1,7 +1,13 @@
 # 1. Test SQL - MySQL Dialect
 ## Left Join
+> ![image](https://user-images.githubusercontent.com/36031213/163116987-89b2eeaf-f98c-444d-91a0-4c5af2c3c31a.png)
+
 ## Righ Join
+> ![image](https://user-images.githubusercontent.com/36031213/163117072-425325ce-1772-4d76-bb67-f5b067ea231c.png)
+
 ## Kesamaan 2 statement SQL
+> ![image](https://user-images.githubusercontent.com/36031213/163117192-991faac9-2a5c-484b-8224-275ccc211d74.png)
+
 ## Union
 ## Inner Join
 ## Produk DQLab Mart
