@@ -52,8 +52,8 @@ Akan dibahas satu persatu dalam subbab berikutnya.
 > ![image](https://user-images.githubusercontent.com/36031213/163147243-87b13155-39b8-492d-ad16-08dada3a8647.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163147295-785ec7e3-00bf-4f81-9eff-4011b8f5fa67.png)
 
-
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/163147532-9c8c4451-065b-4e30-bab3-447f62a8dfac.png)
 
 # 2. Pivot, Melt, Stack & Unstack
 ## Pendahuluan
