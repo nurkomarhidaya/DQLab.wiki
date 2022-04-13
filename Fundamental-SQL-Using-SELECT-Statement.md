@@ -233,36 +233,19 @@ Sebagai contoh, aku bisa menggunakan perintah LIMIT untuk membatasi pengambilan 
 
 > ![image](https://user-images.githubusercontent.com/36031213/163087759-dd6264ec-429a-43a7-ae8f-e3199d32ae36.png)
 
-
-
-NURKOMAR HIDKXCHCHXKHKV
-
-
 Jika berjalan dengan lancar, akan terlihat hasil tiga data pertama yang ditampilkan seperti berikut
 Terlihat hanya tiga baris data pertama yang ditampilkan dari keseluruhan sepuluh baris data yang ada.
 
 ### Tugas:
-Ambillah lima data teratas dari kolom nama_produk dan harga.
+> ![image](https://user-images.githubusercontent.com/36031213/163087848-0d91d2f7-6bbf-40d9-a047-51feaef5acb6.png)
 
-Jika perintah yang diketikkan berjalan dengan benar, maka Live Code Editor Console akan menampilkan hasil seperti berikut.
+> ![image](https://user-images.githubusercontent.com/36031213/163087927-c23a4afc-1deb-465c-a345-d5d2951d9e69.png)
 
-+--------------------------+--------+
 
-| nama_produk              | harga  |
 
-+--------------------------+--------+
 
-| Kotak Pensil DQLab       |  62500 |
+NURKOMAR HIDKXCHCHXKHKV
 
-| Flashdisk DQLab 64 GB    |  55000 |
-
-| Gift Voucher DQLab 100rb | 100000 |
-
-| Flashdisk DQLab 32 GB    |  40000 |
-
-| Gift Voucher DQLab 250rb | 250000 |
-
-+--------------------------+--------+
 
 ## Quiz: Mana penggunaan limit berikut yang benar ?
 Perintah berikut mana yang benar untuk mengambil data sejumlah 4 baris data untuk seluruh kolom?
