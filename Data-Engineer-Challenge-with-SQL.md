@@ -44,6 +44,9 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163120406-e3cbdf27-7c68-46e4-a4b6-974dd91fabad.png)
 
 ## Kuatitas Produk yang Banyak Terjual
+> ![image](https://user-images.githubusercontent.com/36031213/163120509-7b1fe8bd-e4be-4cd6-9bb7-5dc5a473cad8.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163120551-4286aea2-9d5b-4322-97f6-310a88dc26cb.png)
+
 ## Pelanggan Paling Tinggi Nilai Belanjanya
 ## Pelanggan yang belum Pernah Berbelanja
 ## Transaksi Belanja dengan Daftar Belanja lebih dari1
