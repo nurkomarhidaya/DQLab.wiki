@@ -104,18 +104,6 @@ Syntax:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163099087-782467e6-fa02-4ee0-bf1e-728a0351fa8c.png)
 
-
-
-
-
-
-
-
-
-
-
-NURKOAMRJHJHJSHD
-
 # Fungsi Text di SQL
 ## Fungsi Text
 “Aku sudah cukup paham soal fungsi skalar matematika, Nja. Thank you!”
@@ -131,14 +119,20 @@ Aku menarik napas panjang, kukira fungsi skalar hanya tadi saja.
 Aku segera mengecek kotak masuk emailku.
 
 “Untuk  bahan praktik, kita akan mencoba beberapa fungsi saja yang sering digunakan saja, Aksara, yang ini,” tambah Senja sembari menunjuk tabel fungsinya untukku:
-* concat() : Menggabungkan semua argumen/input, NULL value akan diabaikan, Contok ( concat('abcde',2, NULL,22), Hasilnya : abcde222 )
-* split_part() : Membagi string/text berdasarkan delimiter/pemisahan yang ditentukan, kemudian mengembalikan value berdasrkan posisi string yang diinginkan (hitungan posisi mulai dari 1). Contoh : split_part('abc@def@ghi','@',2) - hailnya : def
-* substr() : mengektrak karakter/string yang diinginkan, Contoh : substr('alhabet', 3, 2) - hasilnya : ph
-* length() : Menghitung jumlah karakter dalam string/text, Contoh : length('jose') - Hasilnya : 4
-* replace() : Mengganti karakter dalam suatu string, COntoh : replace ('abcdefabcdef', 'cd', 'XX') - Hasil : abXXefabXXef
-* trim() : Menghapus karakter dalam suatu string, Contoh : 
-* upper() : mengubah huruf kecil ke huruf besar , Contoh : upper('tom') - HASIL (TOM)
-* lower() : Mengubah huruf besar ke huruf kecil , Contoh : lower ('TOM') - Hasil (tom)
+> ![image](https://user-images.githubusercontent.com/36031213/163099185-238a6a0d-b3d8-438e-b781-32b32aa203e0.png)
+
+
+
+
+
+
+
+
+
+
+
+
+NURKOAMRJHJHJSHD
 
 ## Fungsi Text - COUNCAT()
 Fungsi CONCAT()
