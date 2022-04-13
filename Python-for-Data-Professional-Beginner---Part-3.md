@@ -377,6 +377,8 @@ Di perusahaan ini, seorang analis data yang masuk umumnya berusia 21, memiliki p
 
 > ![image](https://user-images.githubusercontent.com/36031213/163082189-2c14a63e-37d9-4ca5-8e92-9163e8d98b97.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163082639-0aaa8805-ba9b-42a0-8d99-3abe9bcc5d11.png)
+
 https://codeshare.io/oQDnDM
 
 ## Hasil Belajarku
