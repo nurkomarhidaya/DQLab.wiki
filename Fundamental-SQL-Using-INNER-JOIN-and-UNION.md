@@ -53,15 +53,11 @@ Aku pun kembali mengambil alih laptop
 ## Quiz: 
 > ![image](https://user-images.githubusercontent.com/36031213/163103444-803b2147-4f2e-4988-a91c-5485534f1a7a.png)
 
-
-
-
-
-NURKOMAR dgdfd
 ## Key Columns
 Penjelasan selanjutnya adalah mengenai key columns dan bagaimana penggunaannya dalam menggabungkan kedua tabel.
 
 Perhatikan kembali tabel **ms_item_warna** dan **ms_item_kategori** yang telah ditemui pada pembahasan sebelumnya.
+> ![image](https://user-images.githubusercontent.com/36031213/163103696-e7bff69d-7827-43e7-b415-cf9c3cefc25a.png)
 
 Dari rangkaian pembahasan sebelumnya, dapat disimpulkan bahwa kedua tabel tersebut memiliki hubungan/relasi yaitu pada kolom **nama_barang** (tabel ms_item_warna) dan kolom **nama_item** (tabel ms_item_kategori) karena banyak kecocokan dari isi data.
 
@@ -71,10 +67,18 @@ Kedua kolom ini untuk selanjutnya disebut sebagai **kolom kunci** atau **_key co
 Saatnya  mempraktekkan penggabungan tabel ms_item_kategori dan ms_item_warna menggunakan key columns.
 
 Cobalah tuliskan query berikut di code editor:
-`Select * from ms_item_kategori, ms_item_warna where nama_barang = nama_item`
+> `Select * from ms_item_kategori, ms_item_warna where nama_barang = nama_item`
+
+Jika query yang ditunjukkan dengan benar diketikkan maka akan mendapatkan hasil berikut .
+> ![image](https://user-images.githubusercontent.com/36031213/163103776-afe1306f-dfbb-41d4-9d3e-6f92426e0187.png)
 
 Dapat dilihat **hasil dari penggabungan dua tabel** tersebut yaitu berupa **tabel baru dengan empat kolom dan enam baris data**. Perlu diketahui bahwa penggabungan ini bersifat sementara artinya tabel asli di database tidak mengalami perubahan, dan tabel baru hasil penggabungan ini juga tidak serta merta tersimpan di database.  
 
+
+
+
+
+NURKOMAR dgdfd
 ## Penjelasan Query Penggabungan Tabel
 Penggabungan dua tabel menjadi satu tabel baru menggunakan query **SELECT** pada subbab sebelumnya dilakukan dengan cara berikut:
 
