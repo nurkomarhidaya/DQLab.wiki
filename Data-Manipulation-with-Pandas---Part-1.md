@@ -82,6 +82,8 @@ Terdapat sangat banyak file yang dapat dibaca/dapat disimpan oleh Pandas, tapi a
 > ![image](https://user-images.githubusercontent.com/36031213/163133608-ff4cce8c-26eb-4316-a574-ef7f628ac86b.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163133696-4d2dbd0e-e5e4-49f6-889d-b7a102947faa.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163133825-34ba3ee9-f12c-448e-810e-33f4103129ec.png)
+
 ## Read Dataset - Excel
 ## Read Dataset - JSON
 ## Read Dataset - SQL
