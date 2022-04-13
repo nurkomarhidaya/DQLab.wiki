@@ -301,6 +301,22 @@ Untuk mengambil nama kolom nama_produk data dari tabel ms_produk dengan penulisa
 
 > ![image](https://user-images.githubusercontent.com/36031213/163089209-331ad3db-05dc-44fc-b2fd-5813f4a2736e.png)
 
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163089389-495d1227-cedf-48b1-a8c1-d3ed5a593b5e.png)
+
+## menggunakan alias pada kolom
+Selain prefix, aku dapat mengubah identitas nama kolom yang diambil dengan SELECT dengan menggunakan keyword AS. Ini dinamakan alias. Perubahan nama tabel bersifat temporary, artinya hanya berubah ketika mengambil/meng-query data, sedangkan nama kolom di tabel dalam database tidak akan berubah.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163089472-e08a68d2-8176-4ffa-bfdd-7f8cf6c23728.png)
+
+Berikut adalah contoh untuk mengubah nama kolom dari **kode_produk** menjadi **product_code** dari table **ms_produk**.
+> ![image](https://user-images.githubusercontent.com/36031213/163089614-d52697f4-bc7b-4ebe-9933-2ff4dfc59555.png)
+
+### Tugas:
+> ![image](https://user-images.githubusercontent.com/36031213/163089673-7cdf770b-6664-4fc6-aaf4-b8d7fc023e1b.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163089764-c81f9c93-d0f6-4ee2-958a-a5a84b44bdf0.png)
+
 
 
 
@@ -310,68 +326,6 @@ Untuk mengambil nama kolom nama_produk data dari tabel ms_produk dengan penulisa
 NURKOMAR HIDKXCHCHXKHKV
 
 
-
-## Quiz: Mana pengguna Prefix berikut yang benar ?
-Mana saja perintah SELECT berikut dengan penggunaan prefix yang benar?
-
-JAWABAN - SELECT ms_produk.* FROM ms_produk;
-
-* SELECT ms_produk.* FROM ms_produk;
-* SELECT *.kode_produk FROM ms_produk;
-* SELECT ms_p.nama_produk FROM ms_produk;
-* SELECT kode_produk, nama_produk FROM ms_produk LIMIT 4;
-
-## menggunakan alias pada kolom
-Selain prefix, aku dapat mengubah identitas nama kolom yang diambil dengan SELECT dengan menggunakan keyword AS. Ini dinamakan alias. Perubahan nama tabel bersifat temporary, artinya hanya berubah ketika mengambil/meng-query data, sedangkan nama kolom di tabel dalam database tidak akan berubah.
-
-`SELECT nama_kolom AS nama_kolom_baru FROM nama_tabel;`
-
-Berikut adalah contoh untuk mengubah nama kolom dari **kode_produk** menjadi **product_code** dari table **ms_produk**.
-
-`select kode_produk AS product_code FROM ms_produk`
-
-Ketik dan jalankan code tersebut pada code editor, jika berjalan dengan lancar akan muncul hasil sebagai berikut.
-Terlihat kolom **kode_produk** telah berubah nama menjadi **product_code**.
-
-**Catatan**: alias tidak bisa digunakan untuk wildcard (*)
-### Tugas:
-Coba ubah perintah SELECT di atas untuk mengubah nama kolom dengan details berikut:
-
-* **no_urut** menjadi **nomor**.
-* **nama_produk** menjadi **nama**.
-Jika berjalan lancar, maka akan muncul hasil berikut.
-
-CODE EDITOR -
-
-`select no_urut as nomor, nama_produk as nama from ms_produk`
-
-+-------+------------------------------------+
-
-| nomor | nama                               |
-
-+-------+------------------------------------+
-
-|     1 | Kotak Pensil DQLab                 |
-
-|     2 | Flashdisk DQLab 64 GB              |
-
-|     3 | Gift Voucher DQLab 100rb           |
-
-|     4 | Flashdisk DQLab 32 GB              |
-
-|     5 | Gift Voucher DQLab 250rb           |
-
-|     6 | Pulpen Multifunction + Laser DQLab |
-
-|     7 | Tas Travel Organizer DQLab         |
-
-|     8 | Gantungan Kunci DQLab              |
-
-|     9 | Buku Planner Agenda DQLab          |
-
-|    10 | Sticky Notes DQLab 500 sheets      |
-
-+-------+------------------------------------+
 
 ## Quiz: Mana pengguna Alias yang benar untuk kolom ?
 
