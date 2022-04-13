@@ -443,28 +443,6 @@ Sehingga, dengan menggunakan logika **OR**, aku dapat menggabungkan dua atau leb
 
 NURKOMAR HIDKXCHCHXKHKV
 
-
-
-
-### Tugas:
-Tambahkan nama_produk 'Flashdisk DQLab 64 GB' ke dalam tabel. Jika berjalan dengan lancar, maka hasilnya terlihat sebagai berikut.
-
-`SELECT * FROM ms_produk WHERE nama_produk = 'Gantungan Kunci DQLab' OR nama_produk = 'Tas Travel Organizer DQLab' or nama_produk = 'Flashdisk DQLab 64 GB'`
-
-+---------+-------------+----------------------------+-------+
-
-| no_urut | kode_produk | nama_produk                | harga |
-
-+---------+-------------+----------------------------+-------+
-
-|       2 | prod-02     | Flashdisk DQLab 64 GB      | 55000 |
-
-|       7 | prod-07     | Tas Travel Organizer DQLab | 48000 |
-
-|       8 | prod-08     | Gantungan Kunci DQLab      | 15800 |
-
-+---------+-------------+----------------------------+-------+
-
 ## Filter Untuk Angka
 Sebelumnya, aku telah melakukan filtering untuk teks, namun WHERE tidak terbatas untuk tipe data teks saja tapi malah umumnya untuk angka.
 
