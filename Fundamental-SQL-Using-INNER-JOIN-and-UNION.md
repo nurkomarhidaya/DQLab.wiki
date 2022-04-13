@@ -133,14 +133,6 @@ Jika akan mengubah urutan tabel di bagian FROM pada query inner join, maka hanya
 
 > ![image](https://user-images.githubusercontent.com/36031213/163104696-f236f4ea-8803-46de-8c57-2f15a49b160f.png)
 
-
-
-
-
-
-
-NURKOMAR dgdfd
-
 ## Menggunakan Prefix Nama Tabel
 Seperti yang dijelaskan sebelumnya, jika akan menggunakan wildcard (*), dan tidak menentukan spesifik nama kolom yang akan dimunculkan di bagian SELECT, maka secara default urutan kolom dimulai dengan kolom dari tabel yang dinyatakan pertama di bagian FROM. Akan tetapi, bisa juga memanfaatkan wildcard dengan menambahkan prefix nama tabel, dimana dengan merinci prefix nama tabel ini, dimungkinkan untuk menentukan urutan kolom dari tabel mana yang muncul duluan.
 
@@ -148,9 +140,7 @@ Jika lupa dapat mengacu kembali ke Modul: **Fundamental SQL Using SELECT Stateme
 
 Sebagai contoh, jika akan menggabungkan kedua tabel, dengan menyatakan tabel **ms_item_warna** terlebih dahulu di bagian FROM, tetapi yang ingin dimunculkan kolomnya di awal hasil adalah dari yang **ms_item_kategori**, maka querynya akan menjadi sebagai berikut.
 
-`SELECT ms_item_kategori.*, ms_item_warna.* FROM ms_item_warna, ms_item_kategori where nama_barang = nama_item`
-
-Terlihat urutan kolom yang muncul adalah dari tabel **ms_item_kategori** terlebih dahulu.
+> ![image](https://user-images.githubusercontent.com/36031213/163104932-be77e7bb-80f7-4998-adc6-eec1569c5bf6.png)
 
 ## Penggabungan Tanpa Kondisi
 Sesuai dugaanku. Aku kembali menemukan hal yang membingungkan. Dan, tampaknya hari ini Senja memang sudah mendedikasikan waktunya untuk mengajariku karena (beruntungnya!) Senja masih tepat di sebelahku.
@@ -163,27 +153,15 @@ Aku mencoba mencerna penjelasan Senja. Sebelum aku sempat memahami semuanya. Sen
 
 “Berikut adalah contoh query dari penggabungan seperti itu.”
 
-`SELECT * FROM ms_item_kategori, ms_item_warna`
+> `SELECT * FROM ms_item_kategori, ms_item_warna`
 
 “Terlihat pada query kita hanya menyertakan nama dua tabel yang akan diambil datanya, tapi tidak ada informasi kondisi bagaimana kedua tabel tersebut berelasi satu dengan yang lainnya melalui key column. Lalu apa hasilnya?” tanya Senja retoris.
 
 “Kamu hanya butuh untuk mengetik  query ini pada code editor dan jalankan, jika berhasil dengan baik maka akan muncul hasil dengan enam puluh empat baris data seperti berikut.”
+> ![image](https://user-images.githubusercontent.com/36031213/163105120-f0a537dc-7ab4-48d6-be51-e253a005449a.png)
 
 ## Quiz: Berapa Jumlah Baris Hasil "Join Tanpa Kondisi" Berikur ?
-Perhatikan dua table berikut ini
-
-Jika kedua table tersebut digabungkan tanpa kondisi dengan query berikut
-
-`SELECT * FROM ms_item_kategori, ms_item_warna;`
-
-berapa jumlah baris data gabungan yang dihasilkan?
-
-JAWABAN : 80
-
-* 64
-* 72
-* 80
-* 82
+> ![image](https://user-images.githubusercontent.com/36031213/163105197-b52a4ef7-a061-4863-aa66-9b68e9014535.png)
 
 ## Kesimpulan
 Bahasa SQL diciptakan untuk sistem database relasional atau RDBMS. Dan aspek **relasional** inilah yang menjadi fitur paling penting dan unggul, dimana beberapa tabel dapat digabungkan menjadi satu sumber data baru.
@@ -196,6 +174,14 @@ Sedangkan **cross join** terjadi dari penggabungan tabel tanpa kondisi, dan meng
 
 Untuk bab ini, inner join maupun cross join dilakukan dengan cara menggunakan operator koma dan pengkondisian where. Pada bab selanjutnya, akan terlihat penggunaan inner join dengan menggunakan keyword **INNER JOIN … ON.**
 
+
+
+
+
+
+
+
+NURKOMAR dgdfd
 ------------------
 # 2. INNER JOIN
 ## Pendahuluan
