@@ -47,14 +47,17 @@ Aku pun kembali mengambil alih laptop
 > ![image](https://user-images.githubusercontent.com/36031213/163103087-abfb8125-1946-4e63-8e45-89a3b4baf1a7.png)`
 > ![image](https://user-images.githubusercontent.com/36031213/163103155-7c6b8312-a7ec-46e4-9164-21d9f14bcde5.png)
 
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163103333-b197c720-14b0-41bd-a05d-6b02d6cc0f51.png)
+
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163103444-803b2147-4f2e-4988-a91c-5485534f1a7a.png)
+
 
 
 
 
 NURKOMAR dgdfd
-## Quiz: Mana kolom dari kedua tabel yang memiliki kecocokan data ?
-## Quiz: Mana data dari pasangan key column yang cocok ?
-
 ## Key Columns
 Penjelasan selanjutnya adalah mengenai key columns dan bagaimana penggunaannya dalam menggabungkan kedua tabel.
 
