@@ -236,6 +236,15 @@ Tak kusangka penggunaan INNER JOIN ini banyak sekali langkah per langkahnya. Unt
 
 > ![image](https://user-images.githubusercontent.com/36031213/163106069-a193d753-94b2-4340-a0f0-37cee130320f.png)
 
+## QUIZ: 
+> ![image](https://user-images.githubusercontent.com/36031213/163106207-c07d5415-08b5-4741-92ac-ec6184735d5e.png)
+
+## Tugas Praktek: Menggunakan INNER JOIN (2/3)
+> ![image](https://user-images.githubusercontent.com/36031213/163106358-bd9ce77b-30c9-44c4-b5d5-b47abaedb55f.png)
+
+> `SELECT * FROM tr_penjualan  INNER JOIN ms_produk  ON tr_penjualan.kode_produk = ms_produk.kode_produk`
+
+
 
 
 
@@ -245,30 +254,6 @@ Tak kusangka penggunaan INNER JOIN ini banyak sekali langkah per langkahnya. Unt
 
 NURKOMAR dgdfd
 ------------------
-## QUIZ: Mengidentifikasi Key Column tebel tr_penjualan dan ms_produk
-“Oke, kita sampai pada kuisnya nih,” goda Senja lagi.
-
-Aku sudah siap untuk menawarkan diri mengerjakannya, tapi Senja menahanku. “Kali ini kamu cukup perhatikan dulu ya, tugas praktiknya nanti baru kamu yang kerjakan.”
-
-Aku menurut. Bisa diasistensi Senja, kapan lagi?
-
-“Nah, sebelum kita menggunakan INNER JOIN dalam menggabungkan 2 tabel, seperti yang sudah dijelaskan sebelumnya, kita perlu terlebih dahulu mengetahui kolom mana yang merupakan key kolom yang akan digunakan dalam JOIN. Jadi, manakah yang merupakan key kolom dari kedua tabel **tr_penjualan** dan **ms_produk** tersebut untuk digunakan dalam INNER JOIN?"
-
-JAWABAN : Kode_produk dari tabel tr_penjualan dengan kode_produk dari tabel ms_produk
-
-* total dari tabel tr_penjualan dengan harga dari tabel ms_produk
-* Kode_produk dari tabel tr_penjualan dengan kode_produk dari tabel ms_produk
-* Kode_produk dari tabel tr_penjualan dengan nama_produk dari tabel ms_produk
-* No_urut dari tabel tr_penjualan dengan kode_transaksi dari tabel ms_produk
-
-## Tugas Praktek: Menggunakan INNER JOIN (2/3)
-“Oke, Aksara. Silakan dipraktikkan pada code editor untuk menggabungkan tabel tr_penjualan dan ms_produk dan menampilkan seluruh kolom dari kedua tabel.” 
-Aku mengecek lagi beberapa coretan penting materi tadi dan mulai mengerjakan kode-nya. Jika dijalankan berikutlah hasilnya
-
-CODE Editor
-
-`SELECT * FROM tr_penjualan  INNER JOIN ms_produk  ON tr_penjualan.kode_produk = ms_produk.kode_produk`
-
 ## Memahami Proses dan Hasil Query dengan INNER JOIN
 “Lanjut ya, Aksara. Kita ngejar supaya materi ini bisa kamu kuasai hari ini juga,” ujar Senja.
 
