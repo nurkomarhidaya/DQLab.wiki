@@ -234,6 +234,11 @@ Hal penting yang perlu diperhatikan adalah:
 * Group by Single Column, data dikelompokkan menggunakan kriteria dari satu kolom saja, misalnya mengelompokkan data berdasarkan provinsi saja. 
 * Group by Multiple Column, data dikelompokkan menggunakan kriteria dari dua kolom atau lebih, misalnya mengelompokkan data berdasarkan province dan brand.
 
+## Group by Single Column
+Fungsi Group by **Single Column** memastikan data dapat dikelompokkan menggunakan kriteria dari satu kolom saja, misalnya mengelompokkan data berdasarkan provinsi saja.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163100841-ae99c340-c7ab-470c-a048-2031828439b4.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163100949-87601433-ec92-4ba7-98b1-f0f968a0dbea.png)
 
 
 
@@ -241,12 +246,6 @@ Hal penting yang perlu diperhatikan adalah:
 
 
 NURKOAMRJHJHJSHD
-## Group by Single Column
-Fungsi Group by **Single Column** memastikan data dapat dikelompokkan menggunakan kriteria dari satu kolom saja, misalnya mengelompokkan data berdasarkan provinsi saja.
-
-Contoh : 
-`Select province,COUNT(DISTINCT order_id) as total_order, SUM(item_price) as total_price From sales_retail_2019 GROUP BY province`
-
 ## Group by Multiple Column
 Dengan fungsi Group by Multiple Column, data dapat dikelompokkan menggunakan kriteria dari dua kolom atau lebih, misalnya mengelompokkan data berdasarkan province dan brand.
 
