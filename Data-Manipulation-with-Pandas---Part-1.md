@@ -151,6 +151,8 @@ Index dengan multiple kolom ini terjadi karena _unique identifier_ tidak dapat d
 > ![image](https://user-images.githubusercontent.com/36031213/163137287-3d967260-d15c-4b38-b3ee-ae59077a46d4.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163137317-45bd5600-83f5-473f-8bf2-63f92ffd8488.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163137418-e1a1993a-ac4e-45a8-a1c1-bf26368f4068.png)
+
 
 ## Indexing - Part4
 ## Indexing - Part5
