@@ -80,6 +80,12 @@ Di Pandas, ada beberapa teknik untuk melakukan pivot atau unpivot yang biasa dis
 > ![image](https://user-images.githubusercontent.com/36031213/163148132-32b7b98c-3791-4373-a8f3-ec36fb097672.png)
 
 ## Pivot_table
+> ![image](https://user-images.githubusercontent.com/36031213/163148230-6c6c6b14-f410-4e52-93e5-5565455f8fa0.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163148309-bcf1ee2c-1b1a-4b67-867d-b0308a9de944.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163148345-f78f5b5b-66d9-4c8a-ab60-f1b3c00341f7.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163148430-801f240d-5bd0-484b-9f5a-a658f0e8eb29.png)
+
+
 ## Melt - Part1
 ## Melt - Part 2
 ## Stack & Unstack - Part 1
