@@ -27,7 +27,6 @@ Kepala mengangguk sedikit. Aku perlu mempraktikkan sendiri agar lebih jelas. Sep
 
 “Selanjutnya, jika permasalahan kita adalah ingin mengetahui informasi tidak hanya mengenai warna tetapi juga jenis/kategori dari setiap nama barang apakah tergolong sayuran atau buah, maka kita tidak dapat memperoleh informasi tersebut jika hanya berdasarkan tablel ms_item_warna. Oleh karena itu, kita perlu menghubungkan tabel tersebut dengan tabel lain yang berisi informasi tersebut, yaitu tabel **ms_item_kategori**.”
 
-
 ## Tabel kedua:ms_item_kategori
 “Perhatikan kembali ya, Aksara. Kalau ini contoh tabel kedua, yakni tabel **ms_item_kategori** seperti terlihat berikut ini.”
 
@@ -123,33 +122,18 @@ Aku terkekeh, “Hehehe, iya. Biar rapi. Biasanya aku taruh di buku diari juga.�
 
 Aku mengangguk sambil mengangkat jari membentuk kata ‘peace’. Setelah kutelusuri lagi lebih dalam, tak hanya ada kuis saja tapi juga banyak sekali materi-materi baru lainnya! Mumpung Senja masih di sini, aku harus belajar ‘ngebut’ agar bisa bertanya kalau ada yang bingung.
 
+## Quiz:
+> ![image](https://user-images.githubusercontent.com/36031213/163104477-3a2b219b-16d0-4faa-98d2-737873d00e39.png)
+
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163104557-366bacc8-6edc-417f-8f89-c6a508891fa9.png)
+
+
 
 
 
 
 NURKOMAR dgdfd
-
-## Quiz:Mana Query Penggabungan Tebel yang benar?
-Mana dari syntax query berikut yang menggabungkan tabel dengan operator koma?
-
-JAWABAN : SELECT * FROM A, B where kolom1 = kolom2
-
-* SELECT * FROM A & B where A.kolom1 = B.kolom2
-* SELECT * FROM A, B where A.kolom1 equal to B.kolom2
-* SELECT * FROM A and B where A.kolom1 = B.kolom2
-* SELECT * FROM A, B where kolom1 = kolom2
-
-## Quiz: Mana Penjelasan Hasil Penggabungan yang benar?
-Mana dari penjelasan berikut ini yang benar untuk query di bawah ini.
-
-`SELECT * FROM ms_item_kategori, ms_item_warna WHERE nama_barang = nama_item;`
-
-JAWABAN : tabel ms_item_kategori dan ms_item_warna dapat digabungkan jika kondisi isi pada kolom nama_barang sesuai dengan isi pada kolom nama_item.
-
-* tabel nama_barang dan nama_item dapat digabungkan melalui pasangan key column ms_item_kategori dan ms_item_warna
-* tabel ms_item_kategori dan ms_item_warna dapat digabungkan jika kondisi isi pada kolom nama_barang sesuai dengan isi pada kolom nama_item.
-* Jika tidak ada isi yang sama di kedua tabel maka data dari kedua tabel akan digabungkan.
-* Jika ada isi yang sama di kedua tabel maka data dari kedua tabel tidak akan digabungkan.
 
 ## Bagaimana Jika urutan Tabel diubah?
 Jika akan mengubah urutan tabel di bagian FROM pada query inner join, maka hanya urutan kolom saja yang berubah tetapi isi data dan jumlah data tidak berubah.
