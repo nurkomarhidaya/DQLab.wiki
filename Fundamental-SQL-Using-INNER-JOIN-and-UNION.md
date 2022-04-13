@@ -336,33 +336,19 @@ Ketikkanlah kode berikut di code editor:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163107762-2bcd9410-f494-45f8-a3b6-288f23557716.png)
 
+## Menggunakan UNION dengan Klausa WHERE
+Aku bertanya pada Senja, “Terus, kalo ada kondisi WHERE, syntaxnya bagaimana? Misalnya aku hanya ingin menggabungkan tabel yang isinya data penjualan untuk kode produk **prod-04** saja?”
+
+”Mudah saja, tinggal tambahkan **WHERE** di kedua **SELECT**-statement, seperti berikut ini,
+> ![image](https://user-images.githubusercontent.com/36031213/163107952-ed347b7e-db2d-41ca-9a61-d7988b9ffdb9.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163108000-c57f2a14-02ad-428f-a795-f6d47f6a8a91.png)
+
 
 
 
 
 NURKOMAR dgdfd
 ------------------
-Tugas Praktek:
-
-Lakukanlah hal yang sama dengan yang dicontohkan, akan dipilih kode_pelanggan = 'dqlabcust03' sebagai kondisinya. 
-Jika query-nya diketikkan dengan benar maka tabel penggabungan yang tampil dengan kondisi kode_pelanggan = 'dqlabcust03' adalah:
-
-Code Editor
-
-`SELECT * FROM tabel_A`
-`WHERE kode_pelanggan = 'dqlabcust03'`
-`UNION`
-`SELECT * FROM tabel_B`
-`WHERE kode_pelanggan = 'dqlabcust03';`
-
-
-## Menggunakan UNION dengan Klausa WHERE
-
-Aku bertanya pada Senja, “Terus, kalo ada kondisi WHERE, syntaxnya bagaimana? Misalnya aku hanya ingin menggabungkan tabel yang isinya data penjualan untuk kode produk **prod-04** saja?”
-
-”Mudah saja, tinggal tambahkan **WHERE** di kedua **SELECT**-statement, seperti berikut ini,
-
-
 ## Menyelaraskan (Conforming) Kolom
 Aku diam sebentar untuk menyimak. Tapi, masih ada pertanyaan yang mengganjal di benakku.
 
