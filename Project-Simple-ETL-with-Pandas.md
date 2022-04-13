@@ -6,8 +6,6 @@ Di masa pandemi seperti ini, kompetisi coding seperti Competitive Programming ma
 
 Untuk bisa mengikuti _hackathon_ dari suatu instansi, calon peserta diwajibkan untuk mendaftarkan diri mereka pada situs/form tertentu dengan memasukkan beberapa informasi yang diminta oleh penyelenggara tersebut.
 
- 
-
 Extract, Transform dan Load (ETL) merupakan kumpulan proses untuk "memindahkan" data dari satu tempat ke tempat lain.
 Tempat yang dimaksud adalah dari sumber data (bisa berupa database aplikasi, file, logs, database dari 3rd party, dan lainnya) ke data warehouse.
 
@@ -40,8 +38,30 @@ Sebagai pemanasan dalam proyek ini, Anda dipersilakan untuk membuka isi datasetn
 
 # 2. Transform Data
 ## Extract
+Extract merupakan proses meng-ekstraksi data dari sumber, sumber data ini bisa berupa relational data (SQL) atau tabel, nonrelational (NoSQL) maupun yang lainnya.
+
+Tugas Anda adalah baca terlebih dahulu dataset ini sebagai CSV agar nantinya bisa diolah. Gunakan live code editor untuk menampilkan dataset.
+
+File tersebut bisa diakses melalui URL: **https://storage.googleapis.com/dqlab-dataset/dqthon-participants.csv.**
+
+> ![image](https://user-images.githubusercontent.com/36031213/163110659-56701733-fea3-4398-83ef-db9320397306.png)
+
 ## Transform
+Transform merupakan proses melakukan transformasi data, atau perubahan terhadap data. Umumnya seperti:
+1. Merubah nilai dari suatu kolom ke nilai baru,
+2. Menciptakan kolom baru dengan memanfaatkan kolom lain,
+3. Transpose baris menjadi kolom (atau sebaliknya),
+4. Mengubah format data ke bentuk yang lebih standard (contohnya, kolom date, maupun datetime yang biasanya memiliki nilai yang tidak standard maupun nomor HP yang biasanya memiliki nilai yang tidak sesuai format standardnya), dan lainnya.
+
 ## Transform Bagian I - Kode Pos
+Ada permintaan datang dari tim logistik bahwa mereka membutuhkan kode pos dari peserta agar pengiriman piala lebih mudah dan cepat sampai. Maka dari itu buatlah kolom baru bernama postal_code yang memuat informasi mengenai kode pos yang diambil dari alamat peserta (kolom address).
+
+Diketahui bahwa kode pos berada di paling akhir dari alamat tersebut.
+
+Note:
+Jika regex yang dimasukkan tidak bisa menangkap pattern dari value kolom address maka akan menghasilkan NaN.
+> ![image](https://user-images.githubusercontent.com/36031213/163110822-0c284eeb-c820-4d3f-9400-c189d5a01290.png)
+
 ## Transform Bagian II - Kota
 ## Transform Bagian III - Github
 ## Transform Bagian IV - Nomor Handphone
