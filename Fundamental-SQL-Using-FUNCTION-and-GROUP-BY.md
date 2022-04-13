@@ -261,32 +261,12 @@ Contoh aggregate dengan grouping:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163101454-f46af8d5-ba17-4215-b479-cd28b53ee750.png)
 
-
-
-
-
-NURKOAMRJHJHJSHD
 ## Penggunaan CASE ... WHEN ..
  “Wah, terima kasih Senja, aku sudah mulai paham menggunakan fungsi aggregate di SQL. Tapi aku mau tanya deh, kalau aku diminta untuk menambahkan kolom rekomendasi atau remark dari hasil agregasi data, misalnya nilai penjualan bulan Maret 2019 lebih dari 30M, maka diberikan rekomendasi/remark “Target Achieved”, kalau kurang diberi remark “Follow Up”. Bagaimana melakukannya di SQL ya? 
 
 “Itu mudah saja, Aksara. Itu bisa kamu lakukan dengan CASE - statement di SQL. CASE - statement ini sama dengan IF - THEN - ELSE di pemrograman pada umumnya. Syntax dari CASE – statement seperti ini. Coba lihat.”
 
-`CASE`
-    `WHEN condition1 THEN result1`
-    `WHEN condition2 THEN result2`
-    `WHEN conditionN THEN resultN`
-`END;`
-
-CASE - Statement ditempatkan sesudah SELECT, berikut syntax-nya secara lengkap 
-
-`SELECT ColumnName1, ColumnName2,  `
-`CASE  `
-    `WHEN condition1 THEN result1  `
-    `WHEN condition2 THEN result2  `
-    `WHEN conditionN THEN resultN  `
-    `ELSE result  `
-`END as alias  `
-`FROM TableName; `
+> ![image](https://user-images.githubusercontent.com/36031213/163101631-84af962d-6d8c-414c-a04c-b124ed196721.png)
 
 CASE-statement akan mengevaluasi kondisi yang sudah ditentukan, dimulai dari condition1, dan akan mengembalikan hasil (result1), jika condition1 terpenuhi (TRUE). Jika tidak, maka condition2 akan dievaluasi, dan akan mengembalikan result2 jika condition2 terpenuhi, dst. Apabila tidak ada kondisi yang terpenuhi, maka result pada bagian ELSE yang akan dikembalikan. 
 
@@ -298,18 +278,14 @@ Dengan menggunakan data **sales_retail_2019**,  buatlah syntax query yang menggu
 Tambahkan kolom **remark** menggunakan **CASE… WHEN…** statement. Jika **sum(item_price) >= 30.000.000.000**, maka remark-nya **'Target Achieved'**; Jika **sum(item_price) <= 25.000.000.000** maka remark-nya **'Less performed'**; Selain itu, beri remark **'Follow Up'**.
 
 Tugas:
-Gantilah tanda _ _ _ di code editor dengan yang sesuai seperti yang dideskripsikan pada soal di atas.
+> ![image](https://user-images.githubusercontent.com/36031213/163101731-b387e774-7448-4248-ae5b-d50a5fc46b62.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163101767-5b5e42d3-0a6e-4f7e-b553-60a949ed3ded.png)
 
-CODE Editor : 
-`SELECT MONTH(order_date) AS order_month, SUM(item_price) AS total_price, `
-`CASE  `
-    `WHEN SUM(item_price) >= 30000000000 THEN 'Target Achieved'`
-    `WHEN SUM(item_price) <= 25000000000 THEN 'Less performed'`
-    `ELSE 'Follow Up'`
-`END as remark`
-`FROM sales_retail_2019`
-`GROUP BY order_month;`
 
+
+
+
+NURKOAMRJHJHJSHD
 # Mini Project
 ## Pendahuluan
 Seperti dugaanku, setelah selesai memahami modul dan mempraktikkan latihan-latihannya dengan lancar, aku akan diberi proyek pekerjaan oleh Senja.
