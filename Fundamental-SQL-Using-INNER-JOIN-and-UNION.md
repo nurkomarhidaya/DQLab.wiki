@@ -19,6 +19,8 @@ Kepala mengangguk sedikit. Aku perlu mempraktikkan sendiri agar lebih jelas. Sep
 ## Tabel pertama:ms_item_warna
 “Oke, contoh tabel pertama yang akan kita gunakan sebagai bahan latihan adalah tabel **ms_item_warna** seperti terlihat berikut ini,” bimbing Senja sambil memperlihatkan layar laptopnya padaku:
 
+> ![image](https://user-images.githubusercontent.com/36031213/163102909-d7f6b186-0cf7-4453-a735-a4df6aafed3d.png)
+
 “Tabel ini terdiri dari dua kolom yang berisi informasi nama buah atau sayuran dengan warnanya, dan memiliki delapan baris data,” ujar Senja.
 
 “Lalu, bagaimana langkah selanjutnya?” tanyaku menunggu.
@@ -28,6 +30,8 @@ Kepala mengangguk sedikit. Aku perlu mempraktikkan sendiri agar lebih jelas. Sep
 
 ## Tabel kedua:ms_item_kategori
 “Perhatikan kembali ya, Aksara. Kalau ini contoh tabel kedua, yakni tabel **ms_item_kategori** seperti terlihat berikut ini.”
+
+> ![image](https://user-images.githubusercontent.com/36031213/163102960-b4128db2-aef0-4315-9255-80a79a29c0b4.png)
 
 Tabel ini terdiri dari dua kolom yang berisi informasi nama tumbuhan dengan kategorinya, dan memiliki delapan baris data.
 
@@ -39,6 +43,11 @@ Aku mengangguk paham.
 
 Aku pun kembali mengambil alih laptop
 
+
+
+
+
+NURKOMAR dgdfd
 ## Tugas Peraktek
 Cobalah ketik query pada code editor untuk melihat keseluruhan isi dari kolom tabel ms_item_kategori dan ms_item_warna.
 
