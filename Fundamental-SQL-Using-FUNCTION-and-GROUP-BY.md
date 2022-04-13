@@ -131,6 +131,19 @@ Syntax:
 > ![image](https://user-images.githubusercontent.com/36031213/163099381-c2ebd78b-a295-444d-b09f-fc045bbc1aa8.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163099414-51ceb597-721c-49ca-a208-9b515da484ee.png)
 
+## Fungsi Text - **SUBSTRING_INDEX()**
+Syntax: 
+
+> `SELECT SUBSTRING_INDEX(column, delimiter, index to return)  `
+> `FROM TableName; `
+
+Keterangan:
+*  _column _--> merupakan nama kolom yang akan dipecah text-nya,
+*  _delimiter _--> karakter atau gabungan beberapa karakter untuk pemecah text pada kolom bersangkutan,
+*  _index_to_return _--> indeks dari pecahan text yang akan diambil.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163099561-e210aa37-2ee8-49e4-85a2-299570375d83.png)
+
 
 
 
@@ -142,20 +155,6 @@ Syntax:
 
 
 NURKOAMRJHJHJSHD
-
-## Fungsi Text - SUBSTRING_INDEX()
-Syntax: 
-
-`SELECT SUBSTRING_INDEX(column, delimiter, index to return)  `
-`FROM TableName; `
-
-Keterangan:
-*  column --> merupakan nama kolom yang akan dipecah text-nya,
-*  delimiter --> karakter atau gabungan beberapa karakter untuk pemecah text pada kolom bersangkutan,
-*  index_to_return --> indeks dari pecahan text yang akan diambil.
-
-Contoh : 
-`select StudentID, SUBSTRING_INDEX(email,'@',1) as Name from students`
 
 ## Fungsi Text - SUBSTR()
 Fungsi Text SUBSTR()
