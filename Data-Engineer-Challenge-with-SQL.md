@@ -40,6 +40,9 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163120199-bcac4397-d159-4502-8997-864027a1f810.png)
 
 ## Nama Pelanggan yang Paling Panjang dengan Gelar
+> ![image](https://user-images.githubusercontent.com/36031213/163120249-373a2be9-45b0-4f3b-8e0e-1888f00b3158.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163120406-e3cbdf27-7c68-46e4-a4b6-974dd91fabad.png)
+
 ## Kuatitas Produk yang Banyak Terjual
 ## Pelanggan Paling Tinggi Nilai Belanjanya
 ## Pelanggan yang belum Pernah Berbelanja
