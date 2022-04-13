@@ -328,6 +328,25 @@ Sembari menyeruput kopi hangat, aku mulai memasukkan informasi yang cukup untuk 
 https://codeshare.io/X8vj0o
 
 ## Tugas Praktek
+
+Di luar sudah menggelap. Gerobak nasi goreng yang biasanya menunggu di depan kantor tiap pukul tujuh sudah tampak. Aku masih saja larut dalam pekerjaan.
+
+“Masih di sini, Aksara? Belum pulang?” tegur Senja yang baru saja keluar dari ruangan.
+
+“Masih ngurusin proyek Tenaga Lepas. Ini baru dapat rikues lagi untuk nambahin class yang merepresentasikan masing-masing pekerjaan di divisi ini.”
+
+“Hmm, kamu pakai konsep inherintance saja, akan lebih mudah,” saran Senja sebelum pulang. Sejujurnya, aku juga mau pulang. Teringat kasur di rumah yang siap untuk rebahan. Kalau begitu, pekerjaan ini harus cepat diselesaikan.
+
+Di divisiku ada empat bidang pekerjaan, mulai dari analisis data, ilmuwan data, pembersih data, dan dokumenter teknis. Setiap peran punya sistem penerimaan fee yang berbeda. Ini yang bikin rumit. Misalnya, ilmuwan data akan mendapat insentif tambahan sebesar 10% dari proyek yang dikerjakan, dan dokumenter teknis adalah satu-satunya peran yang tidak menerima insentif dari proyek.
+
+Oke, tenang. Ini pasti bisa, tinggal masukkin saja variabelnya satu persatu. Semangat! batinku sembari ditemani suara abang nasi goreng yang menjajakan makanannya.
+
+Aku kembali bekerja dengan data dan kode-kode ini di code editor.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163081427-2a280f17-4641-46dd-95e9-abed5cbef769.png)
+
+https://codeshare.io/4e3NMK
+
 ## Overloading
 ## Tugas Praktek
 
