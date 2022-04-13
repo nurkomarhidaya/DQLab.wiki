@@ -142,10 +142,8 @@ Dan dalam tabel tersebut terdapat 10 baris data (row) dengan isi data yang berva
 ## Quiz: Apa Nama Komponen Tabel Ini ?
 > ![image](https://user-images.githubusercontent.com/36031213/163085228-4a72533f-31ef-486f-971c-01dd460afc4b.png)
 
-
 ## Quiz: Mana yang sisebut Sebagai row ?
 > ![image](https://user-images.githubusercontent.com/36031213/163085324-77d2d514-1abb-42bb-8102-52119493a0b9.png)
-
 
 ## Kesimpulan
 Wah ternyata seru sekali belajar SQL! 
@@ -226,18 +224,19 @@ Jika berjalan dengan lancar, maka hasilnya akan terlihat sebagai berikut.
 ## Quiz: 
 > ![image](https://user-images.githubusercontent.com/36031213/163087523-4c4eb07a-5815-427a-9d8d-4d929cf2dceb.png)
 
+## Membatasi pengambilan Jumlah Row Data
+Selain pembatasan kolom, aku bisa membatasi jumlah baris data yang diambil. Seperti yang aku pelajari di materi RDMS sebelumnya, bahwa untuk tiap produk RDBMS, caranya agak berbeda-beda. Untuk MySQL dan PostgreSQL, aku dapat menggunakan LIMIT. Secara umum syntaxnya dinyatakan sebagai berikut
+
+> ![image](https://user-images.githubusercontent.com/36031213/163087654-6a4ec4b7-1b24-4c36-8d80-82c3bb6b97fc.png)
+
+Sebagai contoh, aku bisa menggunakan perintah LIMIT untuk membatasi pengambilan data dari tabel **ms_produk **sebanyak tiga baris data (row).
+
+> ![image](https://user-images.githubusercontent.com/36031213/163087759-dd6264ec-429a-43a7-ae8f-e3199d32ae36.png)
 
 
 
 NURKOMAR HIDKXCHCHXKHKV
 
-
-## Membatasi pengambilan Jumlah Row Data
-Selain pembatasan kolom, aku bisa membatasi jumlah baris data yang diambil. Seperti yang aku pelajari di materi RDMS sebelumnya, bahwa untuk tiap produk RDBMS, caranya agak berbeda-beda. Untuk MySQL dan PostgreSQL, aku dapat menggunakan LIMIT. Secara umum syntaxnya dinyatakan sebagai berikut
-
-`select nama_produk , harga from ms_produk LIMIT 3`
-
-Sebagai contoh, aku bisa menggunakan perintah LIMIT untuk membatasi pengambilan data dari tabel ms_produk sebanyak tiga baris data (row).
 
 Jika berjalan dengan lancar, akan terlihat hasil tiga data pertama yang ditampilkan seperti berikut
 Terlihat hanya tiga baris data pertama yang ditampilkan dari keseluruhan sepuluh baris data yang ada.
