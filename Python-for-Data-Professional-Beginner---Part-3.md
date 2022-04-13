@@ -355,6 +355,12 @@ Metode **overloading** mengizinkan sebuah class untuk memiliki sekumpulan fungsi
 Untuk mengimplementasikan method **overloading** pada Python, aku dapat menggunakan sebuah teknik yang dikenal dengan function default parameters.
 
 ## Tugas Praktek
+> ![image](https://user-images.githubusercontent.com/36031213/163081738-934d9cfb-59d7-445a-83a9-f5f0fc3d94fa.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163081778-1ab38b66-bd8a-4b98-b160-acd0ea9fb340.png)
+
+https://codeshare.io/zyqLeD
+
 
 # 5. Mini Quiz
 ## Pendahuluan
