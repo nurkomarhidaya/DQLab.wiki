@@ -206,13 +206,6 @@ Aku mengalihkan perhatianku dari layar laptop dan mendorong bangku mendekati Sen
 > ![image](https://user-images.githubusercontent.com/36031213/163100571-d16aff7d-3dc5-411c-abdf-68947593a68b.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163100609-b2cb0c32-df91-4399-98bd-d9237d294a44.png)
 
-
-
-
-
-
-
-NURKOAMRJHJHJSHD
 ## Pengenalan GROUP BY
 “Nja, kamu perlu bilang kalau kita akan mengolah data penjualan tahun lalu bukan?”
 
@@ -223,25 +216,31 @@ NURKOAMRJHJHJSHD
 “Gambaranmu bagus sekali, Aksara. Saya bantu jelaskan ya. Untuk mengelompokkan data di SQL kita menggunakan GROUP BY Statement. GROUP BY statement akan mengelompokkan data yang bernilai sama ke dalam satu group, dan dengan menggunakan fungsi aggregate seperti (COUNT, MAX, MIN, SUM, AVG) kita bisa melakukan agregasi untuk untuk setiap group atau kelompok yang terbentuk. Biar lebih jelas, coba pelajari penulisan syntax-nya,” jelas Senja.
 
 Aku pun menyimak syntax yang diberikan:
-`SELECT column_name(s)`
-`FROM table_name`
-`WHERE condition`
-`GROUP BY column_name(s)`
-`ORDER BY column_name(s);`
+> `SELECT column_name(s)`
+> `FROM table_name`
+> `WHERE condition`
+> `GROUP BY column_name(s)`
+> `ORDER BY column_name(s);`
 
 Hal penting yang perlu diperhatikan adalah: 
 
 1. GROUP BY digunakan dengan SELECT, artinya kolom yang digunakan di GROUP BY statement, juga perlu ditempatkan di SELECT.
-1. GROUP BY ditempatkan setelah WHERE, tetapi jika tidak menggunakan WHERE maka langsung ditempatkan setelah FROM. 
-1. Jika menggunakan ORDER BY, maka GROUP BY ditempatkan sebelum ORDER BY. 
+2. GROUP BY ditempatkan setelah WHERE, tetapi jika tidak menggunakan WHERE maka langsung ditempatkan setelah FROM. 
+3. Jika menggunakan ORDER BY, maka GROUP BY ditempatkan sebelum ORDER BY. 
 
- “Apakah kita bisa menggunakan group by untuk mengelompokkan data menggunakan 2 kriteria atau 2 kolom, Nja?” tanyaku penasaran.
+“Apakah kita bisa menggunakan group by untuk mengelompokkan data menggunakan 2 kriteria atau 2 kolom, Nja?” tanyaku penasaran.
 
-  “Tentu saja bisa. Group by bisa dilakukan dengan single column ataupun multiple column. Seperti ini contohnya:”
-
+“Tentu saja bisa. Group by bisa dilakukan dengan single column ataupun multiple column. Seperti ini contohnya:”
 * Group by Single Column, data dikelompokkan menggunakan kriteria dari satu kolom saja, misalnya mengelompokkan data berdasarkan provinsi saja. 
 * Group by Multiple Column, data dikelompokkan menggunakan kriteria dari dua kolom atau lebih, misalnya mengelompokkan data berdasarkan province dan brand.
 
+
+
+
+
+
+
+NURKOAMRJHJHJSHD
 ## Group by Single Column
 Fungsi Group by **Single Column** memastikan data dapat dikelompokkan menggunakan kriteria dari satu kolom saja, misalnya mengelompokkan data berdasarkan provinsi saja.
 
