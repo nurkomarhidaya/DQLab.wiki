@@ -349,6 +349,17 @@ Aku menerapkannya dengan tabel ms_produk, menggunakan prefix nama tabel dan alia
 ### Tugas:
 > ![image](https://user-images.githubusercontent.com/36031213/163091180-f1c23afd-8e0e-4b30-8fda-92a489ab5b8e.png)
 
+## Menggunakan Alias Pada Tabel
+Selain kolom, nama alias juga bisa digunakan untuk tabel dengan menggunakan keyword AS setelah nama tabel. Dan, keyword ini juga bisa digunakan atau tidak. Umumnya penggunaan alias pada tabel jika nama tabel tersebut cukup panjang dan muncul atau dirujuk beberapa kali dalam query. Sehingga dengan menggunakan alias pada tabel, dapat menghemat waktu dalam menuliskan query, khususnya untuk query yang cukup rumit, panjang dan melibatkan banyak tabel.
+
+Penulisannya adalah sebagai berikut.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163091318-11c63033-b684-48b1-80aa-24757b27d506.png)
+
+![image](https://user-images.githubusercontent.com/36031213/163091352-30744e85-698d-4a38-9e16-5a9a3d545249.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163091416-05905343-419b-4e71-9359-37b461a02bf4.png)
+
 
 
 
@@ -360,22 +371,6 @@ Aku menerapkannya dengan tabel ms_produk, menggunakan prefix nama tabel dan alia
 
 NURKOMAR HIDKXCHCHXKHKV
 
-
-## Menggunakan Alias Pada Tabel
-Selain kolom, nama alias juga bisa digunakan untuk tabel dengan menggunakan keyword AS setelah nama tabel. Dan, keyword ini juga bisa digunakan atau tidak. Umumnya penggunaan alias pada tabel jika nama tabel tersebut cukup panjang dan muncul atau dirujuk beberapa kali dalam query. Sehingga dengan menggunakan alias pada tabel, dapat menghemat waktu dalam menuliskan query, khususnya untuk query yang cukup rumit, panjang dan melibatkan banyak tabel.
-
-Penulisannya adalah sebagai berikut.
-
-`Select nama_kolom FROM nama_tabel AS nama_tabel_baru;`
-
-Berikut adalah contoh untuk menggunakan alias pada tabel **ms_produk** menjadi **t1**.
-
-`select * from ms_produk as t1`
-
-### Tugas:
-Ganti nama tabel **ms_produk** menjadi **t2** dan tampilkan seluruh isinya tanpa menggunakan keyword **AS**.
-
-`select * from ms_produk t2`
 
 ## Prefik dengan Alias Tebel
 Aku menyela sebentar penjelasan Senja karena masih penasaran mengenai Prefix ini.
