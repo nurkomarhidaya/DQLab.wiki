@@ -162,7 +162,21 @@ Teknik agregasi diperlukan ketika mau melihat dataset dengan view yang berbeda, 
 
 # 4. Time Series in Pandas
 ## Pendahuluan
+Baru saja aku kelar dengan latihan dan kuis-kuis dari Bab 3, link referensi dari Andra untuk materi selanjutnya seputar “Time Series in Pandas” sudah muncul lagi! 
+
+Tampaknya ini ‘ujian’ baru dari Andra yang ingin menilai kegigihan belajarku. Kutarik nafas panjang. Tidak apa-apa, ini demi jadi data analyst profesional. Aku pantang menyerah!
+
+Aku mengklik link dari Andra dan kembali menelusuri isi materinya:
+
+Ketika berurusan dengan big data, biasanya akan selalu terdapat entitas waktu kapan suatu event itu terjadi, waktu ini digunakan untuk mengenali event itu terjadi pada suatu frame tertentu dan dapat dijadikan index yang membuat setiap event menjadi unique.
+
+**Basic format datetime** menurut ISO 8601 yaitu **YYYY-mm-dd HH:MM:SS**.
+ 
 ## Load Dataset as Time Series
+> ![image](https://user-images.githubusercontent.com/36031213/163158451-d947d802-9df7-491b-a8c9-973635c99861.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163158500-844b3b8a-36f7-4564-8189-f30a39e8a619.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163158557-493e7c97-8ff3-4ab3-9040-ca19ee0df01a.png)
+
 ## Convert to Datetime
 ## Resampling untuk Time Series Data
 ## Downsampling Data
