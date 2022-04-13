@@ -343,36 +343,22 @@ Aku bertanya pada Senja, “Terus, kalo ada kondisi WHERE, syntaxnya bagaimana? 
 > ![image](https://user-images.githubusercontent.com/36031213/163107952-ed347b7e-db2d-41ca-9a61-d7988b9ffdb9.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163108000-c57f2a14-02ad-428f-a795-f6d47f6a8a91.png)
 
-
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Menyelaraskan (Conforming) Kolom
 Aku diam sebentar untuk menyimak. Tapi, masih ada pertanyaan yang mengganjal di benakku.
 
 “Hmm, aku masih bingung, Nja. Kebetulan data penjualan ini berada di kedua tabel A & B jumlah kolom dan posisinya sama serta nama kolomnya sama. Bagaimana kalau posisi kolom dari kedua tabelnya tidak sama? Apa tidak bisa di-**UNION**-kan?”
 
 “Tentu saja bisa, kamu bisa menyelaraskan kolom dari kedua tabel di SELECT-statement. Mari kita contohkan dengan data dari tabel berikut ini.”
-
-tabel Customers
-
-dan tabel Supplier
-
-Jumlah kolom dari kedua tabel tersebut sama - sama 7 kolom, tetapi kolom posisi kolom **ContactName **dari kedua tabel tidak sama. Di tabel **Customer**, posisi kolom **ContactName** berada di Kolom ke - 3 sedangkan di tabel supplier berada di kolom ke-2.
-
-
-Tentunya, ini hasil UNION yang tidak diinginkan, oleh karena itu, urutkan posisi kolom tersebut di SELECT-Statement dan juga pilih kolom yang ingin digabungkan, sehingga tidak perlu semua kolom dari kedua tabel di-UNION-kan, seperti berikut ini : 
-
-`SELECT CustomerName, ContactName, City, PostalCode `
-`FROM Customers `
-`UNION `
-`SELECT SupplierName, ContactName, City, PostalCode `
-`FROM Suppliers;`
+> ![image](https://user-images.githubusercontent.com/36031213/163108118-0eb96eda-1864-4dba-9236-631c301cc206.png)
 
 Jika terdapat perbedaan nama kolom antara SELECT-statement pertama dan SELECT-statement kedua, maka secara default akan digunakan nama kolom dari SELECT-statement yang pertama.
 
+
+
+
+
+NURKOMAR dgdfd
+------------------
 ## Menggunakan UNION dan menyelaraskan Kolom-Kolomnya
 
 Senja menyerahkan tugas praktik sederhana untuk menguji materi ini. Sekilas kubaca pertanyaan dan perintahnya tidak sulit. Baiklah, mari langsung terapkan ilmunya!
