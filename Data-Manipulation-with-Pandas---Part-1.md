@@ -23,6 +23,11 @@ Seperti yang bisa kutebak, aku harus memahami modul dan pembelajaran baru ini se
 > ![image](https://user-images.githubusercontent.com/36031213/163131579-4e45d07e-36d1-48d7-8bac-be8021a6f38d.png)
 
 ## Atribut DataFrame & Series -Part2
+> ![image](https://user-images.githubusercontent.com/36031213/163131765-55410ceb-c1e7-4fb0-8353-8dc5734fb5c4.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163131812-d8f69af4-5f94-4221-89ad-f26b19a2c2b6.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163131861-15205963-935a-4b19-acfc-c18f2a80d951.png)
+
 ## Atribut DataFrame & Series -Part3
 ## Quiz
 ## Creating Series & Dataframe from List
