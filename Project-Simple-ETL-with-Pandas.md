@@ -99,21 +99,16 @@ Tugas Anda yakni buatlah kolom baru dengan nama **team_name **yang memuat inform
 
 https://codeshare.io/qPzmrk
 
+https://www.mysqltutorial.org/mysql-date/
+![image](https://user-images.githubusercontent.com/36031213/163113939-d5dc248d-8619-4b83-9ae4-2065c91d317d.png)
+
+
 ## Transform Bagian VII - Tanggal Lahir
-MySQL merupakan salah satu database yang sangat populer dan digunakan untuk menyimpan data berupa tabel, termasuk data hasil pengolahan yang sudah kita lakukan ini nantinya bisa dimasukkan ke MySQL.
+> ![image](https://user-images.githubusercontent.com/36031213/163113781-3ee18d4c-6f47-4042-bc91-22fa8e87fbc9.png)
 
-Meskipun begitu, ada suatu aturan dari MySQL terkait format tanggal yang bisa mereka terima yaitu YYYY-MM-DD dengan keterangan:
+> ![image](https://user-images.githubusercontent.com/36031213/163114194-6d7a3072-b69e-4e5c-8533-06ec4e6b2f8e.png)
 
-YYYY: 4 digit yang menandakan tahun
-MM: 2 digit yang menandakan bulan
-DD: 2 digit yang menandakan tanggal
-Contohnya yaitu: 2021-04-07
-
-Jika kita lihat kembali pada kolom tanggal lahir terlihat bahwa nilainya belum sesuai dengan format DATE dari MySQL
-
-(Lihat lebih detail di sini.).
-
-Oleh karena itu, lakukanlah formatting terhadap kolom birth_date menjadi YYYY-MM-DD dan simpan di kolom yang sama.
+https://codeshare.io/yo80Ml
 
 ## Transform Bagian VIII - Tanggal Daftar Kompetisi
 ## Kesimpulan
