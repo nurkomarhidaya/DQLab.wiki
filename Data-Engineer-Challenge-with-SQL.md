@@ -12,7 +12,13 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163117494-1810fc87-8556-4ba2-bf32-d4c522c6a9a0.png)
 
 ## Inner Join
+> ![image](https://user-images.githubusercontent.com/36031213/163117580-2058d861-6f00-4ac8-93bd-1c4a6c7c0a13.png)
+
 ## Produk DQLab Mart
+> ![image](https://user-images.githubusercontent.com/36031213/163117712-01c6d84d-1704-4ecc-b49f-2f749b05cf86.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163117755-2fd509f1-fe60-4792-80d4-07bca165e2f3.png)
+
 ## Thumb drive di DQLab Mart
 ## Pelanggan Bergelar
 ## Mengurutkan Nama Pelanggan Tanpa Gelar
