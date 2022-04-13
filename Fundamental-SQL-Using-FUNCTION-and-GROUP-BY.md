@@ -76,6 +76,19 @@ Syntax:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163098519-4d3810a5-f6c6-490c-8274-8ab7d4bb65e7.png)
 
+## Fungsi Skalar Matematika - ROUND()
+Fungsi **ROUND()**
+
+Syntax: 
+
+> `SELECT ROUND(ColumnName)  `
+> `FROM TableName;`
+
+> ![image](https://user-images.githubusercontent.com/36031213/163098596-cef95eb3-9081-4718-8b19-98c4b18c8b56.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163098623-31e694da-ded3-43f5-a647-2e8f5b259597.png)
+
+
 
 
 
@@ -84,24 +97,6 @@ Syntax:
 
 
 NURKOAMRJHJHJSHD
-## Fungsi Skalar Matematika - ROUND()
-Fungsi **ROUND()**
-
-Syntax: 
-
-`SELECT ROUND(ColumnName)  `
-`FROM TableName;`
-
-Contoh. 
-`Select StudentID , FirstName, LastName, ROUND(Semester1,1) as Semester1, ROUND(Semester2,0) as Semester2, MarkGrowth from students`
-
-Tugas:
-Ketiklah contoh yang diberikan pada baris di atas pada live code editor.
-
-`Select StudentID , FirstName, LastName, ROUND(Semester1,1) as Semester1, ROUND(Semester2,0) as Semester2, MarkGrowth from students`
-
-Output
-
 ## Fungsi Skalar Matematika - SQRT()
 Fungsi SQRT()
 
