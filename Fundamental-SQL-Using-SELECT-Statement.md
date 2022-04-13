@@ -191,42 +191,17 @@ Aku sudah cukup paham dengan penjelasan Senja tadi. Tapi, masih ada satu yang me
 
 “Secara umum penggunaan perintah SELECT untuk mengambil satu kolom dinyatakan oleh sintaks berikut ini,” ujar Senja sambil menggeser layar laptopnya agar bisa kuperhatikan:
 
+> ![image](https://user-images.githubusercontent.com/36031213/163085952-99aa2333-94d1-4f5e-aab3-81e49fa3d45d.png)
+
 “Kita coba ya dengan menampilkan data pelanggan yang ada di database. Kita sudah menggunakan perintah SELECT sebelumnya untuk mengambil seluruh kolom. Nah, berikut adalah contoh query untuk mengambil satu kolom saja yaitu nama_produk,” tambah Senja.
 
 Aku mencatat beberapa tampilan penting yang menjadi contoh dari Senja buatku.
 
-Ketikkan perintah berikut pada code editor dan kemudian klik tombol Run,
+Ketikkan perintah berikut pada code editor dan kemudian klik tombol **Run**,
 
-`select Nama_produk from ms_produk`
+> ![image](https://user-images.githubusercontent.com/36031213/163086031-39e98b71-c219-4b4e-b503-3e554f1217b6.png)
 
-+------------------------------------+
-
-| Nama_produk                        |
-
-+------------------------------------+
-
-| Kotak Pensil DQLab                 |
-
-| Flashdisk DQLab 64 GB              |
-
-| Gift Voucher DQLab 100rb           |
-
-| Flashdisk DQLab 32 GB              |
-
-| Gift Voucher DQLab 250rb           |
-
-| Pulpen Multifunction + Laser DQLab |
-
-| Tas Travel Organizer DQLab         |
-
-| Gantungan Kunci DQLab              |
-
-| Buku Planner Agenda DQLab          |
-
-| Sticky Notes DQLab 500 sheets      |
-
-+------------------------------------+
-
+> ![image](https://user-images.githubusercontent.com/36031213/163086095-35b4decf-cb22-4739-b04b-318eba708498.png)
 
 ## Quiz: Mana Perintah SQL yang benar ?
 Perintah berikut mana yang benar untuk mengambil kolom harga dari tabel ms_produk?
