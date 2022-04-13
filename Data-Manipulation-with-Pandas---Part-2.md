@@ -102,6 +102,13 @@ Di Pandas, ada beberapa teknik untuk melakukan pivot atau unpivot yang biasa dis
 > ![image](https://user-images.githubusercontent.com/36031213/163155776-866f9033-6eb6-4c56-85d1-675ec9c67729.png)
 
 ## Stack & Unstack - Part 2
+> ![image](https://user-images.githubusercontent.com/36031213/163155892-4b7aab7f-ae8d-4676-be8c-39e1e0dc8808.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163155947-168e69b1-b1ad-48c4-a039-80b4cc63e743.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163155988-8f06ffda-9d16-4c31-a7c3-6b0dd108cfc9.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163156038-3c234f82-6428-4aa8-9c83-d0912ecd57ec.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163156096-7851cfa9-9134-4848-acff-9b1a71683b1e.png)
+
+
 ## Quiz
 
 # 3. Aggregation & GroupBy
