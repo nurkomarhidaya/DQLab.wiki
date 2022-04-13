@@ -393,12 +393,6 @@ Selain itu, mempelajari bagaimana penyelerasan kolom sehingga record/baris yang 
 
 Perbedaan mendasar dari JOIN dan UNION adalah JOIN menggabungkan 2 tabel atau lebih berdasarkan baris yang saling berelasi/terkait sedangkan UNION menggabungkan 2 tabel secara vertikal. 
 
-
-
-
-
-NURKOMAR dgdfd
-------------------
 # 4. Mini Project
 ## Pendahuluan
 “Sudah bisa menjawab kuis-kuisnya, Aksara?”
@@ -419,25 +413,16 @@ Dan, email berisi mini proyek itu pun mampir ke kotak masuk kurang dari setengah
 Akupun membuka project pertama (INNER JOIN).
 
 ## Project INNER JOIN
-Dalam database, terdapat tabel **ms_pelanggan** yang berisi data - data pelanggan yang membeli produk dan tabel **tr_penjualan** yang berisi data transaksi pembelian di suatu store.
+> ![image](https://user-images.githubusercontent.com/36031213/163109081-7ec950f3-dc2d-4fca-b756-33e259cc5115.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163109108-4bb819a0-695e-48e0-b3a5-5b7c722ddc9c.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163109152-95c5e625-9cfa-43bf-99e5-582fb2550e32.png)
 
-Suatu hari, departemen marketing & promotion meminta bantuan untuk meng-query data-data pelanggan yang membeli produk Kotak Pensil DQLab, Flashdisk DQLab 32 GB, dan Sticky Notes DQLab 500 sheets.
 
-Buatlah query menggunakan tabel **ms_pelanggan** dan **tr_penjualan** untuk mendapatkan data - data yang diminta oleh marketing yaitu **kode_pelanggan**, **nama_customer, alamat.**
 
-NB: Gunakan SELECT DISTINCT untuk menghilangkan duplikasi, jika diperlukan.
 
-Tabel ms_pelanggan
 
-Tabel tr_penjualan
-
-CODE Editor : 
-
-`SELECT DISTINCT ms_pelanggan.kode_pelanggan, ms_pelanggan.nama_customer, ms_pelanggan.alamat FROM ms_pelanggan`
-`INNER JOIN tr_penjualan`
-`ON ms_pelanggan.kode_pelanggan = tr_penjualan.kode_pelanggan`
-`WHERE tr_penjualan.nama_produk = 'Kotak Pensil DQLab' OR tr_penjualan.nama_produk = 'Flasdisk DQLab 32 GB' OR tr_penjualan.nama_produk = 'Sticky Notes DQLab 500 sheets'`
-
+NURKOMAR dgdfd
+------------------
 ## Poject UNION
 Siapkan data katalog mengenai mengenai nama - nama produk yang dijual di suatu store. Data tersebut akan digunakan dalam meeting untuk mereview produk mana saja yang akan dilanjutkan penjualannya dan mana yang akan di diskontinu.
 
