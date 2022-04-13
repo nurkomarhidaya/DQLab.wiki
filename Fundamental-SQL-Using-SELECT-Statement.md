@@ -173,42 +173,16 @@ Aku akhirnya menyampaikan kendalaku pada Senja.
 
 Senja juga menunjukkan padaku Query dasar dan sederhana perintah SELECT yang berfungsi untuk menampilkan seluruh kolom, sebagai berikut:
 
-* Kata awal, yaitu SELECT digunakan untuk menginformasikan kepada sistem bahwa kita ingin mengambil data. 
-* Tanda * (bintang) artinya seluruh kolom perlu diambil dari tabel yang dirujuk. Tanda ini sering juga disebut sebagai wildcard.
+> ![image](https://user-images.githubusercontent.com/36031213/163085600-a7d972b6-1670-43e6-a684-69e2b2e2c833.png)
+
+* Kata awal, yaitu **SELECT** digunakan untuk menginformasikan kepada sistem bahwa kita ingin mengambil data. 
+* Tanda * (bintang) artinya seluruh kolom perlu diambil dari tabel yang dirujuk. Tanda ini sering juga disebut sebagai **wildcard**.
 * **FROM [NAMA_TABLE]**, artinya table yang akan diambil datanya.
 * Tanda ; (titik koma) adalah tanda yang menyatakan akhir dari perintah SELECT atau SQL lain.
  
 Senja mengajak aku untuk langsung mempraktekkan perintah SQL SELECT untuk menampilkan data pada tabel yang bernama **ms_produk**.
 
-`SELECT * FROM ms_produk;`
-
-> +---------+-------------+------------------------------------+--------+
-
-> | no_urut | kode_produk | nama_produk                        | harga  |
-
-> +---------+-------------+------------------------------------+--------+
-
-> |       1 | prod-01     | Kotak Pensil DQLab                 |  62500 |
-
-> |       2 | prod-02     | Flashdisk DQLab 64 GB              |  55000 |
-
-> |       3 | prod-03     | Gift Voucher DQLab 100rb           | 100000 |
-
-> |       4 | prod-04     | Flashdisk DQLab 32 GB              |  40000 |
-
-> |       5 | prod-05     | Gift Voucher DQLab 250rb           | 250000 |
-
-> |       6 | prod-06     | Pulpen Multifunction + Laser DQLab |  92500 |
-
-> |       7 | prod-07     | Tas Travel Organizer DQLab         |  48000 |
-
-> |       8 | prod-08     | Gantungan Kunci DQLab              |  15800 |
-
-> |       9 | prod-09     | Buku Planner Agenda DQLab          |  92000 |
-
-> |      10 | prod-10     | Sticky Notes DQLab 500 sheets      |  55000 |
-
-> +---------+-------------+------------------------------------+--------+
+> ![image](https://user-images.githubusercontent.com/36031213/163085709-5682f274-2cc5-4942-9587-ba0db6ae1312.png)
 
 ## Mengambil satu kolom dari tabel
 Aku sudah cukup paham dengan penjelasan Senja tadi. Tapi, masih ada satu yang mengganjal. “Bagaimana kalau aku hanya ingin menampilkan satu kolom saja dari suatu tabel/data, Nja?”
