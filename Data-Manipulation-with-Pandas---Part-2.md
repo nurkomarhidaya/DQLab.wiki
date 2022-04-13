@@ -90,14 +90,17 @@ Di Pandas, ada beberapa teknik untuk melakukan pivot atau unpivot yang biasa dis
 > ![image](https://user-images.githubusercontent.com/36031213/163149024-836a121d-3287-4911-aa52-9055473fc8e7.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163149147-9df8a371-6d66-406d-b24e-4d22c371f1ec.png)
 
-
 ## Melt - Part 2
 > ![image](https://user-images.githubusercontent.com/36031213/163155397-cfd6effb-9d9c-4248-8e0a-e79398ec0407.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163155445-e1f71b91-5759-438a-bb62-0cc13da5cec1.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163155483-a9d02a27-1f97-4e76-a351-ce604e60f615.png)
 
-
 ## Stack & Unstack - Part 1
+> ![image](https://user-images.githubusercontent.com/36031213/163155622-152f66ed-1720-4ab4-ba5b-46a64e3195d6.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163155664-aae83d02-59b8-4247-af6c-6ee3b165ccf2.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163155743-1e8a8aa7-e86d-47ac-a00e-c9c1d82b7530.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163155776-866f9033-6eb6-4c56-85d1-675ec9c67729.png)
+
 ## Stack & Unstack - Part 2
 ## Quiz
 
