@@ -210,15 +210,6 @@ Jika masing-masing tabel tersebut dianalogikan sebagai dua himpunan maka proses 
 
 Proses INNER JOIN memiliki konsep penggabungan untuk records pada kedua tabel yang bernilai sama.
 
-
-
-
-
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Tugas Praktek: Menggunakan INNER JOIN (1/3)
 Sejauh ini aku belum memiliki pertanyaan berarti dan semoga saja tidak ada. Dalam hati kuberdoa kelancaran pembelajaran ini juga sampai ke kuis dan tugasnya, hehehe.
 
@@ -228,10 +219,18 @@ Sejauh ini aku belum memiliki pertanyaan berarti dan semoga saja tidak ada. Dala
 
 Silakan ketikkan query berikut pada code editor
 
-`SELECT * FROM ms_item_warna INNER JOIN ms_item_kategori ON ms_item_warna.nama_barang = ms_item_kategori.nama_item`
+> ![image](https://user-images.githubusercontent.com/36031213/163105841-ee929cdf-5c13-414a-a4c8-202fec2eccd7.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163105903-def82fdf-57e4-4aee-b876-6c17248b0dc5.png)
 
-Hasil yang diperoleh dengan penggunaan **SELECT … FROM … INNER JOIN … ON …**; adalah sama dengan penerapan **SELECT … FROM … WHERE …;**.
 
+
+
+
+
+
+
+NURKOMAR dgdfd
+------------------
 ## tabel tr_penjualan dan tabel ms_produk
 Tak kusangka penggunaan INNER JOIN ini banyak sekali langkah per langkahnya. Untungnya aku sudah diberi modul oleh Senja, kalau tidak, buku catatanku bisa habis diisi oleh materi ini saja.
 
