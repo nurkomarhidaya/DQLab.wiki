@@ -241,34 +241,31 @@ Terlihat hanya tiga baris data pertama yang ditampilkan dari keseluruhan sepuluh
 
 > ![image](https://user-images.githubusercontent.com/36031213/163087927-c23a4afc-1deb-465c-a345-d5d2951d9e69.png)
 
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163088222-b557c21d-8997-410e-b96e-679e4f1ebd20.png)
+
+## Penggunaan SELECT DISTINCT statement
+Aku diminta mengambil data dari tabel ms_pelanggan oleh Senja. Menggunakan perintah yang telah dipelajari, aku menuliskan Syntax pada Live Code Editor:
+
+> ![image](https://user-images.githubusercontent.com/36031213/163088283-efd6fe5f-70ee-4ea7-bf81-4f7f429cd58e.png)
+
+Ternyata, dari data pelanggan, aku menemukan duplikasi data, dalam nama_customer dan alamat untuk no_urut 3 & 11, serta 5 & 12 yang sama persis dengan kode_pelanggan yang berbeda. Tentunya ini akan berdampak pada hasil analisaku nantinya.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163088332-90065da5-5b8d-43a2-be46-d16d364e3655.png)
+
+Untuk menghilangkan data duplikasi, aku bisa menggunakan **SELECT DISTINCT** statement. Dengan **SELECT DISTINCT**, data yang sama atau duplikat akan dieliminasi dan akan ditampilkan data yang unik saja.
+Berikut syntax-nya:
+
+> ![image](https://user-images.githubusercontent.com/36031213/163088421-ad4d5fa2-c578-49e5-a635-897fb18e91ed.png)
+
+
+
 
 
 
 NURKOMAR HIDKXCHCHXKHKV
 
 
-## Quiz: Mana penggunaan limit berikut yang benar ?
-Perintah berikut mana yang benar untuk mengambil data sejumlah 4 baris data untuk seluruh kolom?
-
-JAWABAN - SELECT * FROM ms_produk LIMIT 4
-
-* SELECT * FROM ms_produk LIMIT 4
-* SELECT kode_produk FROM ms_produk LIMIT 4
-* SELECT nama_produk FROM ms_produk LIMIT 4
-* SELECT kode_produk, nama_produk FROM ms_produk LIMIT 4
-
-## Penggunaan SELECT DISTINCT statement
-Aku diminta mengambil data dari tabel ms_pelanggan oleh Senja. Menggunakan perintah yang telah dipelajari, aku menuliskan Syntax pada Live Code Editor:
-
-`SELECT * FROM ms_pelanggan`
-
-Ternyata, dari data pelanggan, aku menemukan duplikasi data, dalam nama_customer dan alamat untuk no_urut 3 & 11, serta 5 & 12 yang sama persis dengan kode_pelanggan yang berbeda. Tentunya ini akan berdampak pada hasil analisaku nantinya.
-
-Untuk menghilangkan data duplikasi, aku bisa menggunakan **SELECT DISTINCT** statement. Dengan **SELECT DISTINCT**, data yang sama atau duplikat akan dieliminasi dan akan ditampilkan data yang unik saja.
-
-Berikut syntax-nya:
-
-Aku langsung mempraktikkan syntax SELECT DISTINCT untuk mengambil data pelanggan dan menghilangkan duplikasi data.
 
 ### Tugas:
 Tampilkan nama_customer dan alamat dari tabel ms_pelanggan dan hilangkan data duplikat. Jika benar, maka Live Code Editor akan menampilkan tabel seperti berikut pada console. 
