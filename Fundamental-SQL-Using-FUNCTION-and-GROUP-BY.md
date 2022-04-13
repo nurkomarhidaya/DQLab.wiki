@@ -166,6 +166,23 @@ Syntax:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163099843-a02bb937-ca0d-4260-a4a0-4f9a591137ec.png)
 
+## Fungsi Text - REPLACE()
+Syntax: 
+
+> SELECT REPLACE(ColumnName, Character/String to be change, New String/Character)
+> FROM TableName; 
+
+Keterangan:
+* _ColumnName _--> nama kolom yang akan diganti isi tiap record/barisnya berdasarkan string/karakter tertentu
+* _Character/String to be change_ --> string/karakter yang dimiliki untuk diganti
+* _New String/Character_ --> string/karakter baru pengganti string/karakter sebelumnya
+
+> ![image](https://user-images.githubusercontent.com/36031213/163099964-a01462a0-c8e2-4551-b849-77a9fec2d8bd.png)
+
+## Tugas Praktek
+> ![image](https://user-images.githubusercontent.com/36031213/163100013-d02476f8-4747-4717-9981-a07efe6e816a.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163100069-a0f1f456-8628-403c-bf48-10024470bd6f.png)
+
 
 
 
@@ -179,28 +196,6 @@ Syntax:
 
 
 NURKOAMRJHJHJSHD
-
-## Fungsi Text - REPLACE()
-Syntax: 
-
-SELECT REPLACE(ColumnName, Character/String to be change, New String/Character)
-FROM TableName; 
-Keterangan:
-
-* ColumnName --> nama kolom yang akan diganti isi tiap record/barisnya berdasarkan string/karakter tertentu
-* Character/String to be change --> string/karakter yang dimiliki untuk diganti
-* New String/Character --> string/karakter baru pengganti string/karakter sebelumnya
-
-Contoh : 
-`select StudentID, Email, REPLACE(Email, 'yahoo', 'gmail')as New_Email from students`
-
-## Tugas Praktek
-Gunakan fungsi UPPER() untuk mengubah kolom FirstName menjadi seluruhnya kapital dan gunakan LOWER() untuk mengubah kolom LastName menjadi seluruhnya non-kapital. Gunakan kedua fungsi tersebut dalam satu SELECT-Statement.
-
-Jika berhasil, berikut output tabel yang diperoleh:
-
-Code Editor : 
-`SELECT StudentID, UPPER(FirstName) as FirstName, LOWER(LastName)as LastName From students`
 
 # Fungsi Aggregate dan Group By
 ## Fungsi Aggregate
