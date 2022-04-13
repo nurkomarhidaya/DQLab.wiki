@@ -240,17 +240,11 @@ Fungsi Group by **Single Column** memastikan data dapat dikelompokkan menggunaka
 > ![image](https://user-images.githubusercontent.com/36031213/163100841-ae99c340-c7ab-470c-a048-2031828439b4.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163100949-87601433-ec92-4ba7-98b1-f0f968a0dbea.png)
 
-
-
-
-
-
-NURKOAMRJHJHJSHD
 ## Group by Multiple Column
-Dengan fungsi Group by Multiple Column, data dapat dikelompokkan menggunakan kriteria dari dua kolom atau lebih, misalnya mengelompokkan data berdasarkan province dan brand.
+Dengan fungsi Group by **Multiple Column**, data dapat dikelompokkan menggunakan kriteria dari dua kolom atau lebih, misalnya mengelompokkan data berdasarkan province dan brand.
 
-Contoh: 
-`SELECT province, brand, COUNT(DISTINCT order_id) as total_order, SUM(item_price) as total_price FROM sales_retail_2019 GROUP BY province, brand`
+> ![image](https://user-images.githubusercontent.com/36031213/163101171-bcd9a10d-1264-4e07-a5cb-a55166f6d0b7.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163101209-1172009a-dc44-4677-9542-2991549be454.png)
 
 ## Fungsi Aggregate dengan Grouping
 “Tambahan lagi, Aksara. Kamu masih ingatkan fungsi agregasi yang kita pelajari dan praktikkan sebelumnya? Pada fungsi itu kita belum menggunakan group by sehingga hasil SUM dan COUNT kita adalah hasil SUM dan COUNT dari seluruh baris yang ada di tabel data penjualan.”
@@ -262,8 +256,15 @@ Senja membuka data penjualan perusahaan tahun lalu untukku. Wow!
 “Kalau begitu, kita praktik langsung saja. Sekarang coba kamu gunakan fungsi agregasi dan GROUP BY untuk menghitung total penjualan dari setiap provinsi di tahun 2019, dan kita bandingkan dengan hasil fungsi agregasi tanpa menggunakan group by,” pinta Senja.
 
 Contoh aggregate dengan grouping: 
-`SELECT province, COUNT(DISTINCT order_id) AS total_unique_order, SUM(item_price) AS revenue FROM sales_retail_2019 GROUP BY province`
+> ![image](https://user-images.githubusercontent.com/36031213/163101284-44f24d26-058b-4ba0-832a-a70afad6ce27.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163101356-679768e7-9414-40e5-b9bf-d9cce9d1ca38.png)
 
+
+
+
+
+
+NURKOAMRJHJHJSHD
 ## Penggunaan CASE ... WHEN ..
  “Wah, terima kasih Senja, aku sudah mulai paham menggunakan fungsi aggregate di SQL. Tapi aku mau tanya deh, kalau aku diminta untuk menambahkan kolom rekomendasi atau remark dari hasil agregasi data, misalnya nilai penjualan bulan Maret 2019 lebih dari 30M, maka diberikan rekomendasi/remark “Target Achieved”, kalau kurang diberi remark “Follow Up”. Bagaimana melakukannya di SQL ya? 
 
