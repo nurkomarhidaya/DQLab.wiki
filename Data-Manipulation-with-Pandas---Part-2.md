@@ -111,10 +111,20 @@ Di Pandas, ada beberapa teknik untuk melakukan pivot atau unpivot yang biasa dis
 ## Quiz
 > ![image](https://user-images.githubusercontent.com/36031213/163156232-47d649bf-4e1e-40d6-8693-5574fb82acbf.png)
 
-
 # 3. Aggregation & GroupBy
 ## Pendahluan
+Teknik agregasi diperlukan ketika mau melihat dataset dengan view yang berbeda, bisa set data tersebut akan dikelompokkan seperti apa, yang kemudian juga bisa menerapkan beberapa fungsi atau metode statistik ke hasil group dataset itu untuk mengetahui behavior dari data tersebut secara summary/overview.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163156359-28d86dae-366b-4de3-8bb0-67258680c3d4.png)
+
 ## Review inspesksi Data
+> ![image](https://user-images.githubusercontent.com/36031213/163156422-bfa6366d-49b4-4b69-ad95-0c393e3aa5b3.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163156467-61808333-8c08-4494-bbec-52a31f179750.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163156507-7bccdf84-bd8b-4247-918e-e387d79deca2.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163156550-713053fe-f009-44af-b399-7cb89c06e3c8.png)
+
+> **https://storage.googleapis.com/dqlab-dataset/LO4/global_air_quality_4000rows.csv**
+
 ## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 1
 ## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 2
 ## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 3
