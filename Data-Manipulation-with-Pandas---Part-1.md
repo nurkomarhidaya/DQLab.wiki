@@ -45,6 +45,10 @@ Seperti yang bisa kutebak, aku harus memahami modul dan pembelajaran baru ini se
 > ![image](https://user-images.githubusercontent.com/36031213/163132455-1fa9c0c9-6817-4ba3-8928-2ab3604b0d3c.png)
 
 ## Creating Series & Dataframe from Dictionary
+> ![image](https://user-images.githubusercontent.com/36031213/163132691-3d846101-5c02-4628-9f98-a4568bbcf61d.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163132761-f3e028eb-2245-4270-b7c2-e5e5c9fe875e.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163132841-78654a75-0cb3-4a59-9c3f-773d1810eb62.png)
+
 ## Creating Series & Dataframe from Numpy Array
 ## Quiz
 
