@@ -315,12 +315,6 @@ Selain itu,  jangan lupa untuk menambahkan kolom baru dengan nama ‘kategori’
 > ![image](https://user-images.githubusercontent.com/36031213/163102368-ccc2522d-e85b-4564-9d07-794e477b9c71.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163102428-9c1b45a3-ee14-4a31-9596-d38f9d6fbdf0.png)
 
-
-
-
-
-
-NURKOAMRJHJHJSHD
 ## Hasil Belajarku
 Aku bangga dengan diriku sendiri! Dari modul **Fundamental SQL Using FUNCTION and GROUP BY** yang aku pelajari, aku telah memahami dan mampu mempraktikkan:
 
@@ -330,5 +324,3 @@ Aku bangga dengan diriku sendiri! Dari modul **Fundamental SQL Using FUNCTION an
 * Mengerjakan mini project yang merupakan integrasi keseluruhan materi dan tentunya materi-materi pada modul-modul sebelumnya untuk menyelesaikan persoalan bisnis.
 
 Dengan kemampuan ini, aku lebih pede untuk mengolah data dengan SQL. Keterampilan ini sendiri adalah 60% aktivitas awal yang akan dilakukan seorang analis. Keep Fighting!
-
-Silahkan klik tombol **Next** untuk memperoleh sertifikat bahwa kamu telah menyelesaikan module ini dengan baik. 
