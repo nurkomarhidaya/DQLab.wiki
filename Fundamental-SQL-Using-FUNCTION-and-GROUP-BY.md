@@ -158,6 +158,15 @@ Keterangan:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163099723-81e61b36-2566-4af4-a2df-d6bd8236fe78.png)
 
+## Fungsi Text - LENGTH()
+Syntax: 
+
+> `SELECT LENGTH(ColumnName)`
+> `FROM TableName; `
+
+> ![image](https://user-images.githubusercontent.com/36031213/163099843-a02bb937-ca0d-4260-a4a0-4f9a591137ec.png)
+
+
 
 
 
@@ -170,16 +179,6 @@ Keterangan:
 
 
 NURKOAMRJHJHJSHD
-
-## Fungsi Text - LENGTH()
-Syntax: 
-
-`SELECT LENGTH(ColumnName)`
-`FROM TableName; `
-
-Contoh : 
-`Select StudentID, FirstName, LENGTH(FirstName) as Total_Char from students`
-
 
 ## Fungsi Text - REPLACE()
 Syntax: 
