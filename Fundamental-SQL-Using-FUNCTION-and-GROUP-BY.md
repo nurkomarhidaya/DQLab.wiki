@@ -99,6 +99,12 @@ Syntax:
 > ![image](https://user-images.githubusercontent.com/36031213/163098868-7596c6c3-a669-4d72-9668-179b2d5998c5.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163098905-addf647a-2df5-4519-baba-8d01bab3f492.png)
 
+## Tugas Peraktek
+> ![image](https://user-images.githubusercontent.com/36031213/163099005-e12f4e1c-ef9c-4cfc-b3aa-75df6caadb0f.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163099087-782467e6-fa02-4ee0-bf1e-728a0351fa8c.png)
+
+
 
 
 
@@ -109,32 +115,6 @@ Syntax:
 
 
 NURKOAMRJHJHJSHD
-## Tugas Peraktek
-Tugas:
-Gunakan fungsi MOD() untuk menghitung nilai sisa jika nilai Semester1 dibagi 2 dan fungsi EXP() untuk menghitung nilai eksponensial dari nilai MarkGrowth. Gunakan kedua fungsi tersebut dalam satu SELECT-Statement. 
-
-`Select StudentID, FirstName, LastName, MOD(Semester1,2) as Semester1, Semester2, EXP(MarkGrowth) from students`
-
-Jika berhasil, berikut output tabel yang diperoleh: 
-
-+-----------+-----------+----------+--------------------+-----------+------------------------+
-
-| StudentID | FirstName | LastName | Semester1          | Semester2 | EXP(MarkGrowth)        |
-
-+-----------+-----------+----------+--------------------+-----------+------------------------+
-
-|         1 | Jose      | Mohit    | 0.5499999999999972 |      72.6 | 0.00031910192248120326 |
-
-|         2 | Lala      | Karlina  | 0.8499999999999943 |     65.35 |     1808.0424144560632 |
-
-|         3 | Sultan    | Hadi     | 1.3200000000000003 |     50.25 |  0.0072265032813764625 |
-
-|         4 | Jaya      | Usman    |  0.730000000000004 |      77.4 |     11271.131485524471 |
-
-|         5 | Anjali    | Wijaya   |               0.25 |     90.75 |     4.4816890703380645 |
-
-+-----------+-----------+----------+--------------------+-----------+------------------------+
-
 
 # Fungsi Text di SQL
 ## Fungsi Text
