@@ -96,19 +96,16 @@ Dua tabel di bagian atas yaitu tabel **ms_item_kategori** dan tabel **ms_item_wa
 
 Dari tabel hasil penggabungan terlihat bahwa baris data yang muncul hanyalah baris data yang isi datanya terdapat di kedua key columns, dan data yang isinya cocok untuk kedua tabel jumlahnya hanya enam dari total delapan baris data yang ada. Sedangkan baris data yang berisi belimbing, jamur, apel dan daun bawang, tidak terdapat di kedua tabel, sehingga baris data ini akan di-exclude dan tidak akan muncul di tabel hasil penggabungan.
 
-
-
-
-
-NURKOMAR dgdfd
-
 ## Penjelasan Proses Penggabungan Tabel
+Mari diperhatikan kembali gambar di bawah ini untuk penjelasan proses penggabungan.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163104304-0d38c9ba-80f5-4afb-b3f4-66790c76eb0f.png)
+
 Panah berwarna magenta menunjukkan proses pencocokan dan penggabungan data. Sebagai contoh: Baris data pertama dengan isi **“bayam”** pada key column **nama_item** (tabel **ms_item_kategori**), akan mencari isi yang sama di key column **nama_barang** (tabel **ms_item_warna**), dan ditemukan pada baris kedua kemudian dihubungkan menjadi satu baris di tabel baru hasil penggabungan.
 
 Pencocokan dengan pencarian ini berdasarkan bagian kondisi (_conditional clause_) pada query yang ditandai dengan warna kuning berikut.
 
-`SELECT * FROM ms_item_kategori, ms_item_warna `
-`WHERE nama_barang = nama_item;`
+> ![image](https://user-images.githubusercontent.com/36031213/163104351-7620e419-a9b6-4a89-b09d-34b3b63c81c6.png)
 
 Setelah seluruh data ditemukan dengan kondisi ini, dan jika tidak menentukan spesifik kolom maka seluruh kolom data dari kedua tabel akan dimunculkan dengan isi/baris data yang sama dan terdapat di kedua key column digabungkan menjadi satu baris pada tabel baru. 
 
@@ -125,6 +122,12 @@ Aku terkekeh, “Hehehe, iya. Biar rapi. Biasanya aku taruh di buku diari juga.�
 “Metode belajarmu unik juga, Aksara. Kuisnya jangan lupa dikerjakan.”
 
 Aku mengangguk sambil mengangkat jari membentuk kata ‘peace’. Setelah kutelusuri lagi lebih dalam, tak hanya ada kuis saja tapi juga banyak sekali materi-materi baru lainnya! Mumpung Senja masih di sini, aku harus belajar ‘ngebut’ agar bisa bertanya kalau ada yang bingung.
+
+
+
+
+
+NURKOMAR dgdfd
 
 ## Quiz:Mana Query Penggabungan Tebel yang benar?
 Mana dari syntax query berikut yang menggabungkan tabel dengan operator koma?
