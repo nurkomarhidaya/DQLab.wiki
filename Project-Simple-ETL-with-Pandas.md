@@ -63,6 +63,11 @@ Jika regex yang dimasukkan tidak bisa menangkap pattern dari value kolom address
 > ![image](https://user-images.githubusercontent.com/36031213/163110822-0c284eeb-c820-4d3f-9400-c189d5a01290.png)
 
 ## Transform Bagian II - Kota
+Selain kode pos, mereka juga membutuhkan kota dari peserta.
+
+Untuk menyediakan informasi tersebut, buatlah kolom baru bernama city yang didapat dari kolom address. Diasumsikan bahwa kota merupakan sekumpulan karakter yang terdapat setelah nomor jalan diikuti dengan \n (newline character) atau dalam bahasa lainnya yaitu enter.
+> ![image](https://user-images.githubusercontent.com/36031213/163111001-2f49a251-dcab-45b6-a0e4-76a2dfa951f8.png)
+
 ## Transform Bagian III - Github
 ## Transform Bagian IV - Nomor Handphone
 ## Transform Bagian V - Nama Tim
