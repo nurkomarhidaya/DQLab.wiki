@@ -336,6 +336,20 @@ Berikut adalah contoh yang sama dari sub-chapter sebelumnya, dimana untuk mengub
 ## Quiz: 
 > ![image](https://user-images.githubusercontent.com/36031213/163090963-31dbcdf0-d85b-4cfc-a023-e2e844ed81c3.png)
 
+## Menggabungkan Prefik dan Alias
+
+Prefix dan alias juga dapat digunakan secara bersamaan.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163091058-06f411dd-4b2d-4112-9575-cf4219e4cece.png)
+
+Aku menerapkannya dengan tabel ms_produk, menggunakan prefix nama tabel dan alias untuk merubah nama_produk menjadi nama. 
+
+![image](https://user-images.githubusercontent.com/36031213/163091096-a5469618-7c4b-4352-99e0-7b444e630d01.png)
+
+### Tugas:
+> ![image](https://user-images.githubusercontent.com/36031213/163091180-f1c23afd-8e0e-4b30-8fda-92a489ab5b8e.png)
+
+
 
 
 
@@ -346,80 +360,6 @@ Berikut adalah contoh yang sama dari sub-chapter sebelumnya, dimana untuk mengub
 
 NURKOMAR HIDKXCHCHXKHKV
 
-## Menggabungkan Prefik dan Alias
-
-Prefix dan alias juga dapat digunakan secara bersamaan.
-
-`Select nama_tabel.nama_kolom as nama_kolom_baru From nama_tabel;`
-
-Aku menerapkannya dengan tabel ms_produk, menggunakan prefix nama tabel dan alias untuk merubah nama_produk menjadi nama. 
-
-`SELECT ms_produk.nama_produk AS nama FROM ms_produk`
-
-+------------------------------------+
-
-| nama                               |
-
-+------------------------------------+
-
-| Kotak Pensil DQLab                 |
-
-| Flashdisk DQLab 64 GB              |
-
-| Gift Voucher DQLab 100rb           |
-
-| Flashdisk DQLab 32 GB              |
-
-| Gift Voucher DQLab 250rb           |
-
-| Pulpen Multifunction + Laser DQLab |
-
-| Tas Travel Organizer DQLab         |
-
-| Gantungan Kunci DQLab              |
-
-| Buku Planner Agenda DQLab          |
-
-| Sticky Notes DQLab 500 sheets      |
-
-+------------------------------------+
- 
-### Tugas:
-Tampilkan kolom **harga** dari tabel **ms_produk** dengan nama alias **harga_jual** lengkap dengan prefix.
-
-Jika berjalan dengan lancar, Live Code Editor akan mengeluarkan hasil sebagai berikut.
-
-`select ms_produk.harga as harga_jual from ms_produk`
-
-HASIL-
-
-+------------+
-
-| harga_jual |
-
-+------------+
-
-|      62500 |
-
-|      55000 |
-
-|     100000 |
-
-|      40000 |
-
-|     250000 |
-
-|      92500 |
-
-|      48000 |
-
-|      15800 |
-
-|      92000 |
-
-|      55000 |
-
-+------------+
 
 ## Menggunakan Alias Pada Tabel
 Selain kolom, nama alias juga bisa digunakan untuk tabel dengan menggunakan keyword AS setelah nama tabel. Dan, keyword ini juga bisa digunakan atau tidak. Umumnya penggunaan alias pada tabel jika nama tabel tersebut cukup panjang dan muncul atau dirujuk beberapa kali dalam query. Sehingga dengan menggunakan alias pada tabel, dapat menghemat waktu dalam menuliskan query, khususnya untuk query yang cukup rumit, panjang dan melibatkan banyak tabel.
