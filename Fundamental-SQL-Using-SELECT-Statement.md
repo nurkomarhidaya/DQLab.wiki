@@ -258,6 +258,11 @@ Berikut syntax-nya:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163088421-ad4d5fa2-c578-49e5-a635-897fb18e91ed.png)
 
+### Tugas:
+> ![image](https://user-images.githubusercontent.com/36031213/163088615-063cdca1-37f2-406d-832b-29c3d48fe53a.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163088660-414b7aca-f306-4cf9-9268-b4c0ffbee1af.png)
+
 
 
 
@@ -266,11 +271,6 @@ Berikut syntax-nya:
 NURKOMAR HIDKXCHCHXKHKV
 
 
-
-### Tugas:
-Tampilkan nama_customer dan alamat dari tabel ms_pelanggan dan hilangkan data duplikat. Jika benar, maka Live Code Editor akan menampilkan tabel seperti berikut pada console. 
-
-`select distinct nama_customer, alamat from ms_pelanggan`
 
 ## Kesimpulan
 Aku mengambil catatanku, dan mulai menulis apa yang aku pelajari, sebelum aku melanjutkan belajarku:
