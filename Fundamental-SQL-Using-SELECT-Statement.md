@@ -437,27 +437,26 @@ Sehingga, dengan menggunakan logika **OR**, aku dapat menggabungkan dua atau leb
 
 > ![image](https://user-images.githubusercontent.com/36031213/163094219-364a61b9-8cda-4752-928b-8c1e4e767dee.png)
 
+## Filter Untuk Angka
+Sebelumnya, aku telah melakukan filtering untuk teks, namun WHERE tidak terbatas untuk tipe data teks saja tapi malah umumnya untuk angka.
+
+Berikut adalah contoh filter dimana kolom harga harus memiliki nilai di bawah 50000.
+
+> `Select * From ms_produk WHERE harga < 50000`
+
+Jika dijalankan, maka aku akan mendapatkan tiga baris data sebagai berikut.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163094454-2a8a4e94-e1ec-4140-bb4d-01470656bf7f.png)
+
+### Tugas:
+> ![image](https://user-images.githubusercontent.com/36031213/163094495-ed51ce25-2ee0-48dc-8202-9f7ecb76cb79.png)
+
 
 
 
 
 NURKOMAR HIDKXCHCHXKHKV
 
-## Filter Untuk Angka
-Sebelumnya, aku telah melakukan filtering untuk teks, namun WHERE tidak terbatas untuk tipe data teks saja tapi malah umumnya untuk angka.
-
-Berikut adalah contoh filter dimana kolom harga harus memiliki nilai di bawah 50000.
-
-`Select * From ms_produk WHERE harga < 50000`
-
-Jika dijalankan, maka aku akan mendapatkan tiga baris data sebagai berikut.
-
-Terlihat seluruh data yang diambil memiliki kondisi harga di bawah 50000.
-
-### Tugas:
-Tampilkan informasi dengan harga diatas 50000. Jika berjalan dengan lancar, maka akan mendapatkan hasil berikut.
-
-`Select * From ms_produk WHERE harga > 50000`
 
 ## Menggunakan Operator END
 
