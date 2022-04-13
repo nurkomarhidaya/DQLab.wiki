@@ -327,22 +327,13 @@ NURKOMAR HIDKXCHCHXKHKV
 
 
 
-## Quiz: Mana pengguna Alias yang benar untuk kolom ?
-
-Mana penggunaan alias yang benar dari nama kode_produk menjadi kode dari table ms_produk?
-
-JAWABAN - SELECT kode_produk as kode FROM ms_produk;
-
-* SELECT kode as kode FROM ms_produk;
-* SELECT kode as kode_produk FROM ms_produk;
-* SELECT kode_produk as kode FROM ms_produk;
-* SELECT kode_produk as kode_produk FROM ms_produk;
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163089887-ad5f9a84-2640-4480-adf1-4fb1ee1ef678.png)
 
 ## Menghilangkan Keyword "AS"
-
 Keyword **AS** yang digunakan sebagai penanda alias pada kolom dapat dihilangkan dengan syntax:
 
-**Select nama_kolom nama_kolom_baru FROM nama_tabel;**
+![image](https://user-images.githubusercontent.com/36031213/163089937-90bdaf7d-70ae-424d-9f71-5bba269fabcb.png)
 
 Berikut adalah contoh yang sama dari sub-chapter sebelumnya, dimana untuk mengubah nama kolom dari **kode_produk** menjadi **product_code** dari tabel ms_produk dapat dilakukan tanpa menggunakan alias.
 
