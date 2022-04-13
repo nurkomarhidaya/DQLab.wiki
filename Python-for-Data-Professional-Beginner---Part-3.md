@@ -364,6 +364,16 @@ https://codeshare.io/zyqLeD
 
 # 5. Mini Quiz
 ## Pendahuluan
+Keesokan harinya, aku menerima kabar mengejutkan sekaligus membahagiakan dari Senja: aku lulus untuk pembelajaran programming dengan Object Oriented (OO). Senyum tak lepas dari bibirku sejak menerima informasi itu.
+
+“Untuk itu, kamu dianggap layak untuk mengerjakan proyek yang lebih besar,” tambah Senja. Aku sampai lupa, di sini kalau dianggap performanya baik, hadiahnya berupa pekerjaan dengan tanggung jawab lebih. Memang benar kata orang bijak, semakin tinggi pohon tumbuh, semakin tinggi angin menerpa.
+
+“Apa, Nja?”
+
+“Praktik uji konsep OOP,” jawab Senja mantap sembari memberikan soal studi kasus padaku.
+
 ## Studi Kasus dari Senja
+Di perusahaan ini, seorang analis data yang masuk umumnya berusia 21, memiliki pendapatan senilai 6.500.000 dan insentif lembur senilai 100.000. Kemudian, untuk seorang ilmuwan data yang masuk umumnya berusia 25, memiliki pendapatan senilai 12.000.000, dan insentif lembur senilai 150.000. Di sisi lain, untuk tenaga lepas, hanya terdapat pendapatan umum senilai 4.000.000 untuk pembersih data dan 2.500.000 untuk dokumenter teknis. 
+
 ## Hasil Belajarku
 ## Journey Belajar
