@@ -281,26 +281,17 @@ Tugas:
 > ![image](https://user-images.githubusercontent.com/36031213/163101731-b387e774-7448-4248-ae5b-d50a5fc46b62.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163101767-5b5e42d3-0a6e-4f7e-b553-60a949ed3ded.png)
 
-
-
-
-
-NURKOAMRJHJHJSHD
 # Mini Project
 ## Pendahuluan
 Seperti dugaanku, setelah selesai memahami modul dan mempraktikkan latihan-latihannya dengan lancar, aku akan diberi proyek pekerjaan oleh Senja.
-
 Walaupun kadang menyebalkan karena bikin aku pulang telat, tapi ini caranya untuk mengajakku berkontribusi bagi perusahaan. Aku harus lebih semangat!
-
 Aku pun membuka email proyek dari Senja sambil menyeruput boba milk tea favoritku.
-
 Aksara, saya senang dengan perkembanganmu belakangan ini. Saya mau minta tolong agar kamu melakukan analisis penjualan di suatu store. Adapun laporan yang diminta sebagai berikut:
-
 1. Total jumlah seluruh penjualan (total/revenue).
-1. Total quantity seluruh produk yang terjual.
-1. Total quantity dan total revenue untuk setiap kode produk.
-1. Rata - Rata total belanja per kode pelanggan.
-1. Selain itu,  jangan lupa untuk menambahkan kolom baru dengan nama ‘kategori’ yang mengkategorikan total/revenue ke dalam 3 kategori: High: > 300K; Medium: 100K - 300K; Low: <100K.
+2. Total quantity seluruh produk yang terjual.
+3. Total quantity dan total revenue untuk setiap kode produk.
+4. Rata - Rata total belanja per kode pelanggan.
+5. Selain itu,  jangan lupa untuk menambahkan kolom baru dengan nama ‘kategori’ yang mengkategorikan total/revenue ke dalam 3 kategori: High: > 300K; Medium: 100K - 300K; Low: <100K.
 
 ## Proyek Pekerjaan - Analisis Penjualan Part1
 Aku pun membuka email proyek dari Senja sambil menyeruput boba milk tea favoritku.
@@ -308,13 +299,18 @@ Aku pun membuka email proyek dari Senja sambil menyeruput boba milk tea favoritk
 Aksara, saya senang dengan perkembanganmu belakangan ini. Saya mau minta tolong agar kamu melakukan analisis penjualan di suatu store. Adapun laporan yang diminta sebagai berikut:
 
 1. Total jumlah seluruh penjualan (total/revenue).
-1. Total quantity seluruh produk yang terjual.
-1. Total quantity dan total revenue untuk setiap kode produk.
+2. Total quantity seluruh produk yang terjual.
+3. Total quantity dan total revenue untuk setiap kode produk.
 
-Tabel: tr_penjualan
+> ![image](https://user-images.githubusercontent.com/36031213/163102085-0f9195dd-b2b7-45f1-a89a-82d42246eef8.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163102131-2fa6d93f-5eaa-4ff7-bcd8-f9af8e274392.png)
 
-CODE Rditor : 
 
+
+
+
+
+NURKOAMRJHJHJSHD
 ### 1. Total jumlah seluruh penjualan (total/revenue).
 
 `SELECT SUM(total) as total `
