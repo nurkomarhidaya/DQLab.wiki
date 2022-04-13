@@ -99,12 +99,12 @@ Tugas Anda yakni buatlah kolom baru dengan nama **team_name **yang memuat inform
 
 https://codeshare.io/qPzmrk
 
-https://www.mysqltutorial.org/mysql-date/
-![image](https://user-images.githubusercontent.com/36031213/163113939-d5dc248d-8619-4b83-9ae4-2065c91d317d.png)
-
-
 ## Transform Bagian VII - Tanggal Lahir
 > ![image](https://user-images.githubusercontent.com/36031213/163113781-3ee18d4c-6f47-4042-bc91-22fa8e87fbc9.png)
+
+> https://www.mysqltutorial.org/mysql-date/
+
+> ![image](https://user-images.githubusercontent.com/36031213/163113939-d5dc248d-8619-4b83-9ae4-2065c91d317d.png)
 
 > ![image](https://user-images.githubusercontent.com/36031213/163114194-6d7a3072-b69e-4e5c-8533-06ec4e6b2f8e.png)
 
