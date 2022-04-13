@@ -198,41 +198,21 @@ Aku mengalihkan perhatianku dari layar laptop dan mendorong bangku mendekati Sen
 ## Fungsi Aggregate - COUNT()
 > ![image](https://user-images.githubusercontent.com/36031213/163100321-12980058-9bf9-4043-adcc-31e061b8c9b8.png)
 
+## Fungsi Aggregate - AVG()
+> ![image](https://user-images.githubusercontent.com/36031213/163100482-d0944ff0-f931-4ed5-a9ee-877b74d2b6e7.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163100514-a9dbc0ad-f9e7-46cc-9ce1-3d4f07fc9003.png)
+
+## Tugas Praktek
+> ![image](https://user-images.githubusercontent.com/36031213/163100571-d16aff7d-3dc5-411c-abdf-68947593a68b.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163100609-b2cb0c32-df91-4399-98bd-d9237d294a44.png)
+
+
 
 
 
 
 
 NURKOAMRJHJHJSHD
-
-## Fungsi Aggregate - AVG()
-Syntax: 
-
-`SELECT AVG(ColumnName)  `
-`FROM TableName; `
-
-CONTOH : 
-`Select AVG(Semester1) as AVG_1, AVG(Semester2) as AVG_2 from students`
-
-## Tugas Praktek
-Setelah memahami fungsi-fungsi sebelumnya, kali ini Senja memintaku untuk menggunakan fungsi MIN() dan MAX() untuk menghitung nilai dari kolom Semester1 dan Semester2. Aku menggunakan fungsi tersebut dalam satu SELECT-Statement.
-
-Jika berhasil, berikut output tabel yang diperoleh:
-
-Code Editor : 
-`Select MIN(Semester1) as Min1, MAX(Semester1) as Max1, MIN(Semester2) as Min2, MAX(Semester2) as Max2 from Students`
-
-Hasil : 
-+-------+-------+-------+-------+
-
-| Min1  | Max1  | Min2  | Max2  |
-
-+-------+-------+-------+-------+
-
-| 45.32 | 92.25 | 50.25 | 90.75 |
-
-+-------+-------+-------+-------+
-
 ## Pengenalan GROUP BY
 “Nja, kamu perlu bilang kalau kita akan mengolah data penjualan tahun lalu bukan?”
 
