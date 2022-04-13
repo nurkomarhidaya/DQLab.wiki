@@ -84,22 +84,23 @@ Berikut adalah gambaran detil syntax penggunaan cara di atas .
 
 Cara join seperti ini disebut dengan cara join menggunakan **operator koma**.
 
-
-
-
-
-
-NURKOMAR dgdfd
 ## Penjelasan Hasil Penggabungan Tabel
 Sejauh ini aku tidak menemukan masalah yang signifikan, tapi ketika berusaha menggabungkan tabel aku masih kesulitan. Untungnya Senja masih di sampingku.
 
 “Nja, aku mau nanya. Jika aku amati, penggabungan tabel menghasilkan enam baris data. Sedangkan di kedua tabel asal masing-masing memiliki delapan baris data. Lalu, kenapa bisa berkurang dua baris data?” tanyaku penasaran.
 
 “Untuk menjawab pertanyaan tersebut, cobalah perhatikan gambar berikut,” jawab Senja lugas langsung memberi penjelasan lengkap bersama visualnya
+> ![image](https://user-images.githubusercontent.com/36031213/163104156-abb98ef4-8dba-4f5e-b369-ac905af2e62b.png)
 
 Dua tabel di bagian atas yaitu tabel **ms_item_kategori** dan tabel **ms_item_warna** merupakan tabel sumber data, dan bagian bawah adalah tabel hasil penggabungan dari kedua tabel tersebut.
 
 Dari tabel hasil penggabungan terlihat bahwa baris data yang muncul hanyalah baris data yang isi datanya terdapat di kedua key columns, dan data yang isinya cocok untuk kedua tabel jumlahnya hanya enam dari total delapan baris data yang ada. Sedangkan baris data yang berisi belimbing, jamur, apel dan daun bawang, tidak terdapat di kedua tabel, sehingga baris data ini akan di-exclude dan tidak akan muncul di tabel hasil penggabungan.
+
+
+
+
+
+NURKOMAR dgdfd
 
 ## Penjelasan Proses Penggabungan Tabel
 Panah berwarna magenta menunjukkan proses pencocokan dan penggabungan data. Sebagai contoh: Baris data pertama dengan isi **“bayam”** pada key column **nama_item** (tabel **ms_item_kategori**), akan mencari isi yang sama di key column **nama_barang** (tabel **ms_item_warna**), dan ditemukan pada baris kedua kemudian dihubungkan menjadi satu baris di tabel baru hasil penggabungan.
