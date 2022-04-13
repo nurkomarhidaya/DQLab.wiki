@@ -12,7 +12,7 @@ Aku menemukan tumpukan modul di meja kerjaku. Aku menemukan post-it kuning di at
 Aku menaruh tas selempangku dan segera membuka laptop. Kalau baca modul saja enggak akan paham, aku terbiasa membaca sembari mempraktikkannya. Jadi, mari mulai belajar. Dear SQL, here we go!
 
 ## Apa itu SQL?
-SQL yang merupakan singkatan dari Structured Query Language, yaitu bahasa komputer standar yang digunakan untuk berinteraksi dengan suatu sistem database - atau lebih tepatnya sistem manajemen database relasional. Jadi, user dapat menambahkan, mengubah, mengupdate, mencari dan menghapus data dari suatu sistem database dengan menggunakan SQL.
+SQL yang merupakan singkatan dari Structured Query Language, yaitu bahasa komputer standar yang digunakan untuk berinteraksi dengan suatu **sistem database** - atau lebih tepatnya **sistem manajemen database relasional**. Jadi, user dapat menambahkan, mengubah, mengupdate, mencari dan menghapus data dari suatu sistem database dengan menggunakan SQL.
 
 SQL dilafalkan dengan membaca tiap karakternya S Q L (es kiu el) atau sikuel.
 
