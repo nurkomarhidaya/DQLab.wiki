@@ -295,11 +295,6 @@ Pada chapter **INNER JOIN** ini kita telah mempelajari bagaimana menggabungkan d
 
 Untuk chapter selanjutnya kita akan menggabungkan tabel dengan menggunakan **UNION**.
 
-
-
-
-NURKOMAR dgdfd
-------------------
 # 3. UNION
 ## Pendahuluan
 Aku sedang mengerjakan kuis-kuis kecil ketika Senja datang membawa dua gelas minuman hangat. Dari aromanya bisa kutebak kalau itu kopi.
@@ -324,45 +319,17 @@ Aku sedang mengerjakan kuis-kuis kecil ketika Senja datang membawa dua gelas min
 “Mari kita selesaikan bersama.”
 
 ## Penggabungan hasil SELECT secara "Vertikal"
-“Untuk kasus seperti ini kita perlu menggunakan metode UNION agar kedua tabel tadi menjadi satu tabel,” jelas Senja.
-
-“UNION itu apa dan bagaimana mengoperasikannya?” tanyaku penuh rasa ingin tahu.
-
-**“UNION **adalah operator SQL yang digunakan untuk menggabungkan hasil dari 2 atau lebih **SELECT** - statement secara “Vertikal”, dengan **catatan**,” Senja membuka buku catatannya dan menggesernya padaku untuk dicerna.
-
-* Setiap hasil dari **SELECT** statement yang akan digabungkan (**UNION**) memiliki jumlah kolom yang sama
-* Kolom tersebut juga harus memiliki tipe data yang sama, dan
-* Kolom tersebut memiliki urutan posisi yang sama.
-
-Berikut format syntax-nya:
-
-`SELECT nama_kolom1, nama_kolom2, ..., nama_kolomn FROM tabel1`
-`UNION`
-`SELECT nama_kolom1, nama_kolom2, ..., namakolomn FROM tabel2`
-
-“Biar lebih mudah dipahami, mari kita praktekkan dengan tabel yang ingin dianalisis ini. Kamu bisa perhatikan ya langkah per langkahnya, Aksara.”
-
-Aku menekuri layar laptop menunggu Senja beraksi memperlihatkan contoh.
+> ![image](https://user-images.githubusercontent.com/36031213/163107424-bc42e847-952e-4f44-842c-6240fdb63873.png)
 
 ## Tabel yang Akan Digabungkan
-“Oke, pertama - tama mari kita SELECT seluruh kolom dari **tabel_A**.” Aku memperhatikan intruksi pertama Senja.
+> ![image](https://user-images.githubusercontent.com/36031213/163107572-b8183a53-dd85-4bf5-af09-993126a29f9a.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163107597-ce9a0fef-77bf-4dd9-a776-08da44ee2d9b.png)
 
-“Selanjutnya kita SELECT seluruh kolom dari **tabel_B**,” tambah Senja.
-Dan, hasilnya seperti ini :
 
-Sesuai dengan syarat untuk penggabungan dengan UNION yang telah dijelaskan tadi bahwa:
 
-* jumlah kolom **tabel_A** dan **tabel_B** adalah sama
-* kolom-kolom pada tabel_A dan tabel_B memiliki tipe data yang sama, dan
-* kolom-kolom pada tabel_A dan tabel_B memiliki urutan posisi yang sama.
 
-Melalui pengecekan pada **tabel_A** dan **tabel_B** pastikan bahwa ketiga syarat penggabungan dengan **UNION** yang dinyatakan di atas terpenuhi. Langkah ini kita lakukan sebelum melanjutkan pada praktek berikutnya menggunakan **UNION**. 
-
-CODE Editor
-
-`SELECT * FROM tabel_a;`
-`SELECT * FROM tabel_b;`
-
+NURKOMAR dgdfd
+------------------
 ## Menggunakan UNION
 Kedua **tabel_A** dan **tabel_B** sudah memiliki jumlah kolom yang sama, dan juga urutan posisi kolom juga sama, jadi bisa langsung menggabungkan kedua kolom tersebut dengan menambahkan **UNION**. 
 
