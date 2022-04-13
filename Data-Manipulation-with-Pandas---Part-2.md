@@ -1,5 +1,15 @@
 # 1. Penggabungan Series/Dataframe
 ## Penahuluan
+Aku pun mengalihkan perhatianku dari layar laptop ke Andra. Pagi-pagi sekali ia sudah menghampiriku. Diam-diam aku menebak materi baru apa lagi yang harus kupelajari ataukah ada proyek dadakan lagi yang perlu diselesaikan?
+“Lagi latihan pakai Pandas, Ndra.”
+“Oh, masih modul Pandas part 1 kemarin?”
+
+Aku mengangguk.
+“Pas banget, pagi ini saya mau ngirim ke kamu lanjutan modulnya. Lagipula modul kemarin kamu sudah lulus kok. Sekarang fokus ke Pandas part 2 saja. Kali ini materinya lebih dalam mengenai interaksi dengan tabular data menggunakan Pandas. Nanti kamu baca dan pelajari saja dulu.”
+Setelah obrolan tadi, aku langsung menerima pesan dengan lampiran materi lanjutan dari Andra. Penasaran dengan apa yang bisa Pandas lakukan lagi, aku pun segera membuka dan mencernanya
+
+Reference: https://pandas.pydata.org/pandas-docs/stable/user_guide/merging.html
+
 ## Bagaimana Cara Menggabungkan Pandas Series/Dataframe?
 ## Append
 ## Concat
