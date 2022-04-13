@@ -313,9 +313,20 @@ Aku menggunakan potongan kode berikut dan mengetiknya pada Live Code Editor:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163080839-7f8d7182-2a17-423d-b337-0d79d4bcb1fd.png)
 
-
+https://codeshare.io/JbyeJd
 
 ## Tugas Praktek
+Aku tak pernah membayangkan diriku benar-benar mengerjakan program untuk kebutuhan perusahaan. Seperti sekarang, aku sedang mengerjakan rikues untuk memenuhi penghitungan pembayaran fee karyawan lepas. 
+Tapi tak apa. Sejak program yang terakhir berhasil, aku sedikit lebih percaya diri untuk menjawab tantangan baru.
+Sembari menyeruput kopi hangat, aku mulai memasukkan informasi yang cukup untuk membuat class Tenaga Lepas berisi nama, usia, dan pendapatan selama bergabung di sebuah proyek. Lalu, apa lagi ya?
+“Nja, mau nanya. Kalau karyawan lepas, insentif tambahannya dari uang lembur juga?”
+“Engga, Aksara. Di kantor kita, karyawan lepas dapat insentif dari proyek yang dikerjakan. Kalau hasilnya sukses bisa dapat 1% dari nilai proyek.”
+“Oke,” aku mencatat itu sebagai penghitungan akhir dan mulai menulis kodenya.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163081087-9a7da849-f9e4-4005-8b74-151c91f53b42.png)
+
+https://codeshare.io/X8vj0o
+
 ## Tugas Praktek
 ## Overloading
 ## Tugas Praktek
