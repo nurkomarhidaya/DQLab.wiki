@@ -46,18 +46,19 @@ Fungsi **ABS( )**
 
 Syntax: 
 
-`SELECT ABS(ColumnName)  `
-`FROM TableName; `
+> `SELECT ABS(ColumnName)  `
+> `FROM TableName; `
 
-`Select StudentID, FirstName, LastName,  Semester1, Semester2, ABS(MarkGrowth) as MarkGrowth FROM students`
+> ![image](https://user-images.githubusercontent.com/36031213/163098116-a280bd42-42c0-44db-9902-173eba9024e1.png)
 
-### Tugas:
-Ketiklah contoh yang diberikan pada baris di atas dengan live code editor.
+> ![image](https://user-images.githubusercontent.com/36031213/163098176-9163dcb6-41b3-4724-a35c-6f8ffcd87cf4.png)
 
-`Select StudentID, FirstName, LastName,  Semester1, Semester2, ABS(MarkGrowth) as MarkGrowth FROM students`
 
-Output: 
 
+
+
+
+NURKOAMRJHJHJSHD
 ## Fungsi Skalar Matematika - CEILING()
 Fungsi **CEILING()**
 
