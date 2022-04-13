@@ -213,9 +213,7 @@ Tabel **ms_produk** memiliki lebih dari satu kolom data. Kalau aku ingin mengamb
 
 Menggunakan tabel **ms_produk**, aku menggunakan perintah SELECT berikut untuk menampilkan dua kolom, **kode_produk** dan **nama_produk**
 
-`Select nama_produk, harga from ms_produk`
-***
-Hasilnya, sistem database akan menampilkan data kode_produk, nama_produk dari tabel ms_produk seperti terlihat sebagai berikut.
+> ![image](https://user-images.githubusercontent.com/36031213/163086785-13a59673-6fc2-4032-8f11-27e7e89041ec.png)
 
 Terlihat data dengan dua kolom ditampilkan yaitu kode_produk dan nama_produk. Jumlah data yang dikeluarkan masih sepuluh, sesuai dengan jumlah seluruh row yang terdapat pada tabel ms_produk.
 
