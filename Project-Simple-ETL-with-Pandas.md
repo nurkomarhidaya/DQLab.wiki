@@ -155,5 +155,10 @@ Detail dari fungsi tersebut bisa dilihat pada dokumentasi Pandas: **https://pand
 
 # 3. Quiz
 ## Quiz 1
+> ![image](https://user-images.githubusercontent.com/36031213/163116208-fa929edf-efb4-41e1-9120-3cbd5ef060c6.png)
+
 ## Quiz 2
+> ![image](https://user-images.githubusercontent.com/36031213/163116287-c2037293-4310-49ea-855c-6d6cdf3536fe.png)
+
 ## Quiz 3
+> ![image](https://user-images.githubusercontent.com/36031213/163116482-2887e089-11cd-4bad-b8e8-46166cf1e0c2.png)
