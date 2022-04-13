@@ -211,8 +211,15 @@ Index dengan multiple kolom ini terjadi karena _unique identifier_ tidak dapat d
 > ![image](https://user-images.githubusercontent.com/36031213/163141557-0487a968-c6d2-4e0e-afbf-d3417b6c108c.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163141608-a36b2e52-9ee6-4941-b09b-e69de55f207a.png)
 
-
 ## Penutup dari Andra
+
+“Sampai di sini sudah cukup jelas, Aksara? Terutama soal manipulasi data dengan index,” ujar Andra mengonfirmasi padaku.
+
+Aku mengangguk antusias, “Iya, ini keren banget! Kayak upgrade-an dari Excel ya.”
+
+“Oke, kalau begitu kamu bisa coba mengerjakan kuisnya sebelum kita lanjut ke materi selanjutnya. Soalnya bakal ada proyek yang mau diberikan padamu berkaitan dengan Pandas ini.”
+
+Proyek? Ah, pantas saja Andra yang sibuk itu mau meluangkan waktu untuk menjelaskan panjang lebar seperti tadi. Tapi tak bisa dipungkiri, aku sedikit gugup sekaligus tertantang untuk mengetahui detail proyeknya. 
 
 # 4. Handling Missing Values
 ## Pendahuluan
