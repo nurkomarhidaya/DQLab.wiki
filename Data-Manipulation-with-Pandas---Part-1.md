@@ -139,7 +139,19 @@ Kolom index dapat terdiri dari:
 Index dengan multiple kolom ini terjadi karena _unique identifier_ tidak dapat dicapai hanya dengan set _index_ di 1 kolom saja sehingga membutuhkan beberapa kolom yang menjadikan tiap _row_ menjadi _unique_.
 
 ## Indexing - Part2
+> ![image](https://user-images.githubusercontent.com/36031213/163136628-acca7667-6e35-4320-9496-22ca96d55435.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163136668-7d7f3a17-b40f-48c9-99b6-8140cfb9191c.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163136717-bba67052-c976-40b5-86e9-b38dfd0d850a.png)
+
 ## Indexing - Part3
+> ![image](https://user-images.githubusercontent.com/36031213/163136830-acf79a88-aa22-4d9f-88ea-22d5df66ff38.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163137168-292e513b-ee89-4681-916e-063fa8766735.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163137221-73f7f950-9daa-4150-b649-6db9df905b34.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163137287-3d967260-d15c-4b38-b3ee-ae59077a46d4.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163137317-45bd5600-83f5-473f-8bf2-63f92ffd8488.png)
+
+
 ## Indexing - Part4
 ## Indexing - Part5
 ## QUIZ
