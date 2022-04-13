@@ -53,28 +53,25 @@ Syntax:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163098176-9163dcb6-41b3-4724-a35c-6f8ffcd87cf4.png)
 
+## Fungsi Skalar Matematika - CEILING()
+Fungsi **CEILING()**
+
+Syntax:
+
+> `SELECT CEILING(ColumnName)  `
+> `FROM TableName;`
+
+> ![image](https://user-images.githubusercontent.com/36031213/163098373-6b8e607e-e608-4479-b2bf-0cc02885b0f7.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163098404-132498f0-dbf7-4df2-8352-7f8f5c615b80.png)
+
+
 
 
 
 
 
 NURKOAMRJHJHJSHD
-## Fungsi Skalar Matematika - CEILING()
-Fungsi **CEILING()**
-
-Syntax:
-
-`SELECT CEILING(ColumnName)  `
-`FROM TableName;`
-
-Contoh.
-Select StudentID, FirstName, LastName, CEILING(Semester1) as Semester1, CEILING(Semester2) as Semester2, MarkGrowth from students
-
-### Tugas:
-Ketiklah contoh yang diberikan pada baris di atas pada live code editor.
-
-Output: 
-
 ## Fungsi Skalar Matematika - FLOOR()
 Fungsi FLOOR()
 
