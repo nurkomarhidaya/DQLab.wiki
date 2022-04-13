@@ -158,6 +158,7 @@ Teknik agregasi diperlukan ketika mau melihat dataset dengan view yang berbeda, 
 > ![image](https://user-images.githubusercontent.com/36031213/163158076-128aadda-9202-4480-9a00-e6b337757948.png)
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/163158211-f7e504bf-8450-41b5-8ee8-de6eb7d4168b.png)
 
 # 4. Time Series in Pandas
 ## Pendahuluan
