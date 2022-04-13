@@ -27,23 +27,11 @@ Terdapat dua kategori dari interaksi SQL:
 
 Berikut adalah satu contoh query atau perintah untuk mengambil data:
 
-`SELECT nama_produk FROM ms_produk;`
+> `SELECT nama_produk FROM ms_produk;`
 
 Dengan perintah tersebut, sistem database akan mengerti bahwa ‘dia’ harus menampilkan data ‘nama_produk’ dari suatu tabel yang namanya ‘ms_produk’ seperti berikut.
 
-nama_produk                        
-------------------------------------
-Kotak Pensil DQLab                 
-Flashdisk DQLab 64 GB              
-Gift Voucher DQLab 100rb           
-Flashdisk DQLab 32 GB              
-Gift Voucher DQLab 250rb           
-Pulpen Multifunction + Laser DQLab 
-Tas Travel Organizer DQLab         
-Gantungan Kunci DQLab              
-Buku Planner Agenda DQLab          
-Sticky Notes DQLab 500 sheets
-***
+> ![image](https://user-images.githubusercontent.com/36031213/163084035-e4b70314-dd76-4b2c-947c-61f8666425a2.png)
 
 Terlihat ada sepuluh nama peralatan kantor dengan label DQLab yang ditampilkan. Ini menunjukkan bahwa interaksi antara SQL dan sistem database telah berjalan dengan baik.
 
@@ -64,16 +52,8 @@ Aku mengangguk sembari mengangkat modul. Selagi ada Senja, aku pun penasaran unt
 
 Senja mengangguk puas. Aku pun kembali mempelajari isi modul.
 
-## Quiz: Kenapa perlu belajar SQL?
-Kenapa perlu belajar SQL? 
-*hanya 1 jawaban benar yang dipilih. 
-
-JAWABAN , Semua Benar
-
-* Perusahaan membutuhkan orang yang bisa menghasilkan informasi bermacam-macam.
-* Agar kita bisa menyimpan data dengan baik menggunakan database relasional.
-* Bisa meningkatkan performa perusahaan.
-* Semua Benar
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163084116-3208e445-6f96-46e2-bbfb-802ec8f81dc5.png)
 
 ## Dimana saja SQL Digunakan?
 Perusahaan – perusahaan yang sudah menerapkan sistem IT pasti memiliki sistem database dan bisa dipastikan menyimpan datanya dalam suatu database. Contohnya perusahaan berbasis teknologi, seperti e-commerce, menyimpan data baik itu data profile user, data transaksi pembelian dan penjualan, data produk dan data traffic kunjungan user ke halaman website di sistem database - atau lebih tepatnya sistem manajemen database atau database management system (DBMS).
@@ -85,7 +65,7 @@ Akan tetapi, perlu diketahui bahwa tidak semua sistem database mendukung SQL. Ha
 **SQL hanya digunakan di sistem database berbasis Relational Database Management System**.
 
 ## Kesimpulan
-SQL singkatan dari Structured Query Language, adalah sebuah bahasa komputer sederhana yang menjadi standar untuk memungkinkan seseorang berkomunikasi dengan suatu sistem database manajemen relasional (RDBMS).
+SQL singkatan dari Structured Query Language, adalah sebuah **bahasa komputer** sederhana yang menjadi standar untuk memungkinkan seseorang berkomunikasi dengan suatu **sistem database manajemen relasional (RDBMS)**.
 
 Karena RDBMS bisa dikatakan digunakan oleh sistem IT oleh seluruh perusahaan di dunia dan di Indonesia, maka pengetahuan SQL menjadi aset yang penting di perusahaan. Walaupun sederhana, aspek SQL sangat luas.
 
