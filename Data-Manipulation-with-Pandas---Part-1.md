@@ -56,6 +56,7 @@ Seperti yang bisa kutebak, aku harus memahami modul dan pembelajaran baru ini se
 > ![image](https://user-images.githubusercontent.com/36031213/163133030-1390f440-8785-4270-987f-bf0ee6df9a91.png)
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/163133186-422608f9-b45f-4888-9ebb-b36bd99ff5d1.png)
 
 # 2. Dataset I/O
 ## Pendahuluan
