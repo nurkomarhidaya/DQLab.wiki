@@ -70,6 +70,10 @@ Melakukan format ulang pada dataset itu sangatlah penting, biasanya hal ini dila
 Di Pandas, ada beberapa teknik untuk melakukan pivot atau unpivot yang biasa disebut as melt di Pandas, terdapat pula konsep stack yang artinya menumpuk data dengan kolom yang lebih sedikit (stack) sama seperti konsep melt dan ada pula yang memperluas data dengan kolom yang lebih banyak (unstack) sama seperti konsep pivot.
 
 ## Dataset
+> ![image](https://user-images.githubusercontent.com/36031213/163147771-4bc2488f-b078-4f99-a842-42d4d5d46f51.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163147800-61c23f03-6038-4081-af75-0225c5d2efe2.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163147866-8578bc47-4065-424d-b5cb-eaf3b6cad3b3.png)
+
 ## Pivot
 ## Pivot_table
 ## Melt - Part1
