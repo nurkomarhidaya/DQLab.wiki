@@ -16,17 +16,8 @@ SQL yang merupakan singkatan dari Structured Query Language, yaitu bahasa komput
 
 SQL dilafalkan dengan membaca tiap karakternya S Q L (es kiu el) atau sikuel.
 
-## Quiz: Apa singkatan dari SQL?
-Quiz: Apa singkatan dari SQL?
-Apa singkatan dari SQL?
-
-JAWABAN , Structured Query Language
-
-* Simple Query Language
-* Structured Query Language
-* Simple Quantum Language
-* Structured Quantum Language
-* Semua Salah
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163083922-dcb3f4b3-f99d-4df0-bddc-5595584f36bd.png)
 
 ## Contoh komunikasi SQL
 Terdapat dua kategori dari interaksi SQL: 
