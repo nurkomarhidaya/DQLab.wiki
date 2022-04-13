@@ -222,6 +222,20 @@ Silakan ketikkan query berikut pada code editor
 > ![image](https://user-images.githubusercontent.com/36031213/163105841-ee929cdf-5c13-414a-a4c8-202fec2eccd7.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163105903-def82fdf-57e4-4aee-b876-6c17248b0dc5.png)
 
+## tabel tr_penjualan dan tabel ms_produk
+Tak kusangka penggunaan INNER JOIN ini banyak sekali langkah per langkahnya. Untungnya aku sudah diberi modul oleh Senja, kalau tidak, buku catatanku bisa habis diisi oleh materi ini saja.
+
+“Setelah kita menggunakan tabel ms_item_warna dan ms_item_kategori, sekarang mari kita gunakan tabel **tr_penjualan** dan tabel **ms_produk** yang ada di-database, sehingga kita bisa lebih paham mengenai penerapan konsep JOIN di real case,” pinta Senja.
+
+“Oke, Nja.”
+
+”Mari kita lihat isi dari tabel tr_penjualan. Silakan ketikkan query berikut pada code editor.”
+
+> `SELECT * FROM tr_penjualan;`
+> `SELECT * FROM ms_produk;`
+
+> ![image](https://user-images.githubusercontent.com/36031213/163106069-a193d753-94b2-4340-a0f0-37cee130320f.png)
+
 
 
 
@@ -231,18 +245,6 @@ Silakan ketikkan query berikut pada code editor
 
 NURKOMAR dgdfd
 ------------------
-## tabel tr_penjualan dan tabel ms_produk
-Tak kusangka penggunaan INNER JOIN ini banyak sekali langkah per langkahnya. Untungnya aku sudah diberi modul oleh Senja, kalau tidak, buku catatanku bisa habis diisi oleh materi ini saja.
-
-“Setelah kita menggunakan tabel ms_item_warna dan ms_item_kategori, sekarang mari kita gunakan tabel tr_penjualan dan tabel ms_produk yang ada di-database, sehingga kita bisa lebih paham mengenai penerapan konsep JOIN di real case,” pinta Senja.
-
-“Oke, Nja.”
-
-”Mari kita lihat isi dari tabel tr_penjualan. Silakan ketikkan query berikut pada code editor.”
-
-`SELECT * FROM tr_penjualan;`
-`SELECT * FROM ms_produk;`
-
 ## QUIZ: Mengidentifikasi Key Column tebel tr_penjualan dan ms_produk
 “Oke, kita sampai pada kuisnya nih,” goda Senja lagi.
 
