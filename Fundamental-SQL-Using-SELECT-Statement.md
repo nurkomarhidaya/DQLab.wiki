@@ -455,7 +455,7 @@ Jika dijalankan, maka aku akan mendapatkan tiga baris data sebagai berikut.
 
 Jika sebelumnya aku mempelajari Operand OR, aku juga bisa menggunakan operand AND agar dua atau lebih kondisi terpenuhi semuanya. Jika salah satu kondisi tidak terpenuhi, data tidak akan diambil. Secara umum syntaxnya diilustrasikan berikut ini
 
-> 
+> ![image](https://user-images.githubusercontent.com/36031213/163095679-f3b1d07a-cd06-495c-ad7a-be68d4ae5905.png)
 
 Berikut adalah contoh dimana kedua kondisi digunakan dengan penghubung AND.
 
