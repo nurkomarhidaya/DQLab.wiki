@@ -206,8 +206,6 @@ Ketikkan perintah berikut pada code editor dan kemudian klik tombol **Run**,
 ## Quiz: 
 > ![image](https://user-images.githubusercontent.com/36031213/163086191-7bec8fcd-84a7-4316-9b65-60a9a53aa00b.png)
 
-
-Tambahan
 ## Mengambil lebih dari satu kolom dari tabel
 Tabel **ms_produk** memiliki lebih dari satu kolom data. Kalau aku ingin mengambil kolom lainnya, aku hanya perlu menuliskan tiap kolom yang ingin ditampilkan dipisahkan dengan tanda koma, seperti contoh berikut untuk dua kolom.
 
@@ -221,6 +219,12 @@ Terlihat data dengan dua kolom ditampilkan yaitu kode_produk dan nama_produk. Ju
 Sekarang gantilah perintah SELECT di code editor untuk menampilkan nama_produk dan harga dari tabel yang sama. Ingat untuk memisahkan setiap kolom dengan comma (,).
 
 Jika berjalan dengan lancar, maka hasilnya akan terlihat sebagai berikut.
+> ![image](https://user-images.githubusercontent.com/36031213/163087326-703c62bb-afa0-4e26-9ffb-31be1c42b0ed.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163087361-1ebe4ef0-9865-4922-abf7-e5107a25f173.png)
+
+NURKOMAR HIDKXCHCHXKHKV
+
 
 ## Quiz: Mana perintah SQL yang benar ?
 Perintah berikut mana yang benar untuk mengambil kolom kode_produk dan harga dari table ms_produk?
