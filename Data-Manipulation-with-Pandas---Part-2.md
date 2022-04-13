@@ -24,6 +24,12 @@ Terdapat beberapa metode untuk menggabungkan Series/Dataframe di Pandas, yaitu:
 Akan dibahas satu persatu dalam subbab berikutnya.
 
 ## Append
+> ![image](https://user-images.githubusercontent.com/36031213/163145670-33af41a9-6984-4c8e-b5bf-2e7e8e477705.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163145727-c765320d-1d41-4ceb-8ed3-fcb60c4d3766.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163145763-fb7df6d9-ffb0-4fb7-9866-03411dd32751.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163145860-a7d28fd3-1991-42b5-aa77-a39b4f44fd28.png)
+
+
 ## Concat
 ## Merge - Part 1
 ## Merge - Part 2
