@@ -417,34 +417,17 @@ Akupun membuka project pertama (INNER JOIN).
 > ![image](https://user-images.githubusercontent.com/36031213/163109108-4bb819a0-695e-48e0-b3a5-5b7c722ddc9c.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163109152-95c5e625-9cfa-43bf-99e5-582fb2550e32.png)
 
-
-
-
-
-NURKOMAR dgdfd
-------------------
 ## Poject UNION
-Siapkan data katalog mengenai mengenai nama - nama produk yang dijual di suatu store. Data tersebut akan digunakan dalam meeting untuk mereview produk mana saja yang akan dilanjutkan penjualannya dan mana yang akan di diskontinu.
-
-Siapkan hanya data produk dengan harga di bawah 100K untuk kode produk prod-1 sampai prod-5; dan dibawah 50K untuk kode produk prod-6 sampai prod-10.
-
-Saat mengecek data produk di database, terdapat 2 tabel yang sama - sama berisi data katalog, yaitu :
-
-Tabel ms_produk_1
-
-Tabel ms_produk_2
-
-Code Editor : 
-`SELECT nama_produk, kode_produk, harga from ms_produk_1 where harga < 100000`
-`UNION`
-`SELECT nama_produk, kode_produk, harga from ms_produk_2 where harga < 50000;`
+> ![image](https://user-images.githubusercontent.com/36031213/163109354-24ffd37b-ac46-4f0f-9d95-070e0ecec33c.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163109390-da9c1bd4-9531-4d0c-bc81-4341ba4f65d0.png)
 
 ## Hasil Belajarku
 Wah, tidak terasa aku telah menyelesaikan modul **Fundamental SQL Using INNER JOIN and UNION**. Selama belajar dengan modul ini, aku sudah dapat memahami dan mampu mempraktikkan:
-
 * Penggabungan dua tabel dengan menggunakan WHERE clause dan teknik cross join.
 * Penggabungan dua tabel relasi dengan menggunakan INNER JOIN.
 * Penggabungan dua tabel secara vertikal dengan menggunakan UNION.
 * Mengerjakan mini project yang merupakan integrasi keseluruhan materi dan tentunya materi-materi pada modul-modul sebelumnya untuk menyelesaikan persoalan bisnis.
 
 Dengan kemampuan ini, aku lebih pede untuk mengolah data dengan SQL. Keterampilan ini sendiri adalah 60% aktivitas awal yang akan dilakukan seorang analis. Keep Fighting!
+
+> ![image](https://user-images.githubusercontent.com/36031213/163109559-6bc06391-bd57-478b-89c6-d0b2c5a1d543.png)
