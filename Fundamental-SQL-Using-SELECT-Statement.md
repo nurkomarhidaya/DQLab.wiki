@@ -500,16 +500,6 @@ Aku pun menerima tantangan proyek ini! Senja pun segera mengirim detailnya melal
 
 > ![image](https://user-images.githubusercontent.com/36031213/163095251-0bb26003-6c0d-40c4-bfe2-943a7513d5ea.png)
 
-
-
-
-
-
-
-
-NURKOMAR HIDKXCHCHXKHKV
-
-
 ## Hasil Belajarku
 Wah seru sekali bagian pertama dari Module SQL ini! Dari materi yang telah aku pelajari dalam 'Fundemental SQL using SELECT Statement', aku telah memahami dan mampu mempraktekkan:
 
@@ -517,7 +507,7 @@ Wah seru sekali bagian pertama dari Module SQL ini! Dari materi yang telah aku p
 * Konsep Sistem Database Relasional atau Relational Database Management System (RDBMS).
 * Struktur penyimpanan RDBMS yang terdiri dari database, tabel, kolom (column) dan baris (row).
 * Pengenalan perintah SELECT untuk mengambil data dari tabel.
-1. Teknik SELECT, dimana aku dapat:
+2. Teknik SELECT, dimana aku dapat:
 * Mengambil kolom tertentu.
 * Mengambil jumlah data tertentu.
 * Menggunakan prefix dan alias.
