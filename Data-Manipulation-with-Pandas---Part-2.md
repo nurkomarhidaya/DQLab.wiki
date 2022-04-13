@@ -126,6 +126,10 @@ Teknik agregasi diperlukan ketika mau melihat dataset dengan view yang berbeda, 
 > **https://storage.googleapis.com/dqlab-dataset/LO4/global_air_quality_4000rows.csv**
 
 ## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 1
+> ![image](https://user-images.githubusercontent.com/36031213/163156702-2d39a28f-e394-4edd-8cfb-3867fe36541d.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163156761-efa03bb4-1135-427f-8194-a17110f462e4.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163156806-363ea8d6-87f1-4dce-85ec-16c777877d84.png)
+
 ## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 2
 ## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 3
 ## Groupby dengan Multiple Aggregations
