@@ -93,6 +93,10 @@ Terdapat sangat banyak file yang dapat dibaca/dapat disimpan oleh Pandas, tapi a
 > ![image](https://user-images.githubusercontent.com/36031213/163134193-e48a7b5c-30ed-48fb-b7f6-8cfd59ef46ba.png)
 
 ## Read Dataset - SQL
+![image](https://user-images.githubusercontent.com/36031213/163134338-2c089c40-40ef-4b60-95da-d6b6636ddabc.png)
+![image](https://user-images.githubusercontent.com/36031213/163134400-e9f6aff1-2079-4f14-8e43-ba369a93eedc.png)
+
+
 ## Read Dataset - Google BigQuery
 ## Write Dataset
 ## Head & Tail
