@@ -259,6 +259,7 @@ Contoh aggregate dengan grouping:
 > ![image](https://user-images.githubusercontent.com/36031213/163101284-44f24d26-058b-4ba0-832a-a70afad6ce27.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163101356-679768e7-9414-40e5-b9bf-d9cce9d1ca38.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163101454-f46af8d5-ba17-4215-b479-cd28b53ee750.png)
 
 
 
