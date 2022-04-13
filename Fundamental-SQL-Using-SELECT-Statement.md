@@ -203,17 +203,11 @@ Ketikkan perintah berikut pada code editor dan kemudian klik tombol **Run**,
 
 > ![image](https://user-images.githubusercontent.com/36031213/163086095-35b4decf-cb22-4739-b04b-318eba708498.png)
 
-## Quiz: Mana Perintah SQL yang benar ?
-Perintah berikut mana yang benar untuk mengambil kolom harga dari tabel ms_produk?
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163086191-7bec8fcd-84a7-4316-9b65-60a9a53aa00b.png)
 
-JAWABAN - SELECT harga FROM ms_produk
 
-* SELECT * FROM ms_produk
-* SELECT ms_produk FROM harga
-* SELECT FROM ms_produk, harga
-* SELECT harga FROM ms_produk
-* Semua salah
-
+Tambahan
 ## Mengambil lebih dari satu kolom dari tabel
 Tabel **ms_produk** memiliki lebih dari satu kolom data. Kalau aku ingin mengambil kolom lainnya, aku hanya perlu menuliskan tiap kolom yang ingin ditampilkan dipisahkan dengan tanda koma, seperti contoh berikut untuk dua kolom.
 
