@@ -92,6 +92,11 @@ Di Pandas, ada beberapa teknik untuk melakukan pivot atau unpivot yang biasa dis
 
 
 ## Melt - Part 2
+> ![image](https://user-images.githubusercontent.com/36031213/163155397-cfd6effb-9d9c-4248-8e0a-e79398ec0407.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163155445-e1f71b91-5759-438a-bb62-0cc13da5cec1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163155483-a9d02a27-1f97-4e76-a351-ce604e60f615.png)
+
+
 ## Stack & Unstack - Part 1
 ## Stack & Unstack - Part 2
 ## Quiz
