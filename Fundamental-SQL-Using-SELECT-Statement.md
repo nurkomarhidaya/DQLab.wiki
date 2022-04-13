@@ -223,18 +223,14 @@ Jika berjalan dengan lancar, maka hasilnya akan terlihat sebagai berikut.
 
 > ![image](https://user-images.githubusercontent.com/36031213/163087361-1ebe4ef0-9865-4922-abf7-e5107a25f173.png)
 
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163087523-4c4eb07a-5815-427a-9d8d-4d929cf2dceb.png)
+
+
+
+
 NURKOMAR HIDKXCHCHXKHKV
 
-
-## Quiz: Mana perintah SQL yang benar ?
-Perintah berikut mana yang benar untuk mengambil kolom kode_produk dan harga dari table ms_produk?
-
-JAWABAN - SELECT kode_produk, harga FROM ms_produk
-
-* SELECT * FROM ms_produk
-* SELECT ms_produk FROM kode_produk, harga
-* SELECT kode_produk, harga FROM ms_produk
-* SELECT FROM ms_produk, harga, kode_produk
 
 ## Membatasi pengambilan Jumlah Row Data
 Selain pembatasan kolom, aku bisa membatasi jumlah baris data yang diambil. Seperti yang aku pelajari di materi RDMS sebelumnya, bahwa untuk tiap produk RDBMS, caranya agak berbeda-beda. Untuk MySQL dan PostgreSQL, aku dapat menggunakan LIMIT. Secara umum syntaxnya dinyatakan sebagai berikut
