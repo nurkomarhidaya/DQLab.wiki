@@ -105,6 +105,11 @@ Terdapat sangat banyak file yang dapat dibaca/dapat disimpan oleh Pandas, tapi a
 > ![image](https://user-images.githubusercontent.com/36031213/163135004-f3d2f9b9-d28c-4c26-b174-710e0b5e3fec.png)
 
 ## Head & Tail
+> ![image](https://user-images.githubusercontent.com/36031213/163135191-6f4ceb63-1ea6-46ae-9207-dc35e367c3f1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163135257-43b55a0a-d5e8-4792-b04c-62411f144510.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163135342-73778990-a262-4322-b6fa-e49a93503118.png)
+
 ## Quiz
 
 # 3. Indexing, Slicing, dan Transforming
