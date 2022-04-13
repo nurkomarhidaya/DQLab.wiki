@@ -382,21 +382,8 @@ Jika kolom dan tabel memiliki alias, dapat dilakukan dengan mengetikkan perintah
 ### Tugas:
 > ![image](https://user-images.githubusercontent.com/36031213/163091768-66aa4f2e-5e25-436a-8776-e40feae07bfc.png)
 
-
-
-NURKOMAR HIDKXCHCHXKHKV
-
-
-## Quiz: Mana Kombinasi Prefik dan Alias yang Benar ?
-
-Mana saja perintah berikut yang merupakan kombinasi prefix dan alias yang benar?
-
-JAWABAN - SELECT a1.kode_produk kode, a1.nama_produk AS nama FROM ms_produk a1
-
-* SELECT a1.kode_produk kode, a1.nama_produk AS nama FROM ms_produk a1
-* SELECT t1.* FROM ms_produk AS tbl
-* SELECT t1.kode_produk a1, a1.nama_produk AS t1.nama FROM ms_produk AS t1
-* SELECT t1.kode_produk AS kode, t1.nama_produk AS nama, t1.harga AS harga FROM ms_produk a1
+## Quiz: 
+> ![image](https://user-images.githubusercontent.com/36031213/163092746-ff7c120a-77b1-47c4-88bc-f691aa79d213.png)
 
 ## Kesimpulan
 Aku kembali mengambil catatanku dan menuliskan apa yang telah aku pelajari:
@@ -408,6 +395,13 @@ Aku kembali mengambil catatanku dan menuliskan apa yang telah aku pelajari:
 * Prefix nama tabel bisa menggunakan alias.
 
 Pemahaman mengenai prefix dan alias akan mendorong kemampuan identifikasi tabel maupun kolom yang terlibat untuk perintah SELECT yang lebih kompleks.
+
+
+
+
+NURKOMAR HIDKXCHCHXKHKV
+
+
 
 # Menggunakan Filter
 ## Pendahuluan
