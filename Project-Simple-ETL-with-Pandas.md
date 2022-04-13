@@ -94,6 +94,9 @@ Tugas Anda yakni buatlah kolom baru dengan nama **team_name **yang memuat inform
 > ![image](https://user-images.githubusercontent.com/36031213/163111536-8c3c8e7b-5357-42db-a37f-1edf29625ec5.png)
 
 ## Transform Bagian VI - Email
+> ![image](https://user-images.githubusercontent.com/36031213/163111623-9cb7ec3a-88eb-4f13-a1f0-b0b0b4c9b732.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163112500-63b77876-f9a8-4d1f-b36d-6d776ec4091c.png)
+
 ## Transform Bagian VII - Tanggal Lahir
 ## Transform Bagian VIII - Tanggal Daftar Kompetisi
 ## Kesimpulan
