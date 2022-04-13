@@ -52,4 +52,7 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163120672-dad9e4b2-233d-4bab-82bc-ac22265397a2.png)
 
 ## Pelanggan yang belum Pernah Berbelanja
+> ![image](https://user-images.githubusercontent.com/36031213/163120745-e4dd0a3b-332c-4827-8fb4-7392ebfe5a84.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163120793-6fcc3b14-f0a2-44f1-928f-69381d4b9d0c.png)
+
 ## Transaksi Belanja dengan Daftar Belanja lebih dari1
