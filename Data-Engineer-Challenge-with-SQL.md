@@ -20,7 +20,13 @@
 > ![image](https://user-images.githubusercontent.com/36031213/163117755-2fd509f1-fe60-4792-80d4-07bca165e2f3.png)
 
 ## Thumb drive di DQLab Mart
+> ![image](https://user-images.githubusercontent.com/36031213/163117834-8b91f575-741a-4de1-a781-17da328d02b5.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163117867-6ce5fe7e-8a2d-4e24-9015-c2602532d3ef.png)
+
 ## Pelanggan Bergelar
+> ![image](https://user-images.githubusercontent.com/36031213/163117957-a26b4222-737b-47c2-a103-ff81bfac6a8d.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163117997-0c1c5fe7-3e93-44f9-bffe-5fd4b7f3badf.png)
+
 ## Mengurutkan Nama Pelanggan Tanpa Gelar
 ## Nama Pelanggan yang Paling Panjang
 ## Nama Pelanggan yang Paling Panjang dengan Gelar
