@@ -20,6 +20,7 @@ Seperti yang bisa kutebak, aku harus memahami modul dan pembelajaran baru ini se
 > ![image](https://user-images.githubusercontent.com/36031213/163131354-a5fd43ed-ff27-4b77-9a65-722c40d4000b.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163131412-0e711469-9037-4ba7-95fe-d8426a4d8737.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163131579-4e45d07e-36d1-48d7-8bac-be8021a6f38d.png)
 
 ## Atribut DataFrame & Series -Part2
 ## Atribut DataFrame & Series -Part3
