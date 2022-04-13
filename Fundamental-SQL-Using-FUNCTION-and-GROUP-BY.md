@@ -305,61 +305,22 @@ Aksara, saya senang dengan perkembanganmu belakangan ini. Saya mau minta tolong 
 > ![image](https://user-images.githubusercontent.com/36031213/163102085-0f9195dd-b2b7-45f1-a89a-82d42246eef8.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163102131-2fa6d93f-5eaa-4ff7-bcd8-f9af8e274392.png)
 
+## Proyek Pekerjaan - Analisis Penjualan Part2
+(lanjutan ...)
+
+Saya mau minta tolong agar kamu melakukan analisis penjualan di suatu store. Adapun laporan yang diminta sebagai berikut:
+Rata - Rata total belanja per kode pelanggan.
+Selain itu,  jangan lupa untuk menambahkan kolom baru dengan nama ‘kategori’ yang mengkategorikan total/revenue ke dalam 3 kategori: High: > 300K; Medium: 100K - 300K; Low: <100K.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163102368-ccc2522d-e85b-4564-9d07-794e477b9c71.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163102428-9c1b45a3-ee14-4a31-9596-d38f9d6fbdf0.png)
+
 
 
 
 
 
 NURKOAMRJHJHJSHD
-### 1. Total jumlah seluruh penjualan (total/revenue).
-
-`SELECT SUM(total) as total `
-`FROM tr_penjualan;`
-
-### 2. Total quantity seluruh produk yang terjual.
-
-`SELECT SUM(qty) as qty `
-`FROM tr_penjualan;`
-
-### 3. Total quantity dan total revenue untuk setiap kode produk.
-
-`SELECT kode_produk, SUM(qty) as qty, SUM(total) as total `
-`FROM tr_penjualan`
-`GROUP BY kode_produk;`
-
-## Proyek Pekerjaan - Analisis Penjualan Part2
-(lanjutan ...)
-
-Saya mau minta tolong agar kamu melakukan analisis penjualan di suatu store. Adapun laporan yang diminta sebagai berikut:
-
-Rata - Rata total belanja per kode pelanggan.
-Selain itu,  jangan lupa untuk menambahkan kolom baru dengan nama ‘kategori’ yang mengkategorikan total/revenue ke dalam 3 kategori: High: > 300K; Medium: 100K - 300K; Low: <100K.
-
-Tabel: tr_penjualan
-
-### 4. Rata - Rata total belanja per kode pelanggan.
-
-`SELECT kode_pelanggan, AVG(total) as avg_total `
-`FROM tr_penjualan`
-`GROUP BY kode_pelanggan;`
-
-### 5. Selain itu,  jangan lupa untuk menambahkan kolom baru dengan nama ‘kategori’ yang mengkategorikan total/revenue ke dalam 3 kategori: High: > 300K; Medium: 100K - 300K; Low: <100K.
-
-`SELECT kode_transaksi,kode_pelanggan,no_urut,kode_produk, nama_produk, qty, total,`
-
-`CASE `
-
-    `WHEN total > 300000 THEN 'High'`
-
-    `WHEN total < 100000 THEN 'Low'`
-
-    `ELSE 'Medium'`
-
-`END as kategori `
-
-`FROM tr_penjualan;`
-
-
 ## Hasil Belajarku
 Aku bangga dengan diriku sendiri! Dari modul **Fundamental SQL Using FUNCTION and GROUP BY** yang aku pelajari, aku telah memahami dan mampu mempraktikkan:
 
