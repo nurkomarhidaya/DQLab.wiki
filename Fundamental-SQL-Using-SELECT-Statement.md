@@ -317,16 +317,6 @@ Berikut adalah contoh untuk mengubah nama kolom dari **kode_produk** menjadi **p
 
 > ![image](https://user-images.githubusercontent.com/36031213/163089764-c81f9c93-d0f6-4ee2-958a-a5a84b44bdf0.png)
 
-
-
-
-
-
-
-NURKOMAR HIDKXCHCHXKHKV
-
-
-
 ## Quiz: 
 > ![image](https://user-images.githubusercontent.com/36031213/163089887-ad5f9a84-2640-4480-adf1-4fb1ee1ef678.png)
 
@@ -337,17 +327,20 @@ Keyword **AS** yang digunakan sebagai penanda alias pada kolom dapat dihilangkan
 
 Berikut adalah contoh yang sama dari sub-chapter sebelumnya, dimana untuk mengubah nama kolom dari **kode_produk** menjadi **product_code** dari tabel ms_produk dapat dilakukan tanpa menggunakan alias.
 
-`Select kode_produk product_code FROM ms_produk`
+> ![image](https://user-images.githubusercontent.com/36031213/163090778-e992b5c1-7c1f-40be-8692-5c2250c62bfb.png)
 
 ### Tugas:
-Ubah nama kolom dari tabel ms_produk tanpa menggunakan Alias:
+> ![image](https://user-images.githubusercontent.com/36031213/163090821-e297fda8-e38f-4e81-a945-f27c906ff2ad.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163090870-b8b15005-479f-4f50-99cb-c64442c528f9.png)
 
-* **no_uru**t menjadi **nomor**.
-* **nama_produk** menjadi **nama**.
 
-Jika berjalan lancar, maka Live Code Editor akan menampilkan hasil berikut:
 
-`select no_urut nomor, nama_produk nama from ms_produk`
+
+
+
+
+
+NURKOMAR HIDKXCHCHXKHKV
 
 ## Quiz: Mana penggunaan Variasi Alias yang benar ?
 
