@@ -35,8 +35,13 @@ Akan dibahas satu persatu dalam subbab berikutnya.
 > ![image](https://user-images.githubusercontent.com/36031213/163146292-dfe945ba-d9f1-4f3f-956e-d2acd108d144.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163146331-dfbdaa0f-5b33-4a48-97da-726bf2239cfb.png)
 
-
 ## Merge - Part 1
+> ![image](https://user-images.githubusercontent.com/36031213/163146509-00855ed3-7de0-443c-b7ff-e48b4a36bcac.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163146565-f4267997-6182-4f3c-9ff5-9712e79641d8.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163146625-c3fc55b0-a7b1-4e52-8cfe-29a449758991.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163146660-3f3db6a4-3ee6-4469-b850-8200f1348339.png)
+
+
 ## Merge - Part 2
 ## Join
 ## Quiz
