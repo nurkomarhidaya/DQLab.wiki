@@ -206,6 +206,12 @@ Index dengan multiple kolom ini terjadi karena _unique identifier_ tidak dapat d
 > **Dataset : https://storage.googleapis.com/dqlab-dataset/sample_csv.csv**
 
 ## Transforming - Part4
+> ![image](https://user-images.githubusercontent.com/36031213/163141436-6c7713d6-1114-4b67-8598-0eb06830fe7f.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163141524-13e05797-1b59-442e-8304-1579759b06cd.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163141557-0487a968-c6d2-4e0e-afbf-d3417b6c108c.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163141608-a36b2e52-9ee6-4941-b09b-e69de55f207a.png)
+
+
 ## Penutup dari Andra
 
 # 4. Handling Missing Values
