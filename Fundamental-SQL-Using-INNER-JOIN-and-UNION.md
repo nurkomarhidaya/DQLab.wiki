@@ -74,22 +74,22 @@ Jika query yang ditunjukkan dengan benar diketikkan maka akan mendapatkan hasil 
 
 Dapat dilihat **hasil dari penggabungan dua tabel** tersebut yaitu berupa **tabel baru dengan empat kolom dan enam baris data**. Perlu diketahui bahwa penggabungan ini bersifat sementara artinya tabel asli di database tidak mengalami perubahan, dan tabel baru hasil penggabungan ini juga tidak serta merta tersimpan di database.  
 
+## Penjelasan Query Penggabungan Tabel
+Penggabungan dua tabel menjadi satu tabel baru menggunakan query **SELECT** pada subbab sebelumnya dilakukan dengan cara berikut:
+* menuliskan dua nama tabel yang akan digunakan dengan dipisahkan operator koma (,).
+* menuliskan pasangan key columns dengan penghubung operator sama dengan (=) di bagian filter atau kondisi.
+
+Berikut adalah gambaran detil syntax penggunaan cara di atas .
+> ![image](https://user-images.githubusercontent.com/36031213/163104012-00ae2239-eb55-40b5-ba0f-53dd4584780a.png)
+
+Cara join seperti ini disebut dengan cara join menggunakan **operator koma**.
+
+
 
 
 
 
 NURKOMAR dgdfd
-## Penjelasan Query Penggabungan Tabel
-Penggabungan dua tabel menjadi satu tabel baru menggunakan query **SELECT** pada subbab sebelumnya dilakukan dengan cara berikut:
-
-* menuliskan dua nama tabel yang akan digunakan dengan dipisahkan operator koma (,).
-* menuliskan pasangan key columns dengan penghubung operator sama dengan (=) di bagian filter atau kondisi.
-
-`SELECT * FROM ms_item_kategori, ms_item_warna`
-`WHERE nama_barang = nama_item;`
-
-Cara join seperti ini disebut dengan cara join menggunakan **operator koma**.
-
 ## Penjelasan Hasil Penggabungan Tabel
 Sejauh ini aku tidak menemukan masalah yang signifikan, tapi ketika berusaha menggabungkan tabel aku masih kesulitan. Untungnya Senja masih di sampingku.
 
