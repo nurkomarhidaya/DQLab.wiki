@@ -264,11 +264,33 @@ https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html
 > ![image](https://user-images.githubusercontent.com/36031213/163143484-1c5e72fa-f78b-42fb-87d7-2dff63239ba6.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163143539-f315408b-dda4-4065-bbd0-f4c85ef555e6.png)
 
-
 ## QUIZ
+> ![image](https://user-images.githubusercontent.com/36031213/163143794-33270285-0bfb-4601-8531-9bcba0e53350.png)
 
 # 5. Mini Project
 ## Pendahuluan
+“Ndra, aku sudah cukup paham dengan teorinya,” sahutku seakan memberi kode jika aku sudah siap mengerjakan proyek yang tadi dijanjikan.
+“Saya suka kepercayaan dirimu, Aksara. Kalau begitu, sudah siap kalau diberi proyek?” pancing Andra.
+Aku mengangguk mantap.
+
+“Oke, untuk proyek pertama, kamu akan melakukan ETL sebelum analisis data. Karena data yang dibutuhkan masih belum bersih, sehingga tidak bisa dilakukan analisis lebih lanjut.”
+
+Aku menyimak pemaparan dari Andra sembari memikirkan solusi untuk ETL. Tentunya bisa aku eksekusi dengan Pandas. “Baik, Ndra. Data yang dibutuhkan apa saja nantinya?”
+
+“Data untuk cabang perusahaan ritel kita, Aksara. Berarti kumpulan data bulan Januari 2019 untuk setiap kota dan provinsi, tanggal order-nya, customer, order-nya apa aja terkait brand, product, quantity dan item price-nya juga. Dan, yang terakhir adalah GMV/Gross Merchandise Volume (total price)-nya.”
+
+“Banyak banget!” gumamku dalam hati.
+
+“Saya tahu kamu pasti sudah memikirkan detlennya karena data yang dibutuhkan banyak. Jangan khawatir, saya beri tenggat waktu sampai akhir minggu ini, bukan besok. Cukup?”
+
+Aku mengangkat ibu jari, “Langsung aku cicil dari sekarang deh, Ndra.”
+
+“Baik, selamat bekerja Aksara!”
+
 ## Project dari Andra
+![image](https://user-images.githubusercontent.com/36031213/163144046-1d56da3a-8b6c-4c44-aa3c-f0abd7e1424f.png)
+![image](https://user-images.githubusercontent.com/36031213/163144099-135e936e-033e-4340-ae62-c22949459909.png)
+**Dataset :  https://storage.googleapis.com/dqlab-dataset/retail_raw_test.csv**
+
 ## Evaluasi Andra untuk project yang telah disubmit
 ## Hasil Belajarku 
