@@ -78,6 +78,13 @@ Diketahui bahwa profil github mereka merupakan gabungan dari **first_name **dan 
 > ![image](https://user-images.githubusercontent.com/36031213/163111154-4485b641-ac68-423a-9d99-8116cc881c1f.png)
 
 ## Transform Bagian IV - Nomor Handphone
+Jika kita lihat kembali, ternyata nomor handphone yang ada pada data csv kita memiliki format yang berbeda-beda. Maka dari itu, kita perlu untuk melakukan cleansing pada data nomor handphone agar memiliki format yang sama. Anda sebagai Data Engineer diberi privilege untuk menentukan format nomor handphone yang benar. Pada kasus ini mari kita samakan formatnya dengan aturan:
+
+1. Jika awalan nomor HP berupa angka 62 atau +62 yang merupakan kode telepon Indonesia, maka diterjemahkan ke 0.
+2. Tidak ada tanda baca seperti kurung buka, kurung tutup, strip⟶ ()-
+3. Tidak ada spasi pada nomor HP nama kolom untuk menyimpan hasil cleansing pada nomor HP yaitu **cleaned_phone_number**
+> ![image](https://user-images.githubusercontent.com/36031213/163111374-4fbc3f9b-7c1d-41a5-a48e-0f3ff24e3e0a.png)
+
 ## Transform Bagian V - Nama Tim
 ## Transform Bagian VI - Email
 ## Transform Bagian VII - Tanggal Lahir
