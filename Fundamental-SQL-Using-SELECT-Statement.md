@@ -89,13 +89,11 @@ Basis data relasional sendiri merupakan suatu jenis database dimana data – dat
 > ![image](https://user-images.githubusercontent.com/36031213/163084317-cf93cf4a-e4e5-4855-8b59-9fae99ff86a5.png)
 
 Basis data relasional sangat popular dan banyak digunakan oleh perusahaan – perusahaan karena jenis database ini mudah dikelola terlebih jika memiliki banyak data atau informasi yang perlu disimpan, scalable dan flexibel.
-
 * Basis data rasional cukup mudah dikelola. Setiap tabel/data dapat diupdate atau dimodifikasi tanpa mengganggu tabel/data yang lain.
 * Flexible : jika perlu memperbarui data, hanya perlu melakukannya sekali saja - jadi tidak perlu lagi mengubah banyak file satu per satu. Selain itu, basis data rasional juga cukup mudah untuk di-extend. Misalnya saat data sudah semakin banyak, dapat dengan mudah memperbesar kapasitas dari database yang dimiliki.
 
 ## Produk-produk RDBMS di Pasaran
 Selain MySQL, masih ada produk lain RDBMS, baik yang berbayar (proprietary) maupun open source. Berikut adalah sebagian produk yang cukup populer di pasaran :
-
 * **MySQL**
 Open-source SQL database yang cukup populer. Umumnya digunakan untuk pengembangan aplikasi web.
 * **PostgreSQL**
@@ -106,19 +104,15 @@ Produk RDBMS yang dimiliki oleh Oracle Corporation dan produk ini bersifat propr
 SQL Server adalah produk RDBMS yang dimiliki oleh Microsoft dan sama seperti Oracle DB, SQL Server bersifat proprietary atau tidak open source, SQL Server umumnya digunakan di perusahaan skala besar yang juga menggunakan produk keluaran Microsoft lainnya.
 * **SQLite**
 Open source RDBMS, umumnya digunakan sebagai database di handphone, MP3 player, and perangkat lainnya.
+
 Selain itu, juga ada MariaDB yang juga gratis atau open source, IBM DB2, Microsoft Access, dan masih banyak lainnya.
 
 Umumnya RDBMS menggunakan SQL untuk mengakses database dan produk RDBMS tidak hanya satu macam saja tetapi ada berbagai macam produk, maka SQL syntax pun bisa jadi sedikit berbeda untuk setiap produk tersebut. Berikut contoh perbandingan MySQL, Oracle, dan SQLSERVER untuk menampilkan beberapa baris data dari suatu tabel :
 
-## Quiz:Mana Saja yang merupakan nama produk RDBMS ?
-Dari daftar berikut, mana saja yang merupakan nama dari RDBMS:
+> ![image](https://user-images.githubusercontent.com/36031213/163084549-6eb0aa5a-d501-4e34-bc65-79ca1d285e71.png)
 
-JAWABAN - PostgreSQL, MariaDB, SQLite, OracleDB
-
-* MySQL, PostgreSQL, OracleDB, Microsoft
-* PostgreSQL, MariaDB, SQLite, OracleDB
-* MySQL, MongoDB, PostgreSQL, SQL Server
-* PostgreSQL, Microsoft, MongoDB, MySQL
+## Quiz:
+> ![image](https://user-images.githubusercontent.com/36031213/163084635-283eb588-f8c4-4ea8-9301-dde3bb0fcf73.png)
 
 ## Struktur Penyimpanan RDBMS
 Sebagai penyimpan data, sistem database relasional memiliki struktur hirarki objek penyimpanan sebagai berikut:
