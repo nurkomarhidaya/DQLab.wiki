@@ -396,4 +396,5 @@ Dari materi yang telah aku pelajari dan praktekkan, aku telah mempelajari:
 ## Journey Belajar
 > ![image](https://user-images.githubusercontent.com/36031213/163082412-1e8b744a-c36b-40e2-bd40-48543a27bd1a.png)
 
-> ![Uploading image.png…]()
+>![image](https://user-images.githubusercontent.com/36031213/163083312-609fb8c8-7602-4560-a56c-84babcdfa6a6.png)
+
