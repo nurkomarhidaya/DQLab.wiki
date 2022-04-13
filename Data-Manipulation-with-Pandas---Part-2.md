@@ -131,6 +131,10 @@ Teknik agregasi diperlukan ketika mau melihat dataset dengan view yang berbeda, 
 > ![image](https://user-images.githubusercontent.com/36031213/163156806-363ea8d6-87f1-4dce-85ec-16c777877d84.png)
 
 ## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 2
+![image](https://user-images.githubusercontent.com/36031213/163156924-750e7aba-55c4-4478-87e6-4de5b72a2728.png)
+![image](https://user-images.githubusercontent.com/36031213/163156977-bda637fe-1fcc-4618-8884-e918bc081e87.png)
+![image](https://user-images.githubusercontent.com/36031213/163157013-e333598b-50a0-4ec1-9910-3a75be098baf.png)
+
 ## Groupby dan Aggregasi dengan Fungsi Statistik Dasar -Part 3
 ## Groupby dengan Multiple Aggregations
 ## Groupby dengan Custom Aggregations
