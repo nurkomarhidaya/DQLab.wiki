@@ -183,6 +183,8 @@ Index dengan multiple kolom ini terjadi karena _unique identifier_ tidak dapat d
 > **Dataset :  https://storage.googleapis.com/dqlab-dataset/sample_csv.csv**
 
 ## QUIZ
+> ![image](https://user-images.githubusercontent.com/36031213/163139778-65861d67-ec23-429f-a3b2-2915cd7e1ae4.png)
+
 ## Transforming - Part1
 ## Transforming - Part2
 ## Transforming - Part3
