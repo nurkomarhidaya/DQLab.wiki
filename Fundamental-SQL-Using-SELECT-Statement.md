@@ -263,27 +263,17 @@ Berikut syntax-nya:
 
 > ![image](https://user-images.githubusercontent.com/36031213/163088660-414b7aca-f306-4cf9-9268-b4c0ffbee1af.png)
 
-
-
-
-
-
-NURKOMAR HIDKXCHCHXKHKV
-
-
-
 ## Kesimpulan
 Aku mengambil catatanku, dan mulai menulis apa yang aku pelajari, sebelum aku melanjutkan belajarku:
-
 1. Perintah SELECT dapat digunakan untuk menentukan apa saja kolom yang akan diambil dengan menuliskan nama-nama kolom yang diinginkan menggunakan pemisah tanda koma.
-1. Perintah SELECT juga dapat digunakan untuk membatasi jumlah data yang dikeluarkan. Namun untuk berbagai produk bisa berbeda penulisannya. MySQL menggunakan LIMIT untuk tujuan tersebut.
-1. Perintah SELECT DISTINCT dapat digunakan untuk menghilangkan duplikasi baris dalam tabel dan hanya menampilkan baris data yang unik tanpa duplikasi.
+2. Perintah SELECT juga dapat digunakan untuk membatasi jumlah data yang dikeluarkan. Namun untuk berbagai produk bisa berbeda penulisannya. MySQL menggunakan LIMIT untuk tujuan tersebut.
+3. Perintah SELECT DISTINCT dapat digunakan untuk menghilangkan duplikasi baris dalam tabel dan hanya menampilkan baris data yang unik tanpa duplikasi.
 
 # Prefix dan Alias
 ## Pendahuluan
 Sejauh ini, aku sudah cukup paham cara menggunakan SQL dengan perintah SELECT, terutama untuk mengakses data dari database. Aku pun berniat untuk mengambil dan menganalisis data produk dengan syntax yang ada:
 
-`SELECT t1.kode_produk AS product_code, t1.nama_produk AS product_name, t1.harga AS price FROM ms_produk AS t1;`
+> `SELECT t1.kode_produk AS product_code, t1.nama_produk AS product_name, t1.harga AS price FROM ms_produk AS t1;`
 
 Beberapa detik aku termenung melihat syntax ini. Mengapa ada **‘t1’**, dan **‘AS’?** Apa maksudnya? Aku terdorong untuk bertanya kembali pada Senja.
 
@@ -292,9 +282,17 @@ Beberapa detik aku termenung melihat syntax ini. Mengapa ada **‘t1’**, dan *
 “Oh, ini hanya variasi penggunaan nama table dan kolom pada bagian SELECT. Sini saya kasih tahu.”
 
 Aku pun mencatat penjelasan Senja, walau sederhana tapi penting:
-
 * **Prefix**, dimana kita akan menambahkan nama tabel di depan nama kolom.
 * **Alias**, dimana kita memberikan alias atau nama lain untuk tabel maupun kolom.
+
+
+
+
+
+
+NURKOMAR HIDKXCHCHXKHKV
+
+
 
 ## Menggunakan Prefik pada Nama Kolom
 “Agar kamu lebih jelas, saya coba praktikkan untuk kamu ya, Aksara.  Pertama, kita mulai dengan menggunakan prefix pada kolom. Pada dasarnya, penulisan nama kolom yang lengkap perlu mencantumkan nama tabel di depan nama kolom tersebut, dengan tanda penyambung berupa tanda titik. Umumnya, jika kita hanya mengambil kolom dari satu tabel, prefix ini jarang digunakan karena sudah jelas dari tabel mana kolom itu berasal. Tetapi ketika kita mengambil data dari dua tabel, misalnya dengan menggabungkan 2 tabel menggunakan JOIN, dan terdapat 2 kolom dengan nama yang sama, maka penggunaan prefix menjadi penting untuk menghindari error karena ambiguitas,” jelas Senja panjang lebar.
