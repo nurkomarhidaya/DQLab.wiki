@@ -46,8 +46,13 @@ Akan dibahas satu persatu dalam subbab berikutnya.
 > ![image](https://user-images.githubusercontent.com/36031213/163146896-4ed7496c-e200-40b8-8be1-3b96babc2e47.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163146948-4d0db263-683e-4204-ba0e-b320edb1c562.png)
 
-
 ## Join
+> ![image](https://user-images.githubusercontent.com/36031213/163147099-c17aaff4-e99b-46a5-aae9-595a582689b1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163147171-e6aa1ccc-2bdf-43e0-9b63-231882ba9893.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163147243-87b13155-39b8-492d-ad16-08dada3a8647.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163147295-785ec7e3-00bf-4f81-9eff-4011b8f5fa67.png)
+
+
 ## Quiz
 
 # 2. Pivot, Melt, Stack & Unstack
