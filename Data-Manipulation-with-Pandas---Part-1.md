@@ -241,6 +241,11 @@ https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html
 > ![image](https://user-images.githubusercontent.com/36031213/163142432-3388c71b-d4ee-451c-a7e8-dba7740548ca.png)
 
 ## Treatment untuk Missing Value - Part2
+> ![image](https://user-images.githubusercontent.com/36031213/163142566-411c7da4-af3b-410c-bcc4-f90ee91f4313.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163142609-fa5d2640-bfbb-4edc-9884-b2aeacbae6e1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163142679-8a6347a2-c0ed-4c19-8ebc-699f08dbc17f.png)
+> **Dataset: https://storage.googleapis.com/dqlab-dataset/CHAPTER%204%20-%20missing%20value%20-%20public%20data%20covid19%20.csv**
+
 ## Treatment untuk Missing Value - Part3
 ## Treatment untuk Missing Value - Part4
 ## Treatment untuk Missing Value - Part5
