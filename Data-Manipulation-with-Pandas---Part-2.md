@@ -108,8 +108,9 @@ Di Pandas, ada beberapa teknik untuk melakukan pivot atau unpivot yang biasa dis
 > ![image](https://user-images.githubusercontent.com/36031213/163156038-3c234f82-6428-4aa8-9c83-d0912ecd57ec.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163156096-7851cfa9-9134-4848-acff-9b1a71683b1e.png)
 
-
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/163156232-47d649bf-4e1e-40d6-8693-5574fb82acbf.png)
+
 
 # 3. Aggregation & GroupBy
 ## Pendahluan
