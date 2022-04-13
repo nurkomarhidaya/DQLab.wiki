@@ -324,3 +324,6 @@ Aku bangga dengan diriku sendiri! Dari modul **Fundamental SQL Using FUNCTION an
 * Mengerjakan mini project yang merupakan integrasi keseluruhan materi dan tentunya materi-materi pada modul-modul sebelumnya untuk menyelesaikan persoalan bisnis.
 
 Dengan kemampuan ini, aku lebih pede untuk mengolah data dengan SQL. Keterampilan ini sendiri adalah 60% aktivitas awal yang akan dilakukan seorang analis. Keep Fighting!
+
+> ![image](https://user-images.githubusercontent.com/36031213/163102752-c8df7390-e34a-48b2-b6fe-0fbe5e92abce.png)
+
