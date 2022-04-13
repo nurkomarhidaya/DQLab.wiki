@@ -183,20 +183,6 @@ Keterangan:
 > ![image](https://user-images.githubusercontent.com/36031213/163100013-d02476f8-4747-4717-9981-a07efe6e816a.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163100069-a0f1f456-8628-403c-bf48-10024470bd6f.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-NURKOAMRJHJHJSHD
-
 # Fungsi Aggregate dan Group By
 ## Fungsi Aggregate
 “Aksara, sepertinya aku lupa menunjukkan tabel fungsi aggregate padamu. Sebentar.”
@@ -204,32 +190,20 @@ NURKOAMRJHJHJSHD
 Aku mengalihkan perhatianku dari layar laptop dan mendorong bangku mendekati Senja. “Ya?”
 
 “Seperti yang sudah dijelaskan bahwa fungsi aggregate ini digunakan untuk melakukan perhitungan pada sekelompok nilai. Biar lebih jelas kita akan mempraktikkan penggunaan fungsi aggregate di SQL dengan menggunakan fungsi - fungsi aggregate yang umum digunakan. Tapi sebelumnya, kamu simak saja dulu tabel fungsinya ini.”
-
-1. SUM() : Digunakan Untuk menjumlahkan sekelompo nilai (baris) dalam satu kolom
-1. COUNT() : Digunakan untuk menghitung jumlah baris
-1. AVG() : Digunakan Untuk menghitung nilai rata-rata dari  suatu kolom
-1. MIN() : Digunakan untuk menghitung nilai  minimum dari suatu kolom
-1. MAX() : Digunakan untuk menghitung nilai maximum dari suatu kolom
-1. FIRST() : Mengembalikan nilai pada baris pertama dari suatu kolom
-1. LAST() : Mengembalikan nilai pada baris terakhir dari suatu kolom
+> ![image](https://user-images.githubusercontent.com/36031213/163100190-d8a99ddd-601d-4030-8d99-1de20a5980d0.png)
 
 ## Fungsi Aggregate - SUM()
-Syntax: 
-
-`SELECT SUM(ColumnName)  `
-`FROM TableName;` 
-
-COntoh : 
-`Select SUM(Semester1)as Total_1, SUM(Semester2) as Total_2 From students`
+> ![image](https://user-images.githubusercontent.com/36031213/163100277-ce06ede3-e2cf-4760-af99-a2021705fb56.png)
 
 ## Fungsi Aggregate - COUNT()
-Syntax: 
+> ![image](https://user-images.githubusercontent.com/36031213/163100321-12980058-9bf9-4043-adcc-31e061b8c9b8.png)
 
-`SELECT COUNT(ColumnName)  `
-`FROM TableName; `
 
-CONTOH : 
-`Select COUNT(FirstName) as Total_Student From students`
+
+
+
+
+NURKOAMRJHJHJSHD
 
 ## Fungsi Aggregate - AVG()
 Syntax: 
