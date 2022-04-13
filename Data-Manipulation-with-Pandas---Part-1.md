@@ -50,6 +50,11 @@ Seperti yang bisa kutebak, aku harus memahami modul dan pembelajaran baru ini se
 > ![image](https://user-images.githubusercontent.com/36031213/163132841-78654a75-0cb3-4a59-9c3f-773d1810eb62.png)
 
 ## Creating Series & Dataframe from Numpy Array
+> ![image](https://user-images.githubusercontent.com/36031213/163132939-79fa29c7-b9a0-4cbe-8226-e6d7301a87c4.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163132992-4f7adff8-57fb-4389-bab6-e348bbe505f7.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163133030-1390f440-8785-4270-987f-bf0ee6df9a91.png)
+
 ## Quiz
 
 # 2. Dataset I/O
