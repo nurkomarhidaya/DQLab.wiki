@@ -128,21 +128,18 @@ Aku mengangguk sambil mengangkat jari membentuk kata ‘peace’. Setelah kutelu
 ## Quiz: 
 > ![image](https://user-images.githubusercontent.com/36031213/163104557-366bacc8-6edc-417f-8f89-c6a508891fa9.png)
 
+## Bagaimana Jika urutan Tabel diubah?
+Jika akan mengubah urutan tabel di bagian FROM pada query inner join, maka hanya urutan kolom saja yang berubah tetapi isi data dan jumlah data tidak berubah.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163104696-f236f4ea-8803-46de-8c57-2f15a49b160f.png)
+
+
 
 
 
 
 
 NURKOMAR dgdfd
-
-## Bagaimana Jika urutan Tabel diubah?
-Jika akan mengubah urutan tabel di bagian FROM pada query inner join, maka hanya urutan kolom saja yang berubah tetapi isi data dan jumlah data tidak berubah.
-
-`SELECT * FROM ms_item_warna, ms_item_kategori where nama_barang = nama_item;`
-
-Terlihat jumlah data yang dihasilkan tetap 6 baris data, namun dengan **urutan kolom yang berbeda**.
-
-Dimana dua kolom pertama adalah dari tabel **ms_item_warna**, dan dua kolom berikutnya dari tabel **ms_item_kategori**. Hal ini sesuai dengan urutan nama tabel yang diketikkan setelah FROM.
 
 ## Menggunakan Prefix Nama Tabel
 Seperti yang dijelaskan sebelumnya, jika akan menggunakan wildcard (*), dan tidak menentukan spesifik nama kolom yang akan dimunculkan di bagian SELECT, maka secara default urutan kolom dimulai dengan kolom dari tabel yang dinyatakan pertama di bagian FROM. Akan tetapi, bisa juga memanfaatkan wildcard dengan menambahkan prefix nama tabel, dimana dengan merinci prefix nama tabel ini, dimungkinkan untuk menentukan urutan kolom dari tabel mana yang muncul duluan.
