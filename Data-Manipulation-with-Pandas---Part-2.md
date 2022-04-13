@@ -178,6 +178,10 @@ Ketika berurusan dengan big data, biasanya akan selalu terdapat entitas waktu ka
 > ![image](https://user-images.githubusercontent.com/36031213/163158557-493e7c97-8ff3-4ab3-9040-ca19ee0df01a.png)
 
 ## Convert to Datetime
+> ![image](https://user-images.githubusercontent.com/36031213/163158682-08453628-e7ea-48b9-b97e-d2d22fcadd73.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163158709-3922033b-cbc4-4a17-b39c-dce5b9c78883.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163158757-15bbbd3e-bb48-45f7-af3c-549528115bca.png)
+
 ## Resampling untuk Time Series Data
 ## Downsampling Data
 ## Resampling by Frequency
