@@ -223,7 +223,19 @@ Proyek? Ah, pantas saja Andra yang sibuk itu mau meluangkan waktu untuk menjelas
 
 # 4. Handling Missing Values
 ## Pendahuluan
+“Aksara, saya barusan kirim email lagi ya berisi link seputar handling missing values untuk Pandas. Kamu bisa belajar lebih lengkap di sana bersama isi modul.”
+“Siap!”
+Tanpa menunggu lagi, aku mengecek link yang diberikan Andra:
+
+https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html
+
 ## Inspeksi Missing Value
+> ![image](https://user-images.githubusercontent.com/36031213/163142025-cf9b49c1-025d-40fa-a17d-34c68aad4bb0.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163142065-d09a8172-680f-4985-92c1-8b9e5cf460a1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163142111-464a5619-dff5-4068-b674-0d7109375682.png)
+
+> **Dataset : https://storage.googleapis.com/dqlab-dataset/CHAPTER%204%20-%20missing%20value%20-%20public%20data%20covid19%20.csv**
+
 ## Treatment untuk Missing Value - Part1
 ## Treatment untuk Missing Value - Part2
 ## Treatment untuk Missing Value - Part3
