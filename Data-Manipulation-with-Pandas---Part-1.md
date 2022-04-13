@@ -100,8 +100,10 @@ Terdapat sangat banyak file yang dapat dibaca/dapat disimpan oleh Pandas, tapi a
 > ![image](https://user-images.githubusercontent.com/36031213/163134729-db7065b6-c35b-43f5-9553-d1b44215c847.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163134766-50f9635b-0fc9-4a64-a9e3-47ebd6ab9c24.png)
 
-
 ## Write Dataset
+> ![image](https://user-images.githubusercontent.com/36031213/163134937-58f27967-c1c7-4b1f-bde3-127d2a0a9bfc.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163135004-f3d2f9b9-d28c-4c26-b174-710e0b5e3fec.png)
+
 ## Head & Tail
 ## Quiz
 
