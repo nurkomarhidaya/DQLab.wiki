@@ -141,6 +141,10 @@ Teknik agregasi diperlukan ketika mau melihat dataset dengan view yang berbeda, 
 > ![image](https://user-images.githubusercontent.com/36031213/163157305-30e3383d-3753-4a09-8573-2f876670a56d.png)
 
 ## Groupby dengan Multiple Aggregations
+> ![image](https://user-images.githubusercontent.com/36031213/163157426-c4ca0129-f3f2-4d6d-bde5-ff84aa7cbcf0.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163157581-e4d3a15a-1615-47b9-84e5-833e232f633a.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163157548-fb4d8516-3cd9-45f2-8ae3-11abb3c4651f.png)
+
 ## Groupby dengan Custom Aggregations
 ## Groupby dengan Custom Aggregations by dict
 ## Quiz
