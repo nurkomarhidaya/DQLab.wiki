@@ -184,6 +184,8 @@ Senja mengajak aku untuk langsung mempraktekkan perintah SQL SELECT untuk menamp
 
 > ![image](https://user-images.githubusercontent.com/36031213/163085709-5682f274-2cc5-4942-9587-ba0db6ae1312.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163085824-04dfb086-df55-46cd-86cb-bd9db98814ce.png)
+
 ## Mengambil satu kolom dari tabel
 Aku sudah cukup paham dengan penjelasan Senja tadi. Tapi, masih ada satu yang mengganjal. “Bagaimana kalau aku hanya ingin menampilkan satu kolom saja dari suatu tabel/data, Nja?”
 
