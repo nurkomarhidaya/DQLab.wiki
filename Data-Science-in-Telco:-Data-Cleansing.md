@@ -27,7 +27,7 @@ Pada analisis kali ini, akan digunakan beberapa package yang membantu kita dalam
 
 Pandas (Python for Data Analysis) adalah library Python yang fokus untuk proses analisis data seperti manipulasi data, persiapan data, dan pembersihan data.
 
-* _read_cs_v() digunakan untuk membaca file csv
+* _read_csv_() digunakan untuk membaca file csv
 * _str.match_() digunakan untuk mencocokan dengan karakter tertentu
 * _drop_() digunakan untuk menghapus
 * _count_() digunakan untuk menghitung masing-masing variable
