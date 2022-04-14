@@ -23,7 +23,7 @@ Langkah yang akan dilakukan adalah,
 ## Library yang Digunakan
 Pada analisis kali ini, akan digunakan beberapa package yang membantu kita dalam melakukan analisis data.
 
-1. Pandas
+**1. Pandas**
 
 Pandas (Python for Data Analysis) adalah library Python yang fokus untuk proses analisis data seperti manipulasi data, persiapan data, dan pembersihan data.
 
@@ -42,13 +42,13 @@ Pandas (Python for Data Analysis) adalah library Python yang fokus untuk proses 
 * _dropna_() digunakan untuk menghapus missing values
 * _replace_() digunakan untuk mengganti nilai
 
-2. Matplotlib
+**2. Matplotlib**
 
 Matplotlib adalah library Python yang fokus pada visualisasi data seperti membuat plot grafik. Matplotlib dapat digunakan dalam skrip Python, Python dan IPython shell, server aplikasi web, dan beberapa toolkit graphical user interface (GUI) lainnya.
 
 * _figure_() digunakan untuk membuat figure gambar baru
 
-3. Seaborn
+**3. Seaborn**
 
 Seaborn membangun di atas Matplotlib dan memperkenalkan tipe plot tambahan. Ini juga membuat plot Matplotlib tradisional Anda terlihat sedikit lebih cantik.
 
