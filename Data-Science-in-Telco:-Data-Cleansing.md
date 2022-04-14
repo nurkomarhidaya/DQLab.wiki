@@ -85,6 +85,10 @@ Untuk detail datanya adalah sebagai berikut:
 * _Churn_ Whether the customer churned or not (Yes or No)
 
 ## Import Library dan Dataset
+> ![image](https://user-images.githubusercontent.com/36031213/163353625-22b327e5-95af-443b-b1a1-70b0c33d8833.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163353694-25b10b3f-6d75-4beb-bffd-91a41aad845f.png)
+
+> https://storage.googleapis.com/dqlab-dataset/dqlab_telco.csv'
 
 # 3. Mencari Validitas ID Number Pelanggan
 ## Memfilter ID Number Pelanggan Format Tertentu
