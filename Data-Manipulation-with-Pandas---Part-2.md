@@ -284,6 +284,10 @@ Sebenarnya aku cukup paham, tapi untuk memastikannya aku pun bertanya, “Jadi, 
 > https://codeshare.io/RbrqKL
 
 ## Performa Penjualan di Setiap Cabang - Part 4
+> ![image](https://user-images.githubusercontent.com/36031213/163325712-a6c38f5a-7668-46fd-aa95-4d7a1006e13e.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163325832-e545d6a9-7d73-4133-aae1-b2f72b9bc6d6.png)
+
+
 ## Performa Penjualan di Setiap Cabang - Part 5
 ## Performa Penjualan di Setiap Cabang - Part 6
 ## Evaluasi Andra untuk Project yang Telah Disubmit
