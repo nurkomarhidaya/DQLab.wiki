@@ -255,14 +255,17 @@ Sebenarnya aku cukup paham, tapi untuk memastikannya aku pun bertanya, “Jadi, 
 “Selamat bekerja, Aksara.”
 
 ## Performa Penjualan di Setiap Cabang - Part 1
-csv (data dari bulan January - March)       --> 
-**https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_1_until_3_reduce.csv**
-csv (data dari bulan April - June)              --> 
-**https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_4_until_6_reduce.csv**
-csv (data dari bulan July - September)      --> 
-**https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_7_until_9_reduce.csv**
-csv (data dari bulan October - December)  --> 
-**https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_10_until_12_reduce.cs**
+> csv (data dari bulan January - March)--> 
+> **https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_1_until_3_reduce.csv**
+
+> csv (data dari bulan April - June)--> 
+> **https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_4_until_6_reduce.csv**
+
+> csv (data dari bulan July - September)--> 
+> **https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_7_until_9_reduce.csv**
+
+> csv (data dari bulan October - December)  --> 
+> **https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_10_until_12_reduce.cs**
 
 ## Performa Penjualan di Setiap Cabang - Part 2
 ## Performa Penjualan di Setiap Cabang - Part 3
