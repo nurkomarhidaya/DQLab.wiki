@@ -88,6 +88,11 @@ Pada bagian sebelumnya aku telah mempelajari contoh deklarasi class Karyawan; na
 
 ## Tugas: 
 Untuk merepresentasikan instance attribute milik Aksara, aku mengetik potongan kode berikut pada live code editor:
+> ![image](https://user-images.githubusercontent.com/36031213/163361666-e0f5394c-1a78-421b-87a4-9b4c9eccab88.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163361781-ca8bb3f9-a8e9-4f9c-bb94-ccf195b8986e.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163361876-85e6f079-7e14-46e1-9693-3963a46979bf.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163361982-5a6e7ebe-f196-42b9-802a-183b655d5537.png)
 
 ## Penjelasan:
 Dari potongan kode di atas, atribut nama, usia dan pendapatan merupakan contoh dari instance variabel. Sebagai tambahan, fungsi **__init__()** di dalam class Karyawan secara khusus disebut sebagai constructor. Melalui sebuah constructor, aku dapat meng-assign (menginisialisasi) atribut-atribut milik sebuah objek.
