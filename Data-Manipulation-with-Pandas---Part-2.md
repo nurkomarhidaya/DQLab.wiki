@@ -272,6 +272,11 @@ Sebenarnya aku cukup paham, tapi untuk memastikannya aku pun bertanya, “Jadi, 
 > ![image](https://user-images.githubusercontent.com/36031213/163324862-37a961e0-f87a-4800-9fd5-7d5e9cb23481.png)
 
 ## Performa Penjualan di Setiap Cabang - Part 2
+> ![image](https://user-images.githubusercontent.com/36031213/163325081-f31e4b14-a06e-42c4-90fd-8590221374d3.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163325109-0c1aa33e-09a4-4281-a72d-452717ba736e.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163325172-1180fd4e-da01-4556-9ff4-294ea77351b0.png)
+
+
 ## Performa Penjualan di Setiap Cabang - Part 3
 ## Performa Penjualan di Setiap Cabang - Part 4
 ## Performa Penjualan di Setiap Cabang - Part 5
