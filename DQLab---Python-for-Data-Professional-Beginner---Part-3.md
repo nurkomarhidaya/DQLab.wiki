@@ -140,15 +140,23 @@ Sekitar satu jam lebih berkutat depan laptop, kode aku kelar juga! Tapi, sebelum
 
 Code Editor - [Tugas Peraktek livecode/161/301/1360](https://codeshare.io/VZO84R)
 
+# Encapsulation pada Python – Part 1
+Praktik tadi yang dibantu Senja, membuatku lebih percaya diri untuk lanjut ke materi selanjutnya mengenai “Encapsulation & Inheritance”. Ini apa lagi yah? Aku membolak-balik halaman modul materi ini. Aku bersemangat untuk memulai!
 
+**Enkapsulasi (Encapsulation) **adalah sebuah teknik dalam OOP yang mengizinkan aku untuk menyembunyikan detil dari sebuah atribut dalam sebuah class. Pada contoh-contoh sebelumnya, setiap atribut dan fungsi yang telah aku definisikan belum menggunakan konsep enkapsulasi, yang mengartikan bahwa setiap atribut dan fungsi dapat diakses di luar class.
 
+Pada potongan kode yang sebelumnya aku tuliskan,
 
+> ![image](https://user-images.githubusercontent.com/36031213/163364256-3a67fc35-c7cc-4996-9515-8f6dac59843b.png)
 
+Aku dapat mengakses setiap atribut milik class Karyawan secara langsung di luar scope milik **class Karyawan**. Sebagai contoh,
 
+> ![image](https://user-images.githubusercontent.com/36031213/163364340-cffcfaad-68f6-4bcd-be4d-89993a56c2cd.png)
 
+akan menghasilkan output: **Aksara**
 
-
-
+> ![image](https://user-images.githubusercontent.com/36031213/163364412-16365cdf-86bc-4cb1-8f03-bcdeafa291d8.png)
+akan menghasilkan output: **Senja**
 
 # Encapsulation pada Python – Part 2
 Pada contoh di atas, terlihat bahwa atribut nama pada setiap objek dapat diakses secara bebas di luar scope dari sebuah class. Agar suatu properti ataupun fungsi dari sebuah class tidak dapat diakses secara bebas di luar scope milik suatu class, aku dapat mendefinisikan access modifier (level akses) saat sebuah atribut/fungsi didefinisikan.
