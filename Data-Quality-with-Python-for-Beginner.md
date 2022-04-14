@@ -90,6 +90,11 @@ Pada bagian ini, akan membahas data cleansing dari treatment terhadap missing da
 
 
 ## Outliers
+> ![image](https://user-images.githubusercontent.com/36031213/163337225-947c1d65-fa58-45a2-91fd-c19aa9c7c965.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163337266-8ef43087-0a5b-4003-ac3e-f778241119a7.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163337339-8bba00f0-9dbc-443d-a7cc-2343a3d6f2f3.png)
+
+
 ## Tugas Praktek
 ## Deduplikasi Data
 ## Tugas Praktek
