@@ -138,7 +138,7 @@ Kamu bisa memprosesnya dengan cara berikut:
    Mengisi missing value tersebut dengan mean dari kolom tersebut!
 4. Setelah membaca email tersebut, aku pun memulai kode programnya di code editor.
 
- 
+> ![image](https://user-images.githubusercontent.com/36031213/163341072-cc3137c2-3a6c-4386-b4f9-42d155cd98e6.png)
 
 ## Case Studi: Data Cleansing - Part 1
 ## Case Studi: Data Cleansing - Part 2
