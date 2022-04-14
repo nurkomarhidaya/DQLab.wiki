@@ -25,30 +25,13 @@ Dalam bahasa pemrograman Python, terdapat 3 konsep utama OO yaitu.
 * **Polymorphism**:  Konsep untuk menggunakan fungsi-fungsi dengan nama/tujuan yang sama dengan cara yang berbeda.
 
 # Quiz 1
-Paradigma Object Oriented diimplementasikan dengan tujuan untuk menciptakan potongan-potongan kode yang bersifat reusable dan tidak redundan merupakan salah satu penerapan konsep ... pada paradigma OO. JAWABAN - DRY
-* DRY
-* WET
-* WORA
-* LOWA
-* SOLO
+> ![image](https://user-images.githubusercontent.com/36031213/163360238-108f2901-02f9-44c6-9c5c-785c0975a857.png)
 
 # Quiz 2
-Menyembunyikan sebagian detail atribut yang dimiliki oleh sebuah objek merupakan salah satu prinsip ... pada paradigma OO.
-JAWABAN - encapsulation
-* multi-purposive
-* inheritance
-* polymorphism
-* encapsulation
-* behaviours
+> ![image](https://user-images.githubusercontent.com/36031213/163360310-11ae46a2-b441-431a-ac2d-f1b0f6b44cb3.png)
 
 # Quiz 3
-Menurunkan serangkaian fungsionalitas dan atribut yang dimiliki oleh sebuah objek ke objek lainnya merupakan penerapan prinsip ... pada paradigma OO.
-JAWABAN - inheritance
-* multi-purposive
-* inheritance
-* polymorphism
-* encapsulation
-* behaviours
+> ![image](https://user-images.githubusercontent.com/36031213/163360409-8c52ffb9-e134-4548-8519-f77004c53b99.png)
 
 # Class dan Objek dalam Python - Part 1
 Setiap objek yang aku representasikan dalam program berbasis OOP merupakan instansi/ bentuk nyata dari sebuah konsep yang disebut dengan class. Oleh karena itu, class dapat juga aku sebutkan sebagai kerangka utama (blueprint) dari objek. Untuk mempermudah pemahaman konsep OO, aku menggunakan contoh berikut:
