@@ -145,4 +145,8 @@ Kamu bisa memprosesnya dengan cara berikut:
 > ![image](https://user-images.githubusercontent.com/36031213/163341309-33a0399a-4890-4653-aa81-9d2acf9f2044.png)
 
 ## Case Studi: Data Cleansing - Part 2
+> ![image](https://user-images.githubusercontent.com/36031213/163341391-8365cfd7-999c-40b5-b4ee-bf4cfe6b1823.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163341454-92f533cb-938e-43ca-b17e-5ae2cc24d322.png)
+> https://storage.googleapis.com/dqlab-dataset/uncleaned_raw.csv
+
 ## Penutup/Kesimpulan
