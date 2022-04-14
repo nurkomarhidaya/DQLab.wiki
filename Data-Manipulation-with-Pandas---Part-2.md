@@ -267,6 +267,10 @@ Sebenarnya aku cukup paham, tapi untuk memastikannya aku pun bertanya, “Jadi, 
 > csv (data dari bulan October - December)  --> 
 > **https://storage.googleapis.com/dqlab-dataset/10%25_original_randomstate%3D42/retail_data_from_10_until_12_reduce.cs**
 
+> ![image](https://user-images.githubusercontent.com/36031213/163324762-d6db9e93-ce9e-487b-9d85-594bc5325231.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163324862-37a961e0-f87a-4800-9fd5-7d5e9cb23481.png)
+
 ## Performa Penjualan di Setiap Cabang - Part 2
 ## Performa Penjualan di Setiap Cabang - Part 3
 ## Performa Penjualan di Setiap Cabang - Part 4
