@@ -94,8 +94,12 @@ Pada bagian ini, akan membahas data cleansing dari treatment terhadap missing da
 > ![image](https://user-images.githubusercontent.com/36031213/163337266-8ef43087-0a5b-4003-ac3e-f778241119a7.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163337339-8bba00f0-9dbc-443d-a7cc-2343a3d6f2f3.png)
 
-
 ## Tugas Praktek
+Setelah berhasil mengatasi missing value tadi, aku memutuskan untuk mencoba menemukan sejumlah outliers menggunakan IQR. Dengan begitu, aku bisa mengetahui berapa IQR dari variabel **item_price**. 
+
+Caranya dengan mengetikkan bagian yang kosong pada live code editor. 
+> ![image](https://user-images.githubusercontent.com/36031213/163339618-2e90ec32-228b-427d-bdb4-c8895154e393.png)
+
 ## Deduplikasi Data
 ## Tugas Praktek
 
