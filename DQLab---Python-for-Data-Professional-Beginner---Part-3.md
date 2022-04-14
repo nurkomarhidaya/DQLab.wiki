@@ -158,6 +158,11 @@ akan menghasilkan output: **Aksara**
 > ![image](https://user-images.githubusercontent.com/36031213/163364412-16365cdf-86bc-4cb1-8f03-bcdeafa291d8.png)
 akan menghasilkan output: **Senja**
 
+
+
+
+
+gfhgfhgfghf
 # Encapsulation pada Python – Part 2
 Pada contoh di atas, terlihat bahwa atribut nama pada setiap objek dapat diakses secara bebas di luar scope dari sebuah class. Agar suatu properti ataupun fungsi dari sebuah class tidak dapat diakses secara bebas di luar scope milik suatu class, aku dapat mendefinisikan access modifier (level akses) saat sebuah atribut/fungsi didefinisikan.
 
