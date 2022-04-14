@@ -150,3 +150,8 @@ Kamu bisa memprosesnya dengan cara berikut:
 > https://storage.googleapis.com/dqlab-dataset/uncleaned_raw.csv
 
 ## Penutup/Kesimpulan
+**Congratulations**! Aku telah menyelesaikan modul **Data Quality with Python for Beginner**. Berdasarkan materi-materi yang diberikan Kroma yang telah kupelajari dan praktekkan dalam modul ini, aku telah mendapatkan pengetahuan (knowledge) dan praktek (skill) yang diantaranya :
+
+* Mampu melakukan profiling data baik untuk data angka maupun teks
+* Mampu membuat rule untuk data cleansing (standarisasi data, value lookup, dan treatment duplikasi data)
+
