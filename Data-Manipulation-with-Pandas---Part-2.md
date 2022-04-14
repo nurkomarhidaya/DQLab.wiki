@@ -183,6 +183,21 @@ Ketika berurusan dengan big data, biasanya akan selalu terdapat entitas waktu ka
 > ![image](https://user-images.githubusercontent.com/36031213/163158757-15bbbd3e-bb48-45f7-af3c-549528115bca.png)
 
 ## Resampling untuk Time Series Data
+Pandas _time series_ juga memiliki fungsi **resampling** yang dapat berguna untuk:
+
+> ![image](https://user-images.githubusercontent.com/36031213/163320418-7df5d50d-616e-494e-bd3a-d3acaee5c22b.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163320445-e841d05a-8c2e-4eba-b5c8-4e86bbba578c.png)
+
+Dataset : **https://storage.googleapis.com/dqlab-dataset/LO4/global_air_quality_4000rows.csv**
+
+> ![image](https://user-images.githubusercontent.com/36031213/163320564-672a0c5c-6638-430d-b82a-d80b8e50be9a.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163320600-a98bdd1c-754a-4b01-a0ad-db48b6284eb1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163320634-615691f8-1607-49d2-8d7f-d149d574ce85.png)
+
+
+
+
+
 ## Downsampling Data
 ## Resampling by Frequency
 ## Visualisasi
