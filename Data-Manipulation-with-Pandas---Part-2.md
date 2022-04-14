@@ -289,6 +289,11 @@ Sebenarnya aku cukup paham, tapi untuk memastikannya aku pun bertanya, “Jadi, 
 
 
 ## Performa Penjualan di Setiap Cabang - Part 5
+> ![image](https://user-images.githubusercontent.com/36031213/163326060-2a15b95c-b69b-4289-9951-e65a2c585ec2.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163326343-ce262367-795c-400a-9e84-9cdffe51d9ae.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163326405-c5f711d3-6b11-408f-a75c-dac771e7a440.png)
+
+
 ## Performa Penjualan di Setiap Cabang - Part 6
 ## Evaluasi Andra untuk Project yang Telah Disubmit
 ## Hasil Belajarku
