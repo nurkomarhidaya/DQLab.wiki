@@ -94,16 +94,7 @@ Untuk merepresentasikan instance attribute milik Aksara, aku mengetik potongan k
 > ![image](https://user-images.githubusercontent.com/36031213/163361876-85e6f079-7e14-46e1-9693-3963a46979bf.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163361982-5a6e7ebe-f196-42b9-802a-183b655d5537.png)
 
-## Penjelasan:
-Dari potongan kode di atas, atribut nama, usia dan pendapatan merupakan contoh dari instance variabel. Sebagai tambahan, fungsi **__init__()** di dalam class Karyawan secara khusus disebut sebagai constructor. Melalui sebuah constructor, aku dapat meng-assign (menginisialisasi) atribut-atribut milik sebuah objek.
-
-Pada bahasa pemrograman Python, setiap fungsi (termasuk constructor) akan menerima dirinya sendiri (self) sebagai parameter pertama dari fungsi. Kemudian, aku dapat menambahkan parameter-parameter lain setelah parameter self sesuai dengan kebutuhan. Seperti pada contoh di atas, saat objek dibuat (diinisialisasi), aku dapat melemparkan nama, usia dan pendapatan melalui syntax,
-
-`aksara = Karyawan('Aksara', 25, 8500000)`
-
-Terakhir, aku belajar bahwa objek aksara dan senja diizinkan untuk memiliki nama, usia dan pendapatan yang berbeda. Untuk mengakses instance attribute dalam sebuah class, aku perlu menuliskan sintaks self diikuti dengan tanda titik (.) sebelum nama atribut.
-
-Code Editor : [Class dan Objek dalam Python - Part 4](https://codeshare.io/78Dkpo)
+> (https://codeshare.io/78Dkpo)
 
 ## Quiz 1
 Berdasarkan potongan kode berikut.
