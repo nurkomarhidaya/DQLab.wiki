@@ -324,3 +324,6 @@ Andra tersenyum. “Oke, sepertinya kamu benar-benar tahu apa yang kamu lakukan.
 Aku mengangguk antusias. 
 
 ## Hasil Belajarku
+> ![image](https://user-images.githubusercontent.com/36031213/163329684-5cdd1d53-553a-4674-8620-2de6c30c9f53.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163329767-c19e329a-fe1f-4c21-93bf-b3cfeb1ca189.png)
