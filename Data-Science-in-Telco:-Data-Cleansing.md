@@ -127,6 +127,9 @@ Setelah kita analisis lebih lanjut, ternyata masih ada missing values dari data 
 > https://storage.googleapis.com/dqlab-dataset/dqlab_telco.csv
 
 ## Mengatasi Outlier
+> ![image](https://user-images.githubusercontent.com/36031213/163357645-7c4f03e7-dd38-4bce-b4e6-507554c29684.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163357722-41a7781a-0337-4a2c-940c-cba78d9e91e9.png)
+
 ## Kesimpulan
 
 # 6. Menstandarisasi Nilai
