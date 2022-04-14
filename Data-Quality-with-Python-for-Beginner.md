@@ -155,3 +155,4 @@ Kamu bisa memprosesnya dengan cara berikut:
 * Mampu melakukan profiling data baik untuk data angka maupun teks
 * Mampu membuat rule untuk data cleansing (standarisasi data, value lookup, dan treatment duplikasi data)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163341783-6400610e-3037-4df1-b0ee-1d4000f07cca.png)
