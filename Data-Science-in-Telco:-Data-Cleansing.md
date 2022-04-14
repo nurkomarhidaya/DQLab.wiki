@@ -96,6 +96,9 @@ Untuk detail datanya adalah sebagai berikut:
 > ![image](https://user-images.githubusercontent.com/36031213/163354360-83ef4db5-975c-40ae-b6af-74bf7939f560.png)
 
 ## Memfilter Duplikasi ID Number Pelanggan
+> ![image](https://user-images.githubusercontent.com/36031213/163354526-a17bff67-a0e8-45e8-97cf-3544a555f7d7.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163354597-221b30a7-7d57-42b8-9961-9602eca32b7a.png)
+
 ## Kesimpulan
 
 # 4. Mengatasi Missing Values
