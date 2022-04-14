@@ -20,6 +20,15 @@ Data _profiling_ adalah kegiatan merangkum dataset menggunakan statistik deskrip
 > ![image](https://user-images.githubusercontent.com/36031213/163331963-b3e159d5-9c85-486a-b7d9-6b9fa3022466.png)
 
 ## Importing Data
+Sebagai langkah pertama yang harus dilakukan adalah inisialisasi Library dan mengimport dataset tersebut ke dalam Python menggunakan library Pandas dan diassign sebagai retail_raw.
+
+Library yang perlu diimport adalah: (1) **pandas**, (2) **numpy**, (3) **io**, dan (4) **pandas_profiling**. Untuk dua libray yang pertama importlah sebagai aliasnya.
+
+Datasetnya tersedia di: '**https://storage.googleapis.com/dqlab-dataset/retail_raw_reduced_data_quality.csv**'.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163333334-0667473f-4ce5-4dfa-a88e-27bc7ae34b64.png)
+
+
 ## Inspeksi tipe Data
 ## Descriptive Statistics - Part 1
 ## Descriptive Statistics - Part 2
