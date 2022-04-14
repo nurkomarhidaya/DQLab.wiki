@@ -141,5 +141,8 @@ Kamu bisa memprosesnya dengan cara berikut:
 > ![image](https://user-images.githubusercontent.com/36031213/163341072-cc3137c2-3a6c-4386-b4f9-42d155cd98e6.png)
 
 ## Case Studi: Data Cleansing - Part 1
+> ![image](https://user-images.githubusercontent.com/36031213/163341217-95f4e7de-91aa-4aae-9933-ec459a5f9d52.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163341309-33a0399a-4890-4653-aa81-9d2acf9f2044.png)
+
 ## Case Studi: Data Cleansing - Part 2
 ## Penutup/Kesimpulan
