@@ -46,6 +46,9 @@ Datasetnya tersedia di: '**https://storage.googleapis.com/dqlab-dataset/retail_r
 > ![image](https://user-images.githubusercontent.com/36031213/163334262-fcbd1def-2b25-4c46-9434-199977402e53.png)
 
 ## Descriptive Statistics - Part 3
+> ![image](https://user-images.githubusercontent.com/36031213/163334404-da2dba44-1ce2-4c16-bfc0-522efee1777f.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163334465-bca2d100-0373-4d34-a879-3b238df24dda.png)
+
 ## Descriptive Statistics - Part 4
 ## Descriptive Statistics - Part 5
 ## Descriptive Statistics - Part 6
