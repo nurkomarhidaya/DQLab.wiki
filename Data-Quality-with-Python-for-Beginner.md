@@ -101,8 +101,16 @@ Caranya dengan mengetikkan bagian yang kosong pada live code editor.
 > ![image](https://user-images.githubusercontent.com/36031213/163339618-2e90ec32-228b-427d-bdb4-c8895154e393.png)
 
 ## Deduplikasi Data
-## Tugas Praktek
+![image](https://user-images.githubusercontent.com/36031213/163339735-8db8f4ea-2108-4d51-9750-a9bb00e421f2.png)
 
+## Tugas Praktek
+Terakhir lagi menuju selesai! Aku tinggal membuang duplikasi data dari dataset **retail_raw**.
+
+Aku akan melengkapi kode pada live code editor berikut. 
+
+> ![image](https://user-images.githubusercontent.com/36031213/163339893-ed3804ef-f9cf-4cbb-af73-b4919c9e7c64.png)
+
+**https://storage.googleapis.com/dqlab-dataset/retail_raw_reduced_data_quality.csv**
 ----------------------
 # Mini Project
 ## Pendahuluan
