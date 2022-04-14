@@ -298,6 +298,10 @@ Sebenarnya aku cukup paham, tapi untuk memastikannya aku pun bertanya, “Jadi, 
 > ![image](https://user-images.githubusercontent.com/36031213/163326974-c7546b27-cd39-4f1f-a7ab-08a3881b0571.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163327069-1df0d27b-314f-4061-9a6e-ca015c0184df.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163329298-90743982-b480-4049-b3e4-1f1c68930e50.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163329341-4e1643c2-c80b-475b-83d0-745a8077474c.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163329375-bed29664-8699-4f0b-9999-8f10cbfa7d26.png)
+
 > https://codeshare.io/pqOj1Y
 
 ## Evaluasi Andra untuk Project yang Telah Disubmit
