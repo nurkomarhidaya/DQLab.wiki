@@ -144,5 +144,10 @@ Kemudian nilai outlier tersebut ditangani dengan cara merubah nilainya ke nilai 
 > ![image](https://user-images.githubusercontent.com/36031213/163358336-b6eb6aa0-02d1-46e3-81e4-4fd30985c61f.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163358455-742365c2-cc13-43db-a7d1-20c4d741bb03.png)
 
-
 ## Kesimpulan
+Ketika kita amati lebih jauh dari jumlah unique value dari masing-masing variable kategorik, terlihat jelas bahwa ada beberapa variable yang tidak standar. Variable itu adalah:
+
+* _Gender (Female, Male,_ Wanita, Laki-Laki), yang bisa di standardkan nilainya menjadi (Female, Male) karena mempunyai makna yang sama.
+* _Dependents (Yes, No_, Iya), yang bisa di standardkan nilainya menjadi (Yes, No) karena mempunyai makna yang sama.
+* _Churn (Yes, No, Churn)_, yang bisa di standardkan nilainya menjadi (Yes, No) karena mempunyai makna yang sama.
+Setelah kita standardkan nilainya, dan kita amati kembali bentuk datanya, sudah terstandar dengan baik untuk unique value-nya.
