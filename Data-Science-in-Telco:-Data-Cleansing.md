@@ -151,3 +151,5 @@ Ketika kita amati lebih jauh dari jumlah unique value dari masing-masing variabl
 * _Dependents (Yes, No_, Iya), yang bisa di standardkan nilainya menjadi (Yes, No) karena mempunyai makna yang sama.
 * _Churn (Yes, No, Churn)_, yang bisa di standardkan nilainya menjadi (Yes, No) karena mempunyai makna yang sama.
 Setelah kita standardkan nilainya, dan kita amati kembali bentuk datanya, sudah terstandar dengan baik untuk unique value-nya.
+
+> ![image](https://user-images.githubusercontent.com/36031213/163358724-0cb95cdc-2b37-4cc0-9db3-6ccebdcd18b6.png)
