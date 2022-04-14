@@ -117,6 +117,11 @@ Setelah kita analisis lebih lanjut, ternyata masih ada missing values dari data 
 
 # 5. Mengatasi Outlier
 ## Mendeteksi adanya Outlier (Boxplot)
+> ![image](https://user-images.githubusercontent.com/36031213/163357065-3101a739-a015-45d8-a684-a0818c079a8c.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163357164-f81358d1-bf9f-4470-83d7-99be8f7bcaca.png)
+
+> https://storage.googleapis.com/dqlab-dataset/dqlab_telco.csv
+
 ## Mengatasi Outlier
 ## Kesimpulan
 
