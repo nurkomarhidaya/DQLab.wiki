@@ -141,4 +141,8 @@ Kemudian nilai outlier tersebut ditangani dengan cara merubah nilainya ke nilai 
 > ![image](https://user-images.githubusercontent.com/36031213/163358155-5b6caf4d-4d5d-4543-a39b-3602e757fb3b.png)
 
 ## Menstandarisasi Variabel Kategorik
+> ![image](https://user-images.githubusercontent.com/36031213/163358336-b6eb6aa0-02d1-46e3-81e4-4fd30985c61f.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163358455-742365c2-cc13-43db-a7d1-20c4d741bb03.png)
+
+
 ## Kesimpulan
