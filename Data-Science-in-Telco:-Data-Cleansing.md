@@ -120,6 +120,10 @@ Setelah kita analisis lebih lanjut, ternyata masih ada missing values dari data 
 > ![image](https://user-images.githubusercontent.com/36031213/163357065-3101a739-a015-45d8-a684-a0818c079a8c.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163357164-f81358d1-bf9f-4470-83d7-99be8f7bcaca.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163357338-31bf90a0-e299-4b5c-973b-44ca22cf0bfb.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163357375-36a51ce0-d162-45dd-ba21-1d4f31887799.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163357409-8f8b35eb-08c8-4a3d-95ef-7d2ce0894cb8.png)
+
 > https://storage.googleapis.com/dqlab-dataset/dqlab_telco.csv
 
 ## Mengatasi Outlier
