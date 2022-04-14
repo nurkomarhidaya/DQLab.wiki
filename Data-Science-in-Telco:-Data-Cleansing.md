@@ -56,6 +56,34 @@ Seaborn membangun di atas Matplotlib dan memperkenalkan tipe plot tambahan. Ini 
 
 
 ## Data yang Digunakan
+Untuk dataset yang digunakan sudah disediakan dalam format csv, silahkan baca melalui fungsi pandas di python df_load = pd.read_csv('https://storage.googleapis.com/dqlab-dataset/dqlab_telco.csv')
+
+ 
+Untuk detail datanya adalah sebagai berikut:
+
+* _UpdatedAt _Periode of Data taken
+* _customerID _Customer ID
+* _gender _Whether the customer is a male or a female (Male, Female)
+* _SeniorCitizen _Whether the customer is a senior citizen or not (1, 0)
+* _Partner _Whether the customer has a partner or not (Yes, No)
+* _Dependents _Whether the customer has dependents or not (Yes, No)
+* _tenure _Number of months the customer has stayed with the company
+* _PhoneService _Whether the customer has a phone service or not (Yes, No)
+* _MultipleLines _Whether the customer has multiple lines or not (Yes, No, No phone service)
+* _InternetService _Customer’s internet service provider (DSL, Fiber optic, No)
+* _OnlineSecurity _Whether the customer has online security or not (Yes, No, No internet service)
+* _OnlineBackup _Whether the customer has online backup or not (Yes, No, No internet service)
+* _DeviceProtection _Whether the customer has device protection or not (Yes, No, No internet service)
+* _TechSupport _Whether the customer has tech support or not (Yes, No, No internet service)
+* _StreamingTV _Whether the customer has streaming TV or not (Yes, No, No internet service)
+* _StreamingMovies _Whether the customer has streaming movies or not (Yes, No, No internet service)
+* _Contract _The contract term of the customer (Month-to-month, One year, Two year)
+* _PaperlessBilling _Whether the customer has paperless billing or not (Yes, No)
+* _PaymentMethod _The customer’s payment method (Electronic check, Mailed check, Bank transfer (automatic), Credit card (automatic))
+* _MonthlyCharges _The amount charged to the customer monthly
+* _TotalCharges _The total amount charged to the customer
+* _Churn_ Whether the customer churned or not (Yes or No)
+
 ## Import Library dan Dataset
 
 # 3. Mencari Validitas ID Number Pelanggan
