@@ -127,7 +127,8 @@ Aku curiga atasanku ini memang bisa mendengar suara hati! Tapi mengetahui Kroma 
 Aku pun keluar dari ruangan. Setelah mengatur napas sejenak, aku bergegas kembali ke meja. Apalagi setelah aku mendengar notifikasi email masuk di ponselku. Dan tahu kalau itu pasti dari Kroma
 
 ## Case Studi: Data Profiling
-Tolong proses dataset terlampir yang  disimpan dalam bentuk csv bernama 'https://storage.googleapis.com/dqlab-dataset/uncleaned_raw.csv'.
+Tolong proses dataset terlampir yang  disimpan dalam bentuk csv bernama 
+> 'https://storage.googleapis.com/dqlab-dataset/uncleaned_raw.csv'.
 
 Kamu bisa memprosesnya dengan cara berikut:
 
