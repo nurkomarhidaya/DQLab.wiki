@@ -97,79 +97,10 @@ Untuk merepresentasikan instance attribute milik Aksara, aku mengetik potongan k
 > (https://codeshare.io/78Dkpo)
 
 ## Quiz 1
-Berdasarkan potongan kode berikut.
-
- `class Karyawan: `
-
-     `nama_perusahaan = 'ABC'`
-
-     `def __init__(self, nama, usia, pendapatan):`
-
-         `self.nama = nama`
-
-         `self.usia = usia`
-
-         `self.pendapatan = pendapatan`
-
-         `if usia > 30:`
-
-             `self.pendapatan += 1500000`
-
- `karyawan_1 = Karyawan('Budi', 35, 7500000)`
-
- `karyawan_2 = Karyawan('Didi', 30, 8000000)`
-
-_total_pengeluaran = karyawan_1.pendapatan + karyawan_2.pendapatan _
-_print(total_pengeluaran)_
-
-Potongan kode di atas akan menghasilkan output.
-JAWABAN : 17000000
-
-* 15500000
-* 17000000
-* 18500000
-* 20000000
-* 25000000
+> ![image](https://user-images.githubusercontent.com/36031213/163362318-2d797513-582c-4d0e-9e41-4be960e25610.png)
 
 ## Quiz 2
-Potongan kode di bawah ini.
-
-`class Karyawan:`
-
-    `nama_perusahaan = 'ABC'`
-
-    `tunjangan_transportasi = 500000`
-
-    `def __init__(self, nama, usia, pendapatan):`
-
-        `self.nama = nama`
-
-        `self.usia = usia`
-
-        `self.pendapatan = pendapatan`
-
-`karyawan_1 = Karyawan('Budi', 35, 5000000)`
-
-`karyawan_2 = Karyawan('Didi', 30, 5000000)`
-
-`karyawan_1.__class__.nama_perusahaan = 1000000`
-
-`total_pengeluaran = karyawan_1.__class__.tunjangan_transportasi`
-
-`total_pengeluaran += karyawan_2. __class__.tunjangan_transportasi`
-
-`total_pengeluaran += karyawan_1.pendapatan`
-
-`total_pengeluaran += karyawan_2.pendapatan`
-
-`print(total_pengeluaran)` 
-
-Akan menghasilkan output. JAWABAN . 11000000
-* 10000000
-* 11000000
-* 11500000
-* 12000000
-* 9000000
+> ![image](https://user-images.githubusercontent.com/36031213/163362454-e383bf31-7019-4073-9e10-0b868b4def09.png)
 
 # Behavior pada Class
 Selain dapat mendefinisikan atribut, dalam sebuah class, aku diperbolehkan untuk mendefinisikan fungsi-fungsi (behavior) dari sebuah class.
