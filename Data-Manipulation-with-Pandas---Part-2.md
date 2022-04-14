@@ -226,6 +226,13 @@ Dataset : **https://storage.googleapis.com/dqlab-dataset/LO4/global_air_quality_
 > ![image](https://user-images.githubusercontent.com/36031213/163322229-a0b080d2-c35c-4c50-aad5-fdb40f615b46.png)
 
 ## Penutup
+“Iya, aku tadi lagi nyoba nyelesein project end to end dari extracting data, load dataset, sampai manipulating data. Kalau sekarang lagi latihan menyimpan data ke dalam output yang sesuai. Lebih rumit dari yang kemarin, tapi masih ngerti, Ndra,” jelasku bersemangat.
+
+Tak kusangka materi tentang Pandas ini seru sekali walau cukup padat. Seru karena aku tahu Pandas sangat implementatif dalam mengerjakan proyek-proyek data perusahaan. Banyaknya materi yang sempat kukeluhkan di awal jadi enggak terasa!
+Aku mendapati Andra tersenyum tipis mendengar poin-poin yang sudah berhasil kupelajari.
+Kalau dari responsnya, mungkinkah bakal ada proyek baru untukku?
+
+“Apa yang kamu pelajari barusan akan sangat berguna dalam proyek analisis data nantinya dan jadi bekal kamu mempelajari machine learning nanti. Keep learning, Aksara. Saya sedang mempertimbangkan satu proyek untuk dipercayakan padamu lagi.”
 
 # 5. Mini Project
 ## Pendahuluan
