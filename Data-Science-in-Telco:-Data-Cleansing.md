@@ -92,6 +92,8 @@ Untuk detail datanya adalah sebagai berikut:
 
 # 3. Mencari Validitas ID Number Pelanggan
 ## Memfilter ID Number Pelanggan Format Tertentu
+> ![image](https://user-images.githubusercontent.com/36031213/163354290-d3178b46-d998-4867-affd-799b6564e6e5.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163354360-83ef4db5-975c-40ae-b6af-74bf7939f560.png)
 
 ## Memfilter Duplikasi ID Number Pelanggan
 ## Kesimpulan
