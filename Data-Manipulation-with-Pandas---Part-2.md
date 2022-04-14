@@ -293,7 +293,12 @@ Sebenarnya aku cukup paham, tapi untuk memastikannya aku pun bertanya, “Jadi, 
 > ![image](https://user-images.githubusercontent.com/36031213/163326343-ce262367-795c-400a-9e84-9cdffe51d9ae.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163326405-c5f711d3-6b11-408f-a75c-dac771e7a440.png)
 
-
 ## Performa Penjualan di Setiap Cabang - Part 6
+> ![image](https://user-images.githubusercontent.com/36031213/163326609-46453931-ff7b-45a6-9e1c-ddf88ecd7402.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163326974-c7546b27-cd39-4f1f-a7ab-08a3881b0571.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163327069-1df0d27b-314f-4061-9a6e-ca015c0184df.png)
+
+> https://codeshare.io/pqOj1Y
+
 ## Evaluasi Andra untuk Project yang Telah Disubmit
 ## Hasil Belajarku
