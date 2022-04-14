@@ -115,7 +115,6 @@ Layaknya proses pendefinisian fungsi pada Python, fungsi-fungsi dalam sebuah cla
 > [Code Editor - Behavior pada Class](https://codeshare.io/BAD1Pd)
 
 ## TUGAS PERAKTEK
-
 Seperti biasa, aku selalu pusing setiap usai membaca teori data. “Gimana, Aksara?” tanya Senja tanpa memalingkan perhatian dari laptop.
 “Kayaknya butuh praktik deh,” sahutku.
 
@@ -129,18 +128,27 @@ Aku mengangguk dan siap bertempur. Terakhir aku menyelipkan fungsi untuk menghit
 
 Tugas:
 Lengkapi class Karyawan dan class Perusahaan menggunakan potongan kode pada Live Code Editor.
+> ![image](https://user-images.githubusercontent.com/36031213/163363582-cb750c1a-9735-491e-8560-2a9026069ddb.png)
+
 Code Editor : [Tugas Peraktek- livecode/161/301/1359](https://codeshare.io/8pVmZd)
 
 ## Tugas Praktek
 Sekitar satu jam lebih berkutat depan laptop, kode aku kelar juga! Tapi, sebelum kutunjukkan pada Senja, lebih baik aku coba simulasikan dulu. Kuambil post-it kuning di ujung meja dan kugambar tabel berisi daftar perusahaan dan karyawan sebagai contoh, lengkap dengan pendapatan tetap dan tambahan yang diterima.
+> ![image](https://user-images.githubusercontent.com/36031213/163363678-44ae2fec-76fd-4542-8bbd-c8e794411a04.png)
 
-Nama Perusahaan: ABC
-
-Alamat: Jl. Jendral Sudirman, Blok 11
-
-No. Telp: (021) 95205XX
+> ![image](https://user-images.githubusercontent.com/36031213/163363814-e13844fd-088c-4e8b-b71d-f82241c4d638.png)
 
 Code Editor - [Tugas Peraktek livecode/161/301/1360](https://codeshare.io/VZO84R)
+
+
+
+
+
+
+
+
+
+
 
 # Encapsulation pada Python – Part 2
 Pada contoh di atas, terlihat bahwa atribut nama pada setiap objek dapat diakses secara bebas di luar scope dari sebuah class. Agar suatu properti ataupun fungsi dari sebuah class tidak dapat diakses secara bebas di luar scope milik suatu class, aku dapat mendefinisikan access modifier (level akses) saat sebuah atribut/fungsi didefinisikan.
