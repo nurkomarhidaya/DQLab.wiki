@@ -194,6 +194,7 @@ Dataset : **https://storage.googleapis.com/dqlab-dataset/LO4/global_air_quality_
 > ![image](https://user-images.githubusercontent.com/36031213/163320600-a98bdd1c-754a-4b01-a0ad-db48b6284eb1.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163320634-615691f8-1607-49d2-8d7f-d149d574ce85.png)
 
+> ![image](https://user-images.githubusercontent.com/36031213/163320749-4a83091d-2a6b-467f-bc4a-ee01db4223bc.png)
 
 
 
