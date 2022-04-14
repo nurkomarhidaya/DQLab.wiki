@@ -108,6 +108,10 @@ Validitas dari ID Number pelanggan sangat diperlukan untuk memastikan bahwa data
 > ![image](https://user-images.githubusercontent.com/36031213/163354873-0dabba31-8244-455b-bcaf-f28deb0606b1.png)
 
 ## Mengatasi Missing Value dengan Pengisian Nilai tertentu
+> ![image](https://user-images.githubusercontent.com/36031213/163355045-094ca6f4-73d7-4faa-971c-0ee4a5e85fba.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163355101-fda5427c-022c-4a56-b3db-0fa3ce7d3b4d.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163355179-d423bb71-3056-466c-b034-8199c452fffd.png)
+
 ## Kesimpulan
 
 # 5. Mengatasi Outlier
