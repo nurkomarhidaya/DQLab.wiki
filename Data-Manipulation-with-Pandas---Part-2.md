@@ -214,8 +214,13 @@ Dataset : **https://storage.googleapis.com/dqlab-dataset/LO4/global_air_quality_
 > ![image](https://user-images.githubusercontent.com/36031213/163321447-16f73d56-bf96-45a8-9541-818fd5f8d8e4.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163321483-c3dbcfbd-3144-49f9-980a-dd40b6f308d3.png)
 
-
 ## Visualisasi
+![image](https://user-images.githubusercontent.com/36031213/163321598-405929d9-a9e3-41c9-9c46-411566b72995.png)
+![image](https://user-images.githubusercontent.com/36031213/163321644-8e9e0e17-ab44-402f-a9ed-48a74400c630.png)
+![image](https://user-images.githubusercontent.com/36031213/163321717-3e9f69a4-683c-4357-a56a-238b88015e88.png)
+![image](https://user-images.githubusercontent.com/36031213/163321771-689c8ee9-f1f4-46d1-aa8e-89ca4fae3dd1.png)
+
+
 ## Quiz
 ## Penutup
 
