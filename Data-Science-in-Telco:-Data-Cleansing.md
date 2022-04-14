@@ -104,6 +104,9 @@ Validitas dari ID Number pelanggan sangat diperlukan untuk memastikan bahwa data
 
 # 4. Mengatasi Missing Values
 ## Mengatasi Missing Value dengan Penghapusan Rows
+> ![image](https://user-images.githubusercontent.com/36031213/163354830-7de2269c-bbe4-487e-9424-676a9926a3d1.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163354873-0dabba31-8244-455b-bcaf-f28deb0606b1.png)
+
 ## Mengatasi Missing Value dengan Pengisian Nilai tertentu
 ## Kesimpulan
 
