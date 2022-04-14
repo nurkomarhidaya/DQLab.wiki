@@ -50,6 +50,11 @@ Datasetnya tersedia di: '**https://storage.googleapis.com/dqlab-dataset/retail_r
 > ![image](https://user-images.githubusercontent.com/36031213/163334465-bca2d100-0373-4d34-a879-3b238df24dda.png)
 
 ## Descriptive Statistics - Part 4
+> ![image](https://user-images.githubusercontent.com/36031213/163334657-5d71a8f3-9f4f-4984-b4b6-0b83cf69497a.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163334698-e1ad69e2-b1c7-4a9a-a300-2ed4a052b12e.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163334773-3c54bfdb-495b-42c4-beee-b53e9fc18373.png)
+
+
 ## Descriptive Statistics - Part 5
 ## Descriptive Statistics - Part 6
 ## Pengantar Profiling Libraries
