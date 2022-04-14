@@ -7,22 +7,22 @@ Kuintip judul pertama pembelajaran modul ketiga berisi “Pengantar Object Orien
 Nah, kalau ada yang siap membimbing bakal semangat nih. Aku mulai membuka isi modul ketiga ini.
 
 # Apa itu Object Oriented Programming?
-Pemrograman Berbasis Objek (Object Oriented Programming - OOP) merupakan salah satu paradigma pemrograman yang cukup populer di antara paradigma-paradigma lainnya.
+Pemrograman Berbasis Objek (**Object Oriented Programming - OOP**) merupakan salah satu paradigma pemrograman yang cukup populer di antara paradigma-paradigma lainnya.
 
-Pada paradigma OOP, struktur dari sebuah program dikemas ke dalam sebuah objek yang memiliki serangkaian properti (properties) dan fungsi (behaviours). Sebagai contoh, aku dapat merepresentasikan seorang karyawan ke dalam sebuah program melalui konsep OOP.
+Pada paradigma OOP, struktur dari sebuah program dikemas ke dalam sebuah objek yang memiliki serangkaian **properti (properties)** dan **fungsi (behaviours)**. Sebagai contoh, aku dapat merepresentasikan seorang karyawan ke dalam sebuah program melalui konsep OOP.
 
 Seorang karyawan dapat memiliki serangkaian properti seperti nama, usia, keahlian, dll. Kemudian, seorang karyawan juga dapat memiliki fungsi-fungsi seperti hadir ke kantor, absen, lembur, tugas dinas, dll.
 
 # Konsep dalam Object Oriented Programming
-Sebagai salah satu bahasa pemrograman yang bersifat multi-purposive, Python juga mendukung paradigma Object Oriented (OO).
+Sebagai salah satu bahasa pemrograman yang bersifat multi-purposive, Python juga mendukung paradigma **_Object Oriented (OO)_**.
 
-_Konsep OO pada Python memiliki tujuan untuk menciptakan potongan-potongan kode yang bersifat reusable dan tidak redundan. Konsep ini dikenal dengan istilah konsep DRY_ - Don’t Repeat Yourself (berlawanan dengan konsep WET - Write Everything Twice).
+Konsep OO pada Python memiliki tujuan untuk menciptakan potongan-potongan kode yang bersifat reusable dan tidak redundan. Konsep ini dikenal dengan istilah konsep **DRY - Don’t Repeat Yourself** (berlawanan dengan konsep WET - Write Everything Twice).
 
 Dalam bahasa pemrograman Python, terdapat 3 konsep utama OO yaitu.
 
-* Encapsulation: Menyembunyikan sebagian detail yang dimiliki oleh sebuah objek terhadap objek-objek lainnya.
-* Inheritance: Menurunkan serangkaian fungsi-fungsi yang dimiliki oleh sebuah objek ke sebuah objek baru tanpa mengubah makna dari objek acuan yang digunakan.
-* Polymorphism:  Konsep untuk menggunakan fungsi-fungsi dengan nama/tujuan yang sama dengan cara yang berbeda.
+* **Encapsulation**: Menyembunyikan sebagian detail yang dimiliki oleh sebuah objek terhadap objek-objek lainnya.
+* **Inheritance**: Menurunkan serangkaian fungsi-fungsi yang dimiliki oleh sebuah objek ke sebuah objek baru tanpa mengubah makna dari objek acuan yang digunakan.
+* **Polymorphism**:  Konsep untuk menggunakan fungsi-fungsi dengan nama/tujuan yang sama dengan cara yang berbeda.
 
 # Quiz 1
 Paradigma Object Oriented diimplementasikan dengan tujuan untuk menciptakan potongan-potongan kode yang bersifat reusable dan tidak redundan merupakan salah satu penerapan konsep ... pada paradigma OO. JAWABAN - DRY
