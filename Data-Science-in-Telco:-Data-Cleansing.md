@@ -137,5 +137,8 @@ Kemudian nilai outlier tersebut ditangani dengan cara merubah nilainya ke nilai 
 
 # 6. Menstandarisasi Nilai
 ## Mengatasi Nilai yang tidak Standar
+> ![image](https://user-images.githubusercontent.com/36031213/163358036-e53bbabf-ac73-4c6e-95f2-26eabfdc006b.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163358155-5b6caf4d-4d5d-4543-a39b-3602e757fb3b.png)
+
 ## Menstandarisasi Variabel Kategorik
 ## Kesimpulan
