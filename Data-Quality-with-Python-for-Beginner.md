@@ -28,8 +28,11 @@ Datasetnya tersedia di: '**https://storage.googleapis.com/dqlab-dataset/retail_r
 
 > ![image](https://user-images.githubusercontent.com/36031213/163333334-0667473f-4ce5-4dfa-a88e-27bc7ae34b64.png)
 
-
 ## Inspeksi tipe Data
+> ![image](https://user-images.githubusercontent.com/36031213/163333516-726918f6-0e77-4811-bcd6-2ee94a13f0bc.png)
+
+> ![image](https://user-images.githubusercontent.com/36031213/163333587-8a8ec645-ca33-4d7f-992d-26345f50bce4.png)
+
 ## Descriptive Statistics - Part 1
 ## Descriptive Statistics - Part 2
 ## Descriptive Statistics - Part 3
