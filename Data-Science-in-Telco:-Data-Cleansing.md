@@ -131,6 +131,9 @@ Setelah kita analisis lebih lanjut, ternyata masih ada missing values dari data 
 > ![image](https://user-images.githubusercontent.com/36031213/163357722-41a7781a-0337-4a2c-940c-cba78d9e91e9.png)
 
 ## Kesimpulan
+Dari ketiga boxplot dengan variable 'tenure','MonthlyCharges' & 'TotalCharges' terlihat jelas bahwasannya ada outlier. Hal ini bisa di identifikasi dari adanya titik-titik yang berada jauh dari gambar boxplot-nya. Kemudian kalau kita liat persebaran datanya dari kolom **max** nya juga ada nilai yang sangat tinggi sekali.
+
+Kemudian nilai outlier tersebut ditangani dengan cara merubah nilainya ke nilai maximum & minimum dari interquartile range (IQR). Setelah di tangani outlier-nya, dan dilihat perseberan datanya, terlihat sudah tidak ada lagi nilai yang outlier.
 
 # 6. Menstandarisasi Nilai
 ## Mengatasi Nilai yang tidak Standar
