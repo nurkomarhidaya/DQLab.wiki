@@ -106,72 +106,13 @@ Untuk merepresentasikan instance attribute milik Aksara, aku mengetik potongan k
 Selain dapat mendefinisikan atribut, dalam sebuah class, aku diperbolehkan untuk mendefinisikan fungsi-fungsi (behavior) dari sebuah class.
 
 Dari potongan kode yang telah aku gunakan, aku dapat menambahkan fungsi-fungsi berkaitan dengan class Karyawan. Sebagai contoh, seorang karyawan tentunya mungkin saja memiliki pendapatan tambahan berdasarkan banyaknya kerja lembur dan jumlah proyek yang telah diselesaikan.
-
-# Tugas:
-Untuk menghitung pendapatan tambahan dari jumlah kerja lembur  dan jumlah proyek yang diselesaikan oleh seorang karyawan dan mengakses pendapatan total dari seorang karyawan, aku dapat menuliskan potongan kode berikut
-
----------
-`Definisikan class Karyawan berikut dengan attribut dan fungsinya`
-
-`class Karyawan:`
-
-    `nama_perusahaan = 'ABC'`
-
-    `insentif_lembur = 250000`
-
-    `def __init__(self, nama, usia, pendapatan):`
-
-        `self.nama = nama`
-
-        `self.usia = usia`
-
-        `self.pendapatan = pendapatan`
-
-        `self.pendapatan_tambahan = 0`
-
-    `def lembur(self):`
-
-        `self.pendapatan_tambahan += self.insentif_lembur`
-
-    `def tambahan_proyek(self, insentif_proyek):`
-
-    	`self.pendapatan_tambahan += insentif_proyek`
-
-    `def total_pendapatan(self):`
-
-    	`return self.pendapatan + self.pendapatan_tambahan`
-
-`Buat object dari karwayan bernama Aksara dan Senja`
-
-`aksara = Karyawan('Aksara', 25, 8500000)`
-
-`senja = Karyawan('Senja', 28, 12500000)`
-
------------
-
-untuk menambahkan pendapatan lembur diriku, aku dapat menggunakan fungsi lembur() pada objek aksara.
-
-untuk menambahkan pendapatan tambahan proyek pada senja, aku dapat mengakses fungsi tambahan_proyek() pada objek senja
-
-Selanjutnya, aku dapat menghitung total pendapatanku dan Senja
-
-`# Aksara melaksanakan lembur`
-
-`aksara.lembur()`
-
-`# Senja memiliki proyek tambahan`
-
-`senja.tambahan_proyek(2500000)`
-
-`# Cetak pendapatan total Aksara dan Senja`
-
-`print('Pendapatan Total Aksara: ' + str(aksara.total_pendapatan()))`
-
-`print('Pendapatan Total Senja: ' +str(senja.total_pendapatan()))`
+> ![image](https://user-images.githubusercontent.com/36031213/163362969-2447605c-429a-46ba-9389-04e82e101553.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163363045-271e7cf1-3b45-44f8-8b21-ac9bf4137556.png)
 
 Layaknya proses pendefinisian fungsi pada Python, fungsi-fungsi dalam sebuah class juga dapat memiliki parameter (seperti fungsi tambahan_proyek dalam contoh) ataupun mengembalikan sebuah nilai (seperti fungsi total_pendapatan dalam contoh).
 
-[Code Editor - Behavior pada Class](https://codeshare.io/BAD1Pd)
+> ![image](https://user-images.githubusercontent.com/36031213/163363143-760ed1db-dbfb-4ce5-95f0-3c2b970a2cef.png)
+> [Code Editor - Behavior pada Class](https://codeshare.io/BAD1Pd)
 
 ## TUGAS PERAKTEK
 
