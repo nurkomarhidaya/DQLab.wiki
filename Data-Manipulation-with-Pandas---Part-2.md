@@ -223,6 +223,8 @@ Dataset : **https://storage.googleapis.com/dqlab-dataset/LO4/global_air_quality_
 > ![image](https://user-images.githubusercontent.com/36031213/163322087-033b1dc4-7842-4bcb-83c4-d617b7962e1e.png)
 
 ## Quiz
+> ![image](https://user-images.githubusercontent.com/36031213/163322229-a0b080d2-c35c-4c50-aad5-fdb40f615b46.png)
+
 ## Penutup
 
 # 5. Mini Project
