@@ -100,6 +100,7 @@ Untuk detail datanya adalah sebagai berikut:
 > ![image](https://user-images.githubusercontent.com/36031213/163354597-221b30a7-7d57-42b8-9961-9602eca32b7a.png)
 
 ## Kesimpulan
+Validitas dari ID Number pelanggan sangat diperlukan untuk memastikan bahwa data yang kita ambil sudah benar. Berdasarkan hasil tersebut, terdapat perbedaan jumlah nomor ID dari data pertama kali di load sampai dengan hasil akhir. Jumlah row data ketika pertama kali di load ada sebanyak 7113 rows dan 22 columns dengan 7017 jumlah ID yang unique. Kemudian setelah di cek validitas dari ID pelanggan, maka tersisa 6993 rows data
 
 # 4. Mengatasi Missing Values
 ## Mengatasi Missing Value dengan Penghapusan Rows
