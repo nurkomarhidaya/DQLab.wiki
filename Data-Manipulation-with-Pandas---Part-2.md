@@ -208,8 +208,13 @@ Dataset : **https://storage.googleapis.com/dqlab-dataset/LO4/global_air_quality_
 > ![image](https://user-images.githubusercontent.com/36031213/163321266-cdf33138-7b34-44ab-8d40-568f53d41d4a.png)
 > ![image](https://user-images.githubusercontent.com/36031213/163321299-923c97b6-3e80-4554-b266-f00c019d5098.png)
 
-
 ## Resampling by Frequency
+> ![image](https://user-images.githubusercontent.com/36031213/163321377-0aadb277-d6cc-4ad6-9bd0-62cfb4d84aba.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163321420-a4f34010-c2c4-4bf6-a3aa-f86471b73c47.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163321447-16f73d56-bf96-45a8-9541-818fd5f8d8e4.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163321483-c3dbcfbd-3144-49f9-980a-dd40b6f308d3.png)
+
+
 ## Visualisasi
 ## Quiz
 ## Penutup
