@@ -68,7 +68,20 @@ Datasetnya tersedia di: '**https://storage.googleapis.com/dqlab-dataset/retail_r
 ----------------------
 # Data Cleansing
 ## Apa Itu Data Cleansing ?
+Fiuh! Materi tadi benar-benar penuh dengan latihan-latihan. Walaupun latihannya singkat, kalau jumlahnya banyak, ternyata menguras energi dan pikiranku juga. Apa mungkin Kroma sengaja memberikan referensi yang penuh latihan agar revisian aku nantinya bisa lebih lancar? Bisa juga caranya.
+
+Aku mengecek sisa materi referensi yang diberikan, masih terdapat pembahasan seputar “Data Cleansing” lengkap dengan latihan-latihan singkat seperti sebelumnya. Baiklah, akan kujalani! Sisa ini saja kok, aku pasti bisa, batinku percaya diri.
+
+Data Cleansing berarti proses mengidentifikasi bagian data yang salah, tidak lengkap, tidak akurat, tidak relevan atau hilang dan kemudian memodifikasi, mengganti atau menghapusnya sesuai dengan kebutuhan. Data Cleansing dianggap sebagai elemen dasar dari Data Science
+
+Pada bagian ini, akan membahas data cleansing dari treatment terhadap missing data, treatment outliers, sampai deduplikasi data.
+
 ## Missing Data
+> ![image](https://user-images.githubusercontent.com/36031213/163336404-c0a82151-b171-4cd7-bd8a-fb12a95045bc.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163336448-fcb72fa9-78bf-42ac-9a87-23ae4489a943.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163336569-929ac9b8-95e7-43aa-b3a8-e81c767376e0.png)
+> ![image](https://user-images.githubusercontent.com/36031213/163336674-10b5dacb-38db-44ff-a374-06073374900c.png)
+
 ## Tugas Praktek
 ## Outliers
 ## Tugas Praktek
