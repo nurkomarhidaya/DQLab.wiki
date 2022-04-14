@@ -39,12 +39,10 @@ Setiap objek yang aku representasikan dalam program berbasis OOP merupakan insta
 Asumsikan aku ingin merepresentasikan Diriku dan Senja sebagai karyawan di suatu perusahaan X. Untuk merepresentasikan Diriku dan Senja, aku dapat membuat sebuah class yang nantinya akan mencakup properti-properti yang umumnya dimiliki oleh sebuah karyawan.
 
 Pada bahasa Python aku dapat membuat sebuah class dengan menggunakan syntax berikut.
-1. _class Karyawan:_
-2. _pass_
 
-Kemudian, dari class yang telah aku definisikan, aku dapat menciptakan objek (Diriku dan Senja) dari sebuah  _class_ dengan menggunakan _syntax_ berikut.
-1. _aksara = Karyawan()_
-2. _senja = Karyawan()_
+> ![image](https://user-images.githubusercontent.com/36031213/163360590-056f9922-58ad-418d-b5e0-f54f39c88ec0.png)
+
+Pada contoh di atas, Aku dan senja merupakan realisasi (objek) dari class Karyawan yang sebelumnya telah aku buat. Dari potongan kode ini, **aksara** dan **senja** adalah dua objek yang berbeda.
 
 # Class dan Objek dalam Python - Part 2
 Pada bagian pertama, aku telah berhasil membuat sebuah class dan objek-objek sebagai bentuk realisasi dari sebuah class. Akan tetapi, class yang telah aku definisikan belum memiliki atribut ataupun fungsi-fungsi yang dapat merepresentasikan objek Karyawan dengan baik.
@@ -57,15 +55,22 @@ Agar dapat membuat class Karyawan dengan baik, pertama, aku akan mempelajari car
 Berkaitan dengan kedua jenis atribut yang telah aku pelajari, aku menggunakan contoh berikut untuk memperkuat pemahamanku terkait dengan konsep **class attribute**.
 
 _Class_ Karyawan pada umumnya memiliki beberapa atribut seperti nama, usia, pendapatan serta nama perusahaan di mana karyawan tersebut bekerja. Untuk merepresentasikan diriku dan Senja sebagai karyawan yang bekerja di sebuah perusahaan yang sama (anggap saja perusahan ABC), aku dapat merepresentasikan dengan menggunakan konsep class attribute.
+> ![image](https://user-images.githubusercontent.com/36031213/163360950-44caf961-4358-4886-9d02-07511bf4693f.png)
 
-Menggunakan potongan kode di atas, nama_perusahaan sebagai class attribute dapat kita akses dengan menggunakan syntax: akan menghasilkan output: ABC
+Menggunakan potongan kode di atas, nama_perusahaan sebagai class attribute dapat kita akses dengan menggunakan syntax: 
+> ![image](https://user-images.githubusercontent.com/36031213/163361042-244db642-00e5-463d-b054-1a9cbbeec480.png)
+
+akan menghasilkan output: ABC
 
 Kemudian, sesuai dengan konsep yang telah aku pelajari sebelumnya, saat aku mengubah nilai atribut yang merupakan sebuah class attribute, nilai dari atribut akan berubah untuk seluruh objek.
 
 Saat perusahaan berubah nama, misalkan nama perusahaan berubah dari 'ABC' ke 'DEF', dikarenakan atribut nama_perusahaan merupakan sebuah class attribute, aku hanya cukup mengganti nama_perusahaan pada salah satu objek saja (tidak perlu mengganti nama_perusahaan milik seluruh objek). Contohnya:
-akan menghasilkan output: DEF
 
-Dengan merubah nama perusahaan, maka nama perusahaan milik objek Senja juga secara otomatis berubah menjadi DEF.
+> ![image](https://user-images.githubusercontent.com/36031213/163361146-1f97bfcd-ac03-475c-a123-4316c098ebe5.png)
+
+akan menghasilkan output: **DEF**
+
+Dengan merubah nama perusahaan, maka nama perusahaan milik objek Senja juga secara otomatis berubah menjadi **DEF**.
 
 ## Tugas:
 Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep OOP:
@@ -74,37 +79,9 @@ Aku di minta untuk mengerjakan tutorial sederhana untuk membantu memahami konsep
 3. Cetak Nama Perusahaan melalui penggunaan keyword __class__
 4. Ubah Nama Perusahaan menjadi 'DEF' 
 
-**Code Editor.**
+> ![image](https://user-images.githubusercontent.com/36031213/163361319-330a9e95-25ab-4b74-a2da-bbe5ab203ee2.png)
 
-`# Definisikan class Karyawan`
-
-`class Karyawan:`
-
-    `nama_perusahaan = 'ABC'`
-
-`# Inisiasi object yang dinyatakan dalam variabel aksara dan senja`
-
-`aksara = Karyawan()`
-
-`senja = Karyawan()`
-
-`# Cetak nama perusahaan melalui penggunaan keyword __class__`
-
-`# pada class attribute nama_perusahaan`
-
-`print(aksara.__class__.nama_perusahaan)`
-
-`# Ubah nama_perusahaan menjadi 'DEF'`
-
-`aksara.__class__.nama_perusahaan = 'DEF'`
-
-`# Cetak nama_perusahaan objek aksara dan senja`
-
-`print(aksara.__class__.nama_perusahaan)`
-
-`print(senja.__class__.nama_perusahaan)`
-
-**Code Editor **: [Class dan Objek dalam Python - Part 3](https://codeshare.io/3A3nZB)
+> (https://codeshare.io/3A3nZB)
 
 # Class dan Objek dalam Python - Part 4
 Pada bagian sebelumnya aku telah mempelajari contoh deklarasi class Karyawan; nama, usia dan pendapatan karyawan adalah contoh dari konsep instance attribute. Hal ini dikarenakan setiap karyawan tentunya dapat memiliki nama, usia dan pendapatan yang berbeda.
