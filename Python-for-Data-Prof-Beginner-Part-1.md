@@ -535,7 +535,7 @@ Tolong masukkan variabel keterangan waktu tersebut di kodemu. Lalu, diatur denga
 “Oh, oke. Paham,” sahutku sembari merevisi. Saran yang bagus, kedepannya aku harus berpikir kritis.
 > ![image](https://user-images.githubusercontent.com/36031213/162892520-31153318-a51d-4770-aab6-137c188e5033.png)
 
-#5. Python Primitive Loop Control
+# 5. Python Primitive Loop Control
 Loop Control merupakan salah satu fitur yang mengizinkan penggunanya untuk melakukan serangkaian aksi, selama suatu kondisi yang telah ditetapkan bernilai benar. Dalam Python, terdapat dua bentuk primitif dari loop kontrol (struktur pengulangan), yaitu
 * **while**loops
 * **for**loops
