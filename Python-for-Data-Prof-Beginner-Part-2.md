@@ -256,7 +256,7 @@ Aku menuliskan dalam catatanku:
 * **statement_1 … statement_n** adalah algoritma yang telah kita transfer dalam bahasa Python. Ini merupakan inti dari fungsi yang kita definisikan. Seluruh statement adalah menjorok (indent) ke dalam seperti yang pernah dipelajari pada conditioning dan looping
 * **return_value** adalah variabel output dari fungsi kita. Bisa tanpa variabel, satu variabel, atau lebih.
 
-## Apa Itu Fungrions?
+## Apa Itu Fungsi ?
 _contoh_fungsi_ merupakan nama dari fungsi yang aku deklarasikan dan statemen-statemen di dalamnya disebut sebagai isi (body) dari fungsi.
 
 Tugas:
